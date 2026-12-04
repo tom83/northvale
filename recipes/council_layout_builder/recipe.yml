@@ -1,0 +1,129 @@
+name: 'Council Layout Builder'
+description: 'Layout Builder for landing pages: council layouts, eight block types built from paragraphs and fields, restrictions and a block browser.'
+type: 'Site'
+
+# Sibling recipe: the content types, media and roles this builds on.
+recipes:
+  - council_content_model
+
+install:
+  - block_content
+  - layout_builder
+  - layout_discovery
+  - entity_reference_revisions
+  - paragraphs
+  - layout_builder_restrictions
+  - layout_builder_browser
+  # Site code: the layouts, block templates and the setLayoutSections action.
+  - council_layout
+
+config:
+  strict: false
+  actions:
+    # Landing pages, and only landing pages, get per-page layouts. Services,
+    # news and events keep fixed templates.
+    core.entity_view_display.node.landing_page.default:
+      enableLayoutBuilder: {}
+      allowLayoutOverrides: true
+      # Until an editor changes it, a landing page shows its image and
+      # summary in one column.
+      council_layout:setLayoutSections:
+        -
+          layout_id: council_one_column
+          layout_settings:
+            label: ''
+          components:
+            -
+              region: content
+              configuration:
+                id: 'field_block:node:landing_page:field_hero_media'
+                label_display: '0'
+                context_mapping:
+                  entity: layout_builder.entity
+                formatter:
+                  type: entity_reference_entity_view
+                  label: hidden
+                  settings:
+                    view_mode: default
+                    link: false
+                  third_party_settings: {  }
+            -
+              region: content
+              configuration:
+                id: 'field_block:node:landing_page:field_summary'
+                label_display: '0'
+                context_mapping:
+                  entity: layout_builder.entity
+                formatter:
+                  type: basic_string
+                  label: hidden
+                  settings: {  }
+                  third_party_settings: {  }
+      # Editors get the council layouts, the eight block types, the news and
+      # events listings and the page's own fields. Every other block category
+      # is closed. A category added by a later module is open until listed
+      # here.
+      setThirdPartySettings:
+        -
+          module: layout_builder_restrictions
+          key: allowed_block_categories
+          value: []
+        -
+          module: layout_builder_restrictions
+          key: entity_view_mode_restriction
+          value:
+            allowed_layouts:
+              - council_one_column
+              - council_two_column
+              - council_main_sidebar
+            denylisted_blocks: []
+            allowlisted_blocks:
+              'Inline blocks':
+                - 'inline_block:hero'
+                - 'inline_block:top_tasks'
+                - 'inline_block:card_grid'
+                - 'inline_block:accordion'
+                - 'inline_block:media_text'
+                - 'inline_block:quick_links'
+                - 'inline_block:alert'
+                - 'inline_block:contact_panel'
+              'Council listings':
+                - 'views_block:news-block_1'
+                - 'views_block:events-block_1'
+              'Content fields':
+                - 'field_block:node:landing_page:field_hero_media'
+                - 'field_block:node:landing_page:field_summary'
+            restricted_categories:
+              - Announcements
+              - Block
+              - 'Content block'
+              - Editoria11y
+              - Forms
+              - Help
+              - 'Lists (Views)'
+              - Menus
+              - 'Menus (Navigation)'
+              - Navigation
+              - System
+              - 'User fields'
+              - core
+
+    # The browser groups blocks by purpose (see the blockcat config) on the
+    # per-page layout screen.
+    layout_builder_browser.settings:
+      simpleConfigUpdate:
+        enabled_section_storages:
+          - overrides
+        use_modal: true
+        auto_added_reusable_block_content_bundles: []
+
+    # Editors and publishers can change landing page layouts and add blocks.
+    # Publishing still goes through the editorial workflow.
+    user.role.editor:
+      grantPermissions:
+        - 'configure editable landing_page node layout overrides'
+        - 'create and edit custom blocks'
+    user.role.publisher:
+      grantPermissions:
+        - 'configure editable landing_page node layout overrides'
+        - 'create and edit custom blocks'

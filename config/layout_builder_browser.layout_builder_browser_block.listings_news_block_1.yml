@@ -1,0 +1,11 @@
+uuid: d3e03335-d5a5-4bd9-9e24-0fbe9bd3c64e
+langcode: en
+status: true
+dependencies: {  }
+id: listings_news_block_1
+block_id: 'views_block:news-block_1'
+category: listings
+label: 'Latest news'
+image_path: null
+image_alt: null
+weight: 0

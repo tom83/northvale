@@ -1,0 +1,8 @@
+uuid: 4e92eb85-40b2-4b3c-8e6b-d585daef5319
+langcode: en
+status: true
+dependencies: {  }
+id: hero
+label: Hero
+revision: true
+description: 'The large banner at the top of a page: a heading, a short introduction, an image and an optional call to action.'

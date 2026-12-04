@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+id: content_contact_panel
+block_id: 'inline_block:contact_panel'
+category: content
+label: 'Contact panel'
+image_path: null
+image_alt: null
+weight: 2

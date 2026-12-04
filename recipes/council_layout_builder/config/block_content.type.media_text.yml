@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: media_text
+label: 'Media and text'
+revision: true
+description: 'An image or video next to some text.'

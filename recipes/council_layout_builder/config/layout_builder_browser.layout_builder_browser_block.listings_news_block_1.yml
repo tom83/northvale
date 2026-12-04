@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+id: listings_news_block_1
+block_id: 'views_block:news-block_1'
+category: listings
+label: 'Latest news'
+image_path: null
+image_alt: null
+weight: 0

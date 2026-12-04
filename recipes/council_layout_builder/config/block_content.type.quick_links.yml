@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: quick_links
+label: 'Quick links'
+revision: true
+description: 'A short list of related links, for a sidebar.'

@@ -1,0 +1,41 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.media_text
+    - field.field.block_content.media_text.field_body
+    - field.field.block_content.media_text.field_link
+    - field.field.block_content.media_text.field_media
+    - field.field.block_content.media_text.field_media_position
+  module:
+    - link
+    - text
+id: block_content.media_text.default
+targetEntityType: block_content
+bundle: media_text
+mode: default
+content:
+  field_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_media:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_media_position: true

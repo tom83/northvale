@@ -1,0 +1,11 @@
+uuid: f9987fcd-8efc-442d-8c9a-dc3f16b25023
+langcode: en
+status: true
+dependencies: {  }
+id: page_header_hero
+block_id: 'inline_block:hero'
+category: page_header
+label: Hero
+image_path: null
+image_alt: null
+weight: 0

@@ -1,0 +1,21 @@
+uuid: 5a8edef2-558d-4a38-8a2a-2a015fb2e0be
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.content_card.field_content
+    - paragraphs.paragraphs_type.content_card
+id: paragraph.content_card.default
+targetEntityType: paragraph
+bundle: content_card
+mode: default
+content:
+  field_content:
+    type: entity_reference_autocomplete
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

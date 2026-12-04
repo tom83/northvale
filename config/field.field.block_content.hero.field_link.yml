@@ -1,0 +1,23 @@
+uuid: 4e09f96e-aa8a-4ae1-860a-a7afe44cd774
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hero
+    - field.storage.block_content.field_link
+  module:
+    - link
+id: block_content.hero.field_link
+field_name: field_link
+entity_type: block_content
+bundle: hero
+label: 'Call to action'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

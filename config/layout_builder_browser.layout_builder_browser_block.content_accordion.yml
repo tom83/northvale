@@ -1,0 +1,11 @@
+uuid: 0e41b1cd-0a8a-4f32-8fd5-110f019c3009
+langcode: en
+status: true
+dependencies: {  }
+id: content_accordion
+block_id: 'inline_block:accordion'
+category: content
+label: Accordion
+image_path: null
+image_alt: null
+weight: 0

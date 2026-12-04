@@ -1,0 +1,24 @@
+uuid: 7671f79a-835f-437a-a479-bc74baca7940
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hero
+    - field.storage.block_content.field_media
+    - media.type.image
+id: block_content.hero.field_media
+field_name: field_media
+entity_type: block_content
+bundle: hero
+label: Image
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+field_type: entity_reference

@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.media_text
+    - field.storage.block_content.field_body
+    - filter.format.basic_html
+  module:
+    - text
+id: block_content.media_text.field_body
+field_name: field_body
+entity_type: block_content
+bundle: media_text
+label: Text
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+id: page_fields_node_landing_page_field_hero_media
+block_id: 'field_block:node:landing_page:field_hero_media'
+category: page_fields
+label: 'Page image'
+image_path: null
+image_alt: null
+weight: 0

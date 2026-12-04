@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+id: page_header_alert
+block_id: 'inline_block:alert'
+category: page_header
+label: Alert
+image_path: null
+image_alt: null
+weight: 1

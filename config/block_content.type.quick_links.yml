@@ -1,0 +1,8 @@
+uuid: 2a24d39e-509e-476b-b09b-b8dbb9907784
+langcode: en
+status: true
+dependencies: {  }
+id: quick_links
+label: 'Quick links'
+revision: true
+description: 'A short list of related links, for a sidebar.'

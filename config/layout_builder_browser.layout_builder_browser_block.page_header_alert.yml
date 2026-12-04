@@ -1,0 +1,11 @@
+uuid: 0e891753-c9b0-4a81-846f-ea26584668c8
+langcode: en
+status: true
+dependencies: {  }
+id: page_header_alert
+block_id: 'inline_block:alert'
+category: page_header
+label: Alert
+image_path: null
+image_alt: null
+weight: 1

@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: card_grid
+label: 'Card grid'
+revision: true
+description: 'A grid of cards, each pointing to a page on this site or anywhere else.'

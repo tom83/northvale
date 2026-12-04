@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: content_card
+label: 'Content card'
+icon_uuid: null
+icon_default: null
+description: 'A card for a page on this site, using its title, summary and image.'
+behavior_plugins: {  }

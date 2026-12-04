@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: contact_panel
+label: 'Contact panel'
+revision: true
+description: "A location's address, phone number and email address."

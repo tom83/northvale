@@ -1,0 +1,10 @@
+uuid: ae9e1944-c4d0-4779-87ee-e9c0eff3668b
+langcode: en
+status: true
+dependencies: {  }
+id: listings
+label: Listings
+weight: 3
+opened: true
+image_path: null
+image_alt: null

@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+id: listings_events_block_1
+block_id: 'views_block:events-block_1'
+category: listings
+label: 'Upcoming events'
+image_path: null
+image_alt: null
+weight: 1

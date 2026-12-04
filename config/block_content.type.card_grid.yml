@@ -1,0 +1,8 @@
+uuid: 6f4a08cb-ce1d-4325-a13f-a9c8e3ec803f
+langcode: en
+status: true
+dependencies: {  }
+id: card_grid
+label: 'Card grid'
+revision: true
+description: 'A grid of cards, each pointing to a page on this site or anywhere else.'

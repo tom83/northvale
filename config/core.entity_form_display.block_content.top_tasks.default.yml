@@ -1,0 +1,29 @@
+uuid: 5690b68e-03c5-496c-8aca-45e9451a0c36
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.top_tasks
+    - field.field.block_content.top_tasks.field_links
+  module:
+    - link
+id: block_content.top_tasks.default
+targetEntityType: block_content
+bundle: top_tasks
+mode: default
+content:
+  field_links:
+    type: link_default
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

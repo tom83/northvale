@@ -1,0 +1,22 @@
+uuid: 135912b2-077e-401f-b667-dd6aa60dfcfd
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.quick_links
+    - field.field.block_content.quick_links.field_links
+  module:
+    - link
+id: block_content.quick_links.default
+targetEntityType: block_content
+bundle: quick_links
+mode: default
+content:
+  field_links:
+    type: link
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

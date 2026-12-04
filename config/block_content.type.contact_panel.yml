@@ -1,0 +1,8 @@
+uuid: a5a7809f-e362-4d71-b738-825b7899bbe4
+langcode: en
+status: true
+dependencies: {  }
+id: contact_panel
+label: 'Contact panel'
+revision: true
+description: "A location's address, phone number and email address."

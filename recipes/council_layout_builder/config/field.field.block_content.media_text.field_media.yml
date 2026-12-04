@@ -1,0 +1,25 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.media_text
+    - field.storage.block_content.field_media
+    - media.type.image
+    - media.type.remote_video
+id: block_content.media_text.field_media
+field_name: field_media
+entity_type: block_content
+bundle: media_text
+label: 'Image or video'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+      remote_video: remote_video
+field_type: entity_reference

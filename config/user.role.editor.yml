@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - core.entity_view_display.node.landing_page.default
     - filter.format.basic_html
     - media.type.document
     - media.type.image
@@ -19,6 +20,7 @@ dependencies:
     - contextual
     - editoria11y
     - filter
+    - layout_builder
     - media
     - navigation
     - node
@@ -33,6 +35,8 @@ permissions:
   - 'access contextual links'
   - 'access media overview'
   - 'access navigation'
+  - 'configure editable landing_page node layout overrides'
+  - 'create and edit custom blocks'
   - 'create document media'
   - 'create event content'
   - 'create guide content'

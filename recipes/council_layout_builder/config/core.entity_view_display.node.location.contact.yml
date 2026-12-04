@@ -1,0 +1,51 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.contact
+    - field.field.node.location.body
+    - field.field.node.location.field_address
+    - field.field.node.location.field_email
+    - field.field.node.location.field_facilities
+    - field.field.node.location.field_geolocation
+    - field.field.node.location.field_phone
+    - field.field.node.location.field_summary
+    - node.type.location
+  module:
+    - address
+    - telephone
+    - user
+id: node.location.contact
+targetEntityType: node
+bundle: location
+mode: contact
+content:
+  field_address:
+    type: address_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_email:
+    type: email_mailto
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_phone:
+    type: telephone_link
+    label: inline
+    settings:
+      title: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  content_moderation_control: true
+  field_facilities: true
+  field_geolocation: true
+  field_summary: true
+  links: true
