@@ -1,0 +1,23 @@
+uuid: ba6ae2fd-5d52-45c5-9ba2-671180fa594c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.media_text
+    - field.storage.block_content.field_media_position
+  module:
+    - options
+id: block_content.media_text.field_media_position
+field_name: field_media_position
+entity_type: block_content
+bundle: media_text
+label: 'Image or video position'
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: start
+default_value_callback: ''
+settings: {  }
+field_type: list_string

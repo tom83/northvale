@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.alert
+    - field.storage.block_content.field_alert_level
+  module:
+    - options
+id: block_content.alert.field_alert_level
+field_name: field_alert_level
+entity_type: block_content
+bundle: alert
+label: Level
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: info
+default_value_callback: ''
+settings: {  }
+field_type: list_string

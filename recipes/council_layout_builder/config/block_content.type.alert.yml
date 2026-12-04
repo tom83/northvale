@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: alert
+label: Alert
+revision: true
+description: 'An important notice, such as a service disruption.'

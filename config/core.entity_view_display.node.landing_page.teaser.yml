@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - field.field.node.landing_page.field_hero_media
     - field.field.node.landing_page.field_summary
+    - field.field.node.landing_page.layout_builder__layout
     - node.type.landing_page
   module:
     - user
@@ -16,6 +17,11 @@ targetEntityType: node
 bundle: landing_page
 mode: teaser
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_summary:
     type: basic_string
     label: hidden
@@ -25,4 +31,5 @@ content:
     region: content
 hidden:
   field_hero_media: true
+  layout_builder__layout: true
   links: true

@@ -1,0 +1,8 @@
+uuid: e8c1ef5d-5c2e-49da-86d2-bf019d7b7889
+langcode: en
+status: true
+dependencies: {  }
+id: media_text
+label: 'Media and text'
+revision: true
+description: 'An image or video next to some text.'

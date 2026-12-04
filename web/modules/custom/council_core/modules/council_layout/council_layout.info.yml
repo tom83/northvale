@@ -1,0 +1,11 @@
+name: Council Layout
+type: module
+description: 'Landing page layouts, block templates and a recipe config action for Layout Builder.'
+package: Northvale
+core_version_requirement: ^11.1
+dependencies:
+  - council_core:council_core
+  - drupal:block_content
+  - drupal:layout_builder
+  - drupal:layout_discovery
+  - paragraphs:paragraphs

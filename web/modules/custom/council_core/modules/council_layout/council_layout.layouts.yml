@@ -1,0 +1,39 @@
+# Landing page layouts. Plain markup for now; the theme styles them (Phase 5).
+# Region names describe the content, not the position, so the theme can
+# reflow them on small screens.
+council_one_column:
+  label: 'One column'
+  category: 'Northvale'
+  template: layouts/council-one-column
+  default_region: content
+  icon_map:
+    - [content]
+  regions:
+    content:
+      label: Content
+
+council_two_column:
+  label: 'Two columns'
+  category: 'Northvale'
+  template: layouts/council-two-column
+  default_region: first
+  icon_map:
+    - [first, second]
+  regions:
+    first:
+      label: 'First column'
+    second:
+      label: 'Second column'
+
+council_main_sidebar:
+  label: 'Main content and sidebar'
+  category: 'Northvale'
+  template: layouts/council-main-sidebar
+  default_region: main
+  icon_map:
+    - [main, main, sidebar]
+  regions:
+    main:
+      label: 'Main content'
+    sidebar:
+      label: Sidebar

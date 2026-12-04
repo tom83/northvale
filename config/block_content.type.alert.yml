@@ -1,0 +1,8 @@
+uuid: 2cdec9d4-c755-49a5-b074-e0e28594a14c
+langcode: en
+status: true
+dependencies: {  }
+id: alert
+label: Alert
+revision: true
+description: 'An important notice, such as a service disruption.'

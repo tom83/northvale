@@ -1,0 +1,10 @@
+uuid: c13258ef-9b61-4eba-ab4d-ca2b568e8a4b
+langcode: en
+status: true
+dependencies: {  }
+id: page_fields
+label: 'This page'
+weight: 4
+opened: true
+image_path: null
+image_alt: null

@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * An alert block. The level ("Warning") is printed as text, so it isn't
+ * shown by colour alone; the class lets the theme style each level.
+ *
+ * Not role="alert": the notice is part of the page, not a live update.
+ *
+ * Plain markup for now; the theme styles it (Phase 5).
+ *
+ * Available variables: see block.html.twig.
+ */
+#}
+{% set level = content['#block_content'].field_alert_level.value %}
+<div{{ attributes.addClass('block', 'alert', 'alert--' ~ level|clean_class) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {{ content }}
+</div>

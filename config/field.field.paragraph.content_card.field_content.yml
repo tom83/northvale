@@ -1,0 +1,37 @@
+uuid: 0fed1f4f-815d-4ab4-9185-bceb7ecf6c5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - node.type.event
+    - node.type.guide
+    - node.type.landing_page
+    - node.type.location
+    - node.type.news
+    - node.type.service
+    - paragraphs.paragraphs_type.content_card
+id: paragraph.content_card.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: content_card
+label: Page
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+      guide: guide
+      landing_page: landing_page
+      news: news
+      event: event
+      location: location
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

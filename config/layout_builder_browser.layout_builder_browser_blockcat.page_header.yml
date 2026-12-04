@@ -1,0 +1,10 @@
+uuid: 7822c3c6-4e82-426f-b860-47fc2e5f4993
+langcode: en
+status: true
+dependencies: {  }
+id: page_header
+label: 'Page header'
+weight: 0
+opened: true
+image_path: null
+image_alt: null

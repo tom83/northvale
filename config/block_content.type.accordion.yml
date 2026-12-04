@@ -1,0 +1,8 @@
+uuid: 6ff0c87f-03d5-44f3-82f3-9748dcc31434
+langcode: en
+status: true
+dependencies: {  }
+id: accordion
+label: Accordion
+revision: true
+description: 'Sections that open and close, for answers to common questions.'

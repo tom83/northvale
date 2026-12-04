@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: hero
+label: Hero
+revision: true
+description: 'The large banner at the top of a page: a heading, a short introduction, an image and an optional call to action.'

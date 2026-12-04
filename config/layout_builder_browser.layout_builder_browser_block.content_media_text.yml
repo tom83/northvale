@@ -1,0 +1,11 @@
+uuid: 4ea35229-a203-4b51-b451-debc5e29a88d
+langcode: en
+status: true
+dependencies: {  }
+id: content_media_text
+block_id: 'inline_block:media_text'
+category: content
+label: 'Media and text'
+image_path: null
+image_alt: null
+weight: 1

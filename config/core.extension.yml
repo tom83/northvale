@@ -6,10 +6,12 @@ module:
   automated_cron: 0
   big_pipe: 0
   block: 0
+  block_content: 0
   ckeditor5: 0
   content_moderation: 0
   contextual: 0
   council_core: 0
+  council_layout: 0
   council_tome: 0
   crop: 0
   datetime: 0
@@ -17,6 +19,7 @@ module:
   dynamic_page_cache: 0
   editor: 0
   editoria11y: 0
+  entity_reference_revisions: 0
   field: 0
   field_ui: 0
   file: 0
@@ -26,6 +29,8 @@ module:
   help: 0
   image: 0
   layout_builder: 0
+  layout_builder_browser: 0
+  layout_builder_restrictions: 0
   layout_discovery: 0
   leaflet: 0
   link: 0
@@ -62,6 +67,7 @@ module:
   workflows: 0
   pathauto: 1
   views: 10
+  paragraphs: 11
   minimal: 1000
 theme:
   stark: 0

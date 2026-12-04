@@ -1,0 +1,21 @@
+{#
+/**
+ * @file
+ * One accordion section, as a native disclosure: works without JavaScript
+ * and is announced as expandable by screen readers.
+ *
+ * Plain markup for now; the theme styles it (Phase 5).
+ *
+ * Available variables:
+ * - paragraph: The paragraph entity.
+ * - content: The rendered fields, apart from the heading, which is the
+ *   summary.
+ * - attributes: HTML attributes for the wrapper.
+ */
+#}
+<details{{ attributes.addClass('accordion__item') }}>
+  <summary class="accordion__heading">{{ paragraph.field_heading.value }}</summary>
+  <div class="accordion__body">
+    {{ content|without('field_heading') }}
+  </div>
+</details>

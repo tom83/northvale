@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+id: page_header_hero
+block_id: 'inline_block:hero'
+category: page_header
+label: Hero
+image_path: null
+image_alt: null
+weight: 0

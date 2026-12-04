@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.top_tasks
+    - field.field.block_content.top_tasks.field_links
+  module:
+    - link
+id: block_content.top_tasks.default
+targetEntityType: block_content
+bundle: top_tasks
+mode: default
+content:
+  field_links:
+    type: link
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

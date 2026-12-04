@@ -1,0 +1,10 @@
+uuid: fb4cd5c4-d25a-4745-869d-f2ff8ae8ae35
+langcode: en
+status: true
+dependencies: {  }
+id: accordion_item
+label: 'Accordion item'
+icon_uuid: null
+icon_default: null
+description: 'One section of an accordion: a heading and the text revealed under it.'
+behavior_plugins: {  }

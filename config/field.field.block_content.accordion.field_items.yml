@@ -1,0 +1,31 @@
+uuid: 953208d2-c5ab-4b71-a9c0-e50d2febd9e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.accordion
+    - field.storage.block_content.field_items
+    - paragraphs.paragraphs_type.accordion_item
+  module:
+    - entity_reference_revisions
+id: block_content.accordion.field_items
+field_name: field_items
+entity_type: block_content
+bundle: accordion
+label: Sections
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      accordion_item: accordion_item
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_item:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

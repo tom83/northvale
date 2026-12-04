@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * A media and text block. The class says whether the image or video comes
+ * first or last; the theme lays it out (Phase 5). Source order is always
+ * media then text.
+ *
+ * Available variables: see block.html.twig.
+ */
+#}
+{% set position = content['#block_content'].field_media_position.value ?: 'start' %}
+<div{{ attributes.addClass('block', 'media-text', 'media-text--media-' ~ position|clean_class) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {{ content }}
+</div>

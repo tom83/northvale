@@ -1,0 +1,11 @@
+uuid: 39bab3ec-611a-435e-8b26-0b0785e14fd3
+langcode: en
+status: true
+dependencies: {  }
+id: navigation_card_grid
+block_id: 'inline_block:card_grid'
+category: navigation
+label: 'Card grid'
+image_path: null
+image_alt: null
+weight: 2

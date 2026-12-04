@@ -1,0 +1,11 @@
+uuid: 04e2b636-c81f-4cbb-88c7-a2a045b78966
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.contact
+label: Contact
+description: null
+targetEntityType: node
+cache: true

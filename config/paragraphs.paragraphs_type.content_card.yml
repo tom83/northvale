@@ -1,0 +1,10 @@
+uuid: 9f3c4d89-615e-4456-9ed9-fa54cc53652f
+langcode: en
+status: true
+dependencies: {  }
+id: content_card
+label: 'Content card'
+icon_uuid: null
+icon_default: null
+description: 'A card for a page on this site, using its title, summary and image.'
+behavior_plugins: {  }

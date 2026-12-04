@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * Main content with a sidebar. The sidebar is an <aside>: related, secondary
+ * content such as quick links or a contact panel.
+ *
+ * Available variables:
+ * - content: The regions, keyed by region name.
+ * - attributes: HTML attributes for the layout wrapper.
+ * - region_attributes: HTML attributes for each region, keyed by region name.
+ */
+#}
+{% if content %}
+  <div{{ attributes.addClass('layout', 'layout--main-sidebar') }}>
+    {% if content.main %}
+      <div{{ region_attributes.main.addClass('layout__region', 'layout__region--main') }}>
+        {{ content.main }}
+      </div>
+    {% endif %}
+    {% if content.sidebar %}
+      <aside{{ region_attributes.sidebar.addClass('layout__region', 'layout__region--sidebar') }}>
+        {{ content.sidebar }}
+      </aside>
+    {% endif %}
+  </div>
+{% endif %}

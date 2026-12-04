@@ -1,0 +1,24 @@
+uuid: 0b6f0f0b-12aa-4808-8ba6-1e245309c7a2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.contact_panel
+    - field.storage.block_content.field_location
+    - node.type.location
+id: block_content.contact_panel.field_location
+field_name: field_location
+entity_type: block_content
+bundle: contact_panel
+label: Location
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      location: location
+field_type: entity_reference

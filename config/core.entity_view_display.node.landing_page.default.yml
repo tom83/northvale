@@ -5,31 +5,106 @@ dependencies:
   config:
     - field.field.node.landing_page.field_hero_media
     - field.field.node.landing_page.field_summary
+    - field.field.node.landing_page.layout_builder__layout
     - node.type.landing_page
   module:
+    - council_layout
+    - layout_builder
+    - layout_builder_restrictions
     - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: true
+    sections:
+      -
+        layout_id: council_one_column
+        layout_settings:
+          label: ''
+        components:
+          c234abb0-d074-4926-bdf4-a49e00a4eade:
+            uuid: c234abb0-d074-4926-bdf4-a49e00a4eade
+            region: content
+            configuration:
+              id: 'field_block:node:landing_page:field_hero_media'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                  link: false
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              weight: 0
+          83b95eaa-b238-40e4-8862-12054cfc2311:
+            uuid: 83b95eaa-b238-40e4-8862-12054cfc2311
+            region: content
+            configuration:
+              id: 'field_block:node:landing_page:field_summary'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              weight: 1
+        third_party_settings: {  }
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts:
+        - council_one_column
+        - council_two_column
+        - council_main_sidebar
+      denylisted_blocks: {  }
+      allowlisted_blocks:
+        'Inline blocks':
+          - 'inline_block:hero'
+          - 'inline_block:top_tasks'
+          - 'inline_block:card_grid'
+          - 'inline_block:accordion'
+          - 'inline_block:media_text'
+          - 'inline_block:quick_links'
+          - 'inline_block:alert'
+          - 'inline_block:contact_panel'
+        'Council listings':
+          - 'views_block:news-block_1'
+          - 'views_block:events-block_1'
+        'Content fields':
+          - 'field_block:node:landing_page:field_hero_media'
+          - 'field_block:node:landing_page:field_summary'
+      restricted_categories:
+        - Announcements
+        - Block
+        - 'Content block'
+        - Editoria11y
+        - Forms
+        - Help
+        - 'Lists (Views)'
+        - Menus
+        - 'Menus (Navigation)'
+        - Navigation
+        - System
+        - 'User fields'
+        - core
 _core:
   default_config_hash: 5VNPD1LuxktkExhlnnrwaTJ3Z_4kWKK5Jl-LBZ-028g
 id: node.landing_page.default
 targetEntityType: node
 bundle: landing_page
 mode: default
-content:
-  field_hero_media:
-    type: entity_reference_entity_view
-    label: hidden
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 0
-    region: content
-  field_summary:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 1
-    region: content
+content: {  }
 hidden:
+  content_moderation_control: true
+  field_hero_media: true
+  field_summary: true
+  layout_builder__layout: true
   links: true

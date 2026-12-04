@@ -1,0 +1,11 @@
+uuid: 42458310-f9a1-4fdd-aea2-8a26a1e3605d
+langcode: en
+status: true
+dependencies: {  }
+id: page_fields_node_landing_page_field_summary
+block_id: 'field_block:node:landing_page:field_summary'
+category: page_fields
+label: 'Page summary'
+image_path: null
+image_alt: null
+weight: 1
