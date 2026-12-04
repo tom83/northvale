@@ -9,7 +9,9 @@ Northvale is a fictional council. This project shows the architecture, content
 modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
-> Status: Phase 0/1. Project scaffold and Tome spike.
+> Status: Phase 2. Content model (`recipes/council_content_model`): content
+> types, taxonomies, media, editorial workflow and listing views, with
+> path-based filters such as `/news/topic/{topic}`.
 
 ## How it works
 
