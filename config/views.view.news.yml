@@ -5,9 +5,12 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - node.type.news
+    - taxonomy.vocabulary.topic
   module:
+    - council_core
     - datetime
     - node
+    - taxonomy
     - user
 _core:
   default_config_hash: Vn-IpJOddKytlQHv-_-0BOgq0nSbQmTXmiKsNy5njrI
@@ -192,3 +195,51 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }
+  page_topic:
+    id: page_topic
+    display_title: 'Page: by topic'
+    display_plugin: page
+    position: 4
+    display_options:
+      arguments:
+        tid:
+          id: tid
+          table: taxonomy_index
+          field: tid
+          plugin_id: taxonomy_index_tid
+          default_action: 'not found'
+          title_enable: true
+          title: 'News: {{ arguments.tid }}'
+          specify_validation: true
+          validate:
+            type: council_term_slug
+            fail: 'not found'
+          validate_options:
+            bundles:
+              topic: topic
+            access: true
+            operation: view
+            multiple: 0
+          break_phrase: false
+          add_table: false
+          require_value: false
+          reduce_duplicates: false
+      defaults:
+        arguments: false
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            title: '[view:title] | [site:name]'
+          tokenize: false
+      path: news/topic/%
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - taxonomy_term_list

@@ -1,8 +1,10 @@
 name: Council Tome
 type: module
-description: 'Tome Sync integration: exports Layout Builder overrides and their inline blocks so they survive a rebuild.'
+description: 'Tome integration: exports Layout Builder overrides and their inline blocks so they survive a rebuild, and adds term-filtered listing pages to the static export.'
 package: Northvale
 core_version_requirement: ^11.1
 dependencies:
+  - council_core:council_core
   - drupal:layout_builder
+  - tome:tome_static
   - tome:tome_sync

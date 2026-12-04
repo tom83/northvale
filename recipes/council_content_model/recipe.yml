@@ -31,6 +31,8 @@ install:
   - pathauto
   - metatag
   - simple_sitemap
+  # Per-display title tags, so filtered listings get the term in <title>.
+  - metatag_views
   - linkit
   - editoria11y
   - focal_point
@@ -42,6 +44,8 @@ install:
   - leaflet
   - smart_date
   - smart_date_recur
+  # Site code: the term-slug validator used by the listing views.
+  - council_core
 
 config:
   strict: false

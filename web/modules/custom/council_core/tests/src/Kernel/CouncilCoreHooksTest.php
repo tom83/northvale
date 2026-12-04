@@ -18,7 +18,15 @@ final class CouncilCoreHooksTest extends KernelTestBase {
   /**
    * {@inheritdoc}
    */
-  protected static $modules = ['system', 'help', 'council_core'];
+  protected static $modules = [
+    'system',
+    'help',
+    'path',
+    'path_alias',
+    'token',
+    'pathauto',
+    'council_core',
+  ];
 
   /**
    * The help hook returns text for the module's own help page only.

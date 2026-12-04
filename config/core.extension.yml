@@ -35,6 +35,7 @@ module:
   menu_link_content: 0
   menu_ui: 0
   metatag: 0
+  metatag_views: 0
   navigation: 0
   node: 0
   options: 0

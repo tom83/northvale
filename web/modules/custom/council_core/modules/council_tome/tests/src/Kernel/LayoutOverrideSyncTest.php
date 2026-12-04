@@ -44,6 +44,11 @@ final class LayoutOverrideSyncTest extends KernelTestBase {
     'layout_builder',
     'tome_base',
     'tome_sync',
+    'path',
+    'path_alias',
+    'token',
+    'pathauto',
+    'council_core',
     'council_tome',
   ];
 
@@ -62,6 +67,7 @@ final class LayoutOverrideSyncTest extends KernelTestBase {
     $this->installEntitySchema('node');
     $this->installEntitySchema('block_content');
     $this->installEntitySchema('file');
+    $this->installEntitySchema('path_alias');
     $this->installSchema('node', ['node_access']);
     $this->installSchema('file', ['file_usage']);
     $this->installSchema('layout_builder', ['inline_block_usage']);
