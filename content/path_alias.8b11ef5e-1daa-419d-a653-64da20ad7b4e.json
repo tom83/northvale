@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "8b11ef5e-1daa-419d-a653-64da20ad7b4e"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/locations\/northvale-town-hall"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

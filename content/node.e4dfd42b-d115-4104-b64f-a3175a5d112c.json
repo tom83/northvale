@@ -1,0 +1,141 @@
+{
+    "uuid": [
+        {
+            "value": "e4dfd42b-d115-4104-b64f-a3175a5d112c"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "event",
+            "target_type": "node_type",
+            "target_uuid": "81365c61-d7b5-4eae-8d59-1ed20ee29e48"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Full council meeting"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/events\/full-council-meeting",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Members of the public are welcome to watch from the public gallery. The agenda is published a week before the meeting.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Members of the public are welcome to watch from the public gallery. The agenda is published a week before the meeting.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_audience": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "eeeb808d-cb72-485a-a37d-32299b04e8ef"
+        }
+    ],
+    "field_booking_link": [],
+    "field_cost": [
+        {
+            "value": "Free"
+        }
+    ],
+    "field_event_date": [
+        {
+            "value": "2026-12-16T18:30:00+00:00",
+            "end_value": "2026-12-16T21:00:00+00:00",
+            "duration": 150,
+            "rrule": null,
+            "rrule_index": null,
+            "timezone": ""
+        }
+    ],
+    "field_event_type": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "4df41653-9d50-4ec3-bce0-c683407c9430"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "All 42 councillors meet to make decisions on the budget and council policies."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        }
+    ],
+    "field_venue": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ]
+}

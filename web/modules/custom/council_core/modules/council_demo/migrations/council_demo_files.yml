@@ -1,0 +1,41 @@
+id: council_demo_files
+label: 'Demo image files'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/images.csv
+  ids:
+    - id
+  constants:
+    # Relative to the Drupal root, where Drush runs migrations.
+    source_dir: modules/custom/council_core/modules/council_demo/data/images
+    destination_dir: 'public://demo'
+process:
+  _source:
+    plugin: concat
+    source:
+      - constants/source_dir
+      - file
+    delimiter: /
+  _destination:
+    plugin: concat
+    source:
+      - constants/destination_dir
+      - file
+    delimiter: /
+  uri:
+    plugin: file_copy
+    source:
+      - '@_source'
+      - '@_destination'
+    file_exists: replace
+  filename: file
+  status:
+    plugin: default_value
+    default_value: 1
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: entity:file

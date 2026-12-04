@@ -1,0 +1,141 @@
+{
+    "uuid": [
+        {
+            "value": "9eeb7f87-5aae-428b-bf2e-6f9616b6a4c9"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Apply for a council tax discount"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/apply-council-tax-discount",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "field_eligibility": [
+        {
+            "value": "<p>You can get a 25% discount if you are the only adult in your home.<\/p><p>Full-time students and some carers do not count as adults for council tax.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>You can get a 25% discount if you are the only adult in your home.<\/p><p>Full-time students and some carers do not count as adults for council tax.<\/p>"
+        }
+    ],
+    "field_last_reviewed": [
+        {
+            "value": "2026-10-05"
+        }
+    ],
+    "field_related_services": [
+        {
+            "target_type": "node",
+            "target_uuid": "8532a90a-9f86-4ade-ac1e-53d609660e05"
+        }
+    ],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "8c3120dd-c677-4dbe-a385-4455a2eea509"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Check which discounts and exemptions you could get.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Check which discounts and exemptions you could get.<\/p>"
+        },
+        {
+            "value": "<p>Apply online. You'll need your council tax account number.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Apply online. You'll need your council tax account number.<\/p>"
+        },
+        {
+            "value": "<p>We'll send you a new bill if your discount is approved.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>We'll send you a new bill if your discount is approved.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "You might pay less council tax if you live alone, are a student or a carer, or are on a low income."
+        }
+    ]
+}

@@ -1,0 +1,118 @@
+{
+    "uuid": [
+        {
+            "value": "bdeb931e-d401-44a0-8d42-951a87a2688a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "news",
+            "target_type": "node_type",
+            "target_uuid": "1ee47b6d-05b8-40f4-81cb-8c7408517b0e"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Grants for small businesses on the high street"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-10-30T09:00:00+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/news\/2026\/grants-small-businesses-high-street",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>The Shopfront Improvement Fund offers grants of up to \u00a35,000 to independent businesses in Northvale's town centres.<\/p><p>Grants can pay for repairs, painting, signs and lighting. Applications close at the end of next month.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>The Shopfront Improvement Fund offers grants of up to \u00a35,000 to independent businesses in Northvale's town centres.<\/p><p>Grants can pay for repairs, painting, signs and lighting. Applications close at the end of next month.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_date": [
+        {
+            "value": "2026-10-30"
+        }
+    ],
+    "field_hero_media": [
+        {
+            "target_type": "media",
+            "target_uuid": "079d2072-8303-4694-94ff-2ae096b0185d"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Independent shops and caf\u00e9s can apply for grants of up to \u00a35,000 to improve their shopfronts."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "e6d90b2f-9b3c-4ce0-af63-5bf8ac30847a"
+        }
+    ]
+}

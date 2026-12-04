@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e1a4f55e-69fc-4d6d-b4f7-19ac2ab74446"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/be099f29-5658-4514-bfab-8814bee50dc2"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/guides\/guide-recycling-home"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

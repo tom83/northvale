@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "61bb2b5e-a2b9-4fca-9c26-8c55c92a474a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/a8b767f0-a8f1-4bc2-a51a-35131fb44a19"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/book-bulky-waste-collection"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

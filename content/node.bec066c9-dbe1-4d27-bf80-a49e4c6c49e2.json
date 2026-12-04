@@ -1,0 +1,118 @@
+{
+    "uuid": [
+        {
+            "value": "bec066c9-dbe1-4d27-bf80-a49e4c6c49e2"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "news",
+            "target_type": "node_type",
+            "target_uuid": "1ee47b6d-05b8-40f4-81cb-8c7408517b0e"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Ashby Cross Leisure Centre pool reopens"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-11-22T11:30:00+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/news\/2026\/ashby-cross-leisure-centre-pool-reopens",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Ashby Cross Leisure Centre's pool has reopened after a refurbishment. The work included a new changing village, accessible changing rooms and a pool hoist.<\/p><p>Swimming lessons restart next week.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Ashby Cross Leisure Centre's pool has reopened after a refurbishment. The work included a new changing village, accessible changing rooms and a pool hoist.<\/p><p>Swimming lessons restart next week.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_date": [
+        {
+            "value": "2026-11-22"
+        }
+    ],
+    "field_hero_media": [
+        {
+            "target_type": "media",
+            "target_uuid": "4ac05ded-d05a-4e63-a1a7-5d858c3d063b"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "The pool has reopened after a six-week refurbishment, with a new changing village and pool hoist."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "a058fe87-b55c-44f3-bd2c-3a6089d2b980"
+        }
+    ]
+}

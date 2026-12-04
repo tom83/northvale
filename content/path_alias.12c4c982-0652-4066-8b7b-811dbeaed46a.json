@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "12c4c982-0652-4066-8b7b-811dbeaed46a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/a1296a0f-5264-4bab-b6c0-8f3458cba71c"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/category\/parking-and-roads"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

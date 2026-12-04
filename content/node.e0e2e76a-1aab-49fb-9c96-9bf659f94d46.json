@@ -1,0 +1,207 @@
+{
+    "uuid": [
+        {
+            "value": "e0e2e76a-1aab-49fb-9c96-9bf659f94d46"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "landing_page",
+            "target_type": "node_type",
+            "target_uuid": "ee396440-7216-47fa-81a8-ef2cde51a01c"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Bins and recycling"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/bins-and-recycling",
+            "langcode": "en"
+        }
+    ],
+    "field_hero_media": [],
+    "field_summary": [
+        {
+            "value": "Collection days, bins, bulky waste and the recycling centre."
+        }
+    ],
+    "layout_builder__layout": [
+        {
+            "layout_id": "council_one_column",
+            "layout_settings": {
+                "label": ""
+            },
+            "components": {
+                "0e9363fa-fd47-46ed-ae79-d3afc62036d0": {
+                    "uuid": "0e9363fa-fd47-46ed-ae79-d3afc62036d0",
+                    "region": "content",
+                    "configuration": {
+                        "id": "inline_block:alert",
+                        "label": "",
+                        "label_display": "0",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "743ee382-c06b-4ffd-b1a9-e28a0cca8e6e"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "445fd85b-838e-49f6-a942-b59da8468944": {
+                    "uuid": "445fd85b-838e-49f6-a942-b59da8468944",
+                    "region": "content",
+                    "configuration": {
+                        "id": "inline_block:top_tasks",
+                        "label": "",
+                        "label_display": "0",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "b4d03203-2f72-4d0c-ac35-acb72e840c14"
+                    },
+                    "weight": 0,
+                    "additional": []
+                }
+            },
+            "third_party_settings": []
+        },
+        {
+            "layout_id": "council_two_column",
+            "layout_settings": {
+                "label": ""
+            },
+            "components": {
+                "a3630189-da57-4618-80a7-798e5dbfe472": {
+                    "uuid": "a3630189-da57-4618-80a7-798e5dbfe472",
+                    "region": "first",
+                    "configuration": {
+                        "id": "inline_block:card_grid",
+                        "label": "More bin services",
+                        "label_display": "visible",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "5ae2176e-2770-4280-bd6a-c744d7bf07f5"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "feb9096d-3a8d-4eb4-839a-28d61b61ef89": {
+                    "uuid": "feb9096d-3a8d-4eb4-839a-28d61b61ef89",
+                    "region": "second",
+                    "configuration": {
+                        "id": "inline_block:media_text",
+                        "label": "",
+                        "label_display": "0",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "378fdfd2-32ad-4212-9b8e-2748c974d1f3"
+                    },
+                    "weight": 0,
+                    "additional": []
+                }
+            },
+            "third_party_settings": []
+        },
+        {
+            "layout_id": "council_main_sidebar",
+            "layout_settings": {
+                "label": ""
+            },
+            "components": {
+                "6c29a473-de8b-49ab-98a2-38e0aebed928": {
+                    "uuid": "6c29a473-de8b-49ab-98a2-38e0aebed928",
+                    "region": "main",
+                    "configuration": {
+                        "id": "inline_block:accordion",
+                        "label": "Common questions",
+                        "label_display": "visible",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "47f3b8e3-563e-4ce5-9cd9-b8e3b9cf9afd"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "dbca996b-fa20-4585-bd78-62a849ef6da4": {
+                    "uuid": "dbca996b-fa20-4585-bd78-62a849ef6da4",
+                    "region": "sidebar",
+                    "configuration": {
+                        "id": "inline_block:contact_panel",
+                        "label": "Recycling centre",
+                        "label_display": "visible",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "3dd4893d-eae2-43bc-a198-4c6eb7167e32"
+                    },
+                    "weight": 0,
+                    "additional": []
+                }
+            },
+            "third_party_settings": []
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "uuid": [
+        {
+            "value": "9ad9eab5-e6c6-46eb-853d-de0b741a2564"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "filename": [
+        {
+            "value": "morning-hills.jpg"
+        }
+    ],
+    "uri": [
+        {
+            "value": "public:\/\/demo\/morning-hills.jpg",
+            "url": "\/sites\/default\/files\/demo\/morning-hills.jpg"
+        }
+    ],
+    "filemime": [
+        {
+            "value": "image\/jpeg"
+        }
+    ],
+    "filesize": [
+        {
+            "value": 31547
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ]
+}

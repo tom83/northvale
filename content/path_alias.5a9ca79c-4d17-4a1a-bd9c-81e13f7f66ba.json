@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "5a9ca79c-4d17-4a1a-bd9c-81e13f7f66ba"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/bf61f64d-8a04-4ba0-8091-ce83b23ab942"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/comment-planning-application"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

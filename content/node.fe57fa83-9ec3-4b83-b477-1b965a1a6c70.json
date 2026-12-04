@@ -1,0 +1,136 @@
+{
+    "uuid": [
+        {
+            "value": "fe57fa83-9ec3-4b83-b477-1b965a1a6c70"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Apply for a resident parking permit"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/apply-resident-parking-permit",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "field_eligibility": [
+        {
+            "value": "<p>You must live in a residents' parking zone and have a vehicle registered at your address.<\/p><p>The first permit costs \u00a340 a year. A second permit costs \u00a380 a year.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>You must live in a residents' parking zone and have a vehicle registered at your address.<\/p><p>The first permit costs \u00a340 a year. A second permit costs \u00a380 a year.<\/p>"
+        }
+    ],
+    "field_last_reviewed": [
+        {
+            "value": "2026-09-05"
+        }
+    ],
+    "field_related_services": [],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "a1296a0f-5264-4bab-b6c0-8f3458cba71c"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Check that your street is in a parking zone.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Check that your street is in a parking zone.<\/p>"
+        },
+        {
+            "value": "<p>Apply online with your vehicle registration and proof of address.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Apply online with your vehicle registration and proof of address.<\/p>"
+        },
+        {
+            "value": "<p>Your permit is digital, so there is nothing to display in your car.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Your permit is digital, so there is nothing to display in your car.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Get a permit to park in a residents' parking zone near your home."
+        }
+    ]
+}

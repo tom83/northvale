@@ -1,0 +1,125 @@
+{
+    "uuid": [
+        {
+            "value": "bf61f64d-8a04-4ba0-8091-ce83b23ab942"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Comment on a planning application"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/comment-planning-application",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [],
+    "field_eligibility": [],
+    "field_last_reviewed": [
+        {
+            "value": "2026-10-15"
+        }
+    ],
+    "field_related_services": [],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "153e38f5-f6b5-480f-96d7-332108c13989"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Find the application using its reference number or address.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Find the application using its reference number or address.<\/p>"
+        },
+        {
+            "value": "<p>Read the plans and documents.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Read the plans and documents.<\/p>"
+        },
+        {
+            "value": "<p>Send your comments within 21 days of the application being published. Comments are public.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Send your comments within 21 days of the application being published. Comments are public.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Have your say on planning applications near you before a decision is made."
+        }
+    ]
+}

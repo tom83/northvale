@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "4abd928c-32d8-484b-9d44-c0e8f4e09d9b"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/c0d92bc3-77be-4b51-8103-89231706bfbf"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/join-housing-register"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "uuid": [
+        {
+            "value": "77afb4cf-f1cd-4142-9c33-a8b65cc682d2"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "filename": [
+        {
+            "value": "evening-hills.jpg"
+        }
+    ],
+    "uri": [
+        {
+            "value": "public:\/\/demo\/evening-hills.jpg",
+            "url": "\/sites\/default\/files\/demo\/evening-hills.jpg"
+        }
+    ],
+    "filemime": [
+        {
+            "value": "image\/jpeg"
+        }
+    ],
+    "filesize": [
+        {
+            "value": 33705
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ]
+}

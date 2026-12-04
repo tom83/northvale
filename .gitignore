@@ -47,4 +47,6 @@
 /html/
 
 # NOT ignored on purpose: /config, /content, /files (Tome Sync source of truth)
+# ...except the .htaccess Drupal writes into every files directory.
+/files/**/.htaccess
 /.editorconfig

@@ -1,0 +1,45 @@
+# Addresses have no postcode: any valid one might be a real place. Phone
+# numbers are in Ofcom's range for drama (01632 960xxx).
+id: council_demo_locations
+label: 'Demo locations'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/locations.csv
+  ids:
+    - id
+  constants:
+    country: GB
+process:
+  type:
+    plugin: default_value
+    default_value: location
+  title: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  moderation_state:
+    plugin: default_value
+    default_value: published
+  field_summary: summary
+  body:
+    plugin: council_formatted_text
+    source: body
+  field_address/country_code: constants/country
+  field_address/organization: organisation
+  field_address/address_line1: address_line1
+  field_address/address_line2: address_line2
+  field_address/locality: town
+  field_phone: phone
+  field_email: email
+  field_facilities:
+    - plugin: skip_on_empty
+      method: process
+      source: facilities
+    - plugin: explode
+      delimiter: ;
+    - plugin: callback
+      callable: trim
+destination:
+  plugin: entity:node

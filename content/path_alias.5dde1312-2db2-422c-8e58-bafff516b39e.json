@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "5dde1312-2db2-422c-8e58-bafff516b39e"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/8a4958d1-65b6-4894-b627-20e05ffee1ee"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/order-new-or-replacement-bin"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

@@ -1,0 +1,141 @@
+{
+    "uuid": [
+        {
+            "value": "da5322cb-4c99-46fe-8504-86cbb7036540"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Visit a recycling centre"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/visit-recycling-centre",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "bb217da3-3c51-46de-835e-08b7cf907cd9"
+        }
+    ],
+    "field_eligibility": [
+        {
+            "value": "<p>The centre is free for Northvale residents bringing household waste. Bring proof of address.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>The centre is free for Northvale residents bringing household waste. Bring proof of address.<\/p>"
+        }
+    ],
+    "field_last_reviewed": [
+        {
+            "value": "2026-11-24"
+        }
+    ],
+    "field_related_services": [
+        {
+            "target_type": "node",
+            "target_uuid": "a8b767f0-a8f1-4bc2-a51a-35131fb44a19"
+        }
+    ],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Check what you can take. Most household waste can be recycled at the centre.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Check what you can take. Most household waste can be recycled at the centre.<\/p>"
+        },
+        {
+            "value": "<p>Sort your waste before you arrive to save time.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Sort your waste before you arrive to save time.<\/p>"
+        },
+        {
+            "value": "<p>Vans and trailers must apply for a permit first.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Vans and trailers must apply for a permit first.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Take household waste and recycling that does not fit in your bins to Fernbridge Recycling Centre."
+        }
+    ]
+}

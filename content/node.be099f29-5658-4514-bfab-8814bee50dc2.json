@@ -1,0 +1,122 @@
+{
+    "uuid": [
+        {
+            "value": "be099f29-5658-4514-bfab-8814bee50dc2"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "guide",
+            "target_type": "node_type",
+            "target_uuid": "c13bbbd3-7d2a-4113-86e4-181d122f0105"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "A guide to recycling at home"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/guides\/guide-recycling-home",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<h2>Blue bin: recycling<\/h2><p>Paper, card, plastic bottles, pots, tubs and trays, food and drink cans, and glass bottles and jars. Rinse everything and keep it loose, not in bags.<\/p><h2>Food caddy<\/h2><p>All cooked and uncooked food, including bones, peelings and tea bags.<\/p><h2>Black bin: general waste<\/h2><p>Anything that can't be recycled, such as nappies, crisp packets and polystyrene.<\/p><h2>Everything else<\/h2><p>Take batteries, small electrical items, textiles and garden waste to a recycling centre.<\/p>",
+            "format": "basic_html",
+            "processed": "<h2>Blue bin: recycling<\/h2><p>Paper, card, plastic bottles, pots, tubs and trays, food and drink cans, and glass bottles and jars. Rinse everything and keep it loose, not in bags.<\/p><h2>Food caddy<\/h2><p>All cooked and uncooked food, including bones, peelings and tea bags.<\/p><h2>Black bin: general waste<\/h2><p>Anything that can't be recycled, such as nappies, crisp packets and polystyrene.<\/p><h2>Everything else<\/h2><p>Take batteries, small electrical items, textiles and garden waste to a recycling centre.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_attachments": [],
+    "field_related_content": [
+        {
+            "target_type": "node",
+            "target_uuid": "4b829830-6c74-47f9-a917-7d6c2b3cd241"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "da5322cb-4c99-46fe-8504-86cbb7036540"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "22ef6c83-24c1-4e32-a611-d218264805e2"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "What goes in each bin, and how to recycle the things that don't."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "cdb6b7cb-5594-4aad-a84d-69d31075a404"
+        }
+    ]
+}

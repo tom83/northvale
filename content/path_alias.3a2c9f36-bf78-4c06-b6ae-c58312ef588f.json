@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "3a2c9f36-bf78-4c06-b6ae-c58312ef588f"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/3b72137a-8163-4ffa-ac64-bcc72083cda0"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/locations\/northvale-central-library"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

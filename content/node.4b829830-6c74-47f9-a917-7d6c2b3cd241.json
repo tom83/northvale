@@ -1,0 +1,120 @@
+{
+    "uuid": [
+        {
+            "value": "4b829830-6c74-47f9-a917-7d6c2b3cd241"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Check your bin collection day"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/check-your-bin-collection-day",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [],
+    "field_eligibility": [],
+    "field_last_reviewed": [
+        {
+            "value": "2026-11-20"
+        }
+    ],
+    "field_related_services": [],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Look up your street to see your collection day and whether it is a recycling or general waste week.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Look up your street to see your collection day and whether it is a recycling or general waste week.<\/p>"
+        },
+        {
+            "value": "<p>Put your bins out by 7am on collection day, with the lids closed.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Put your bins out by 7am on collection day, with the lids closed.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Find out which bins are collected on which day for your street."
+        }
+    ]
+}

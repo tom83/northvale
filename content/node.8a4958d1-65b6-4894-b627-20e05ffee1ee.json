@@ -1,0 +1,141 @@
+{
+    "uuid": [
+        {
+            "value": "8a4958d1-65b6-4894-b627-20e05ffee1ee"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Order a new or replacement bin"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/order-new-or-replacement-bin",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "field_eligibility": [
+        {
+            "value": "<p>Replacement bins are free if your bin was damaged by our crews. Otherwise there is a charge of \u00a325 per bin.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Replacement bins are free if your bin was damaged by our crews. Otherwise there is a charge of \u00a325 per bin.<\/p>"
+        }
+    ],
+    "field_last_reviewed": [
+        {
+            "value": "2026-11-04"
+        }
+    ],
+    "field_related_services": [
+        {
+            "target_type": "node",
+            "target_uuid": "4b829830-6c74-47f9-a917-7d6c2b3cd241"
+        }
+    ],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Check whether your bin can be repaired. We fix broken lids and wheels for free.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Check whether your bin can be repaired. We fix broken lids and wheels for free.<\/p>"
+        },
+        {
+            "value": "<p>Order your bin online or by phone.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Order your bin online or by phone.<\/p>"
+        },
+        {
+            "value": "<p>We deliver new bins within 10 working days.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>We deliver new bins within 10 working days.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Order a bin if yours is lost, stolen or damaged, or if you have moved into a new home."
+        }
+    ]
+}

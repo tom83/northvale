@@ -1,0 +1,145 @@
+{
+    "uuid": [
+        {
+            "value": "42f48e93-4164-421d-89d7-39ddf87f4463"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "event",
+            "target_type": "node_type",
+            "target_uuid": "81365c61-d7b5-4eae-8d59-1ed20ee29e48"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Family fun swim"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/events\/family-fun-swim",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Children under 8 must be with an adult in the water.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Children under 8 must be with an adult in the water.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_audience": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "65c78e41-1599-4330-b525-da70e6641653"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "0185638d-6c48-4d13-a1d6-8b842fe3cae1"
+        }
+    ],
+    "field_booking_link": [],
+    "field_cost": [
+        {
+            "value": "\u00a33.50 adults, \u00a32 children"
+        }
+    ],
+    "field_event_date": [
+        {
+            "value": "2026-12-20T14:00:00+00:00",
+            "end_value": "2026-12-20T16:00:00+00:00",
+            "duration": 120,
+            "rrule": null,
+            "rrule_index": null,
+            "timezone": ""
+        }
+    ],
+    "field_event_type": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "cf2fd515-6fa6-4331-a76a-21c252f8fe6c"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Inflatables and games in the main pool for families."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "a058fe87-b55c-44f3-bd2c-3a6089d2b980"
+        }
+    ],
+    "field_venue": [
+        {
+            "target_type": "node",
+            "target_uuid": "206e2e0e-6bb8-4ced-9d31-4e148ac0c552"
+        }
+    ]
+}

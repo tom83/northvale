@@ -1,0 +1,89 @@
+{
+    "uuid": [
+        {
+            "value": "cd379586-2377-42b1-90c3-358fdc9143e6"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "bundle": [
+        {
+            "target_id": "image",
+            "target_type": "media_type",
+            "target_uuid": "1e52975f-14c4-4c29-9a70-21988983959b"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log_message": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "name": [
+        {
+            "value": "Winter valley"
+        }
+    ],
+    "thumbnail": [
+        {
+            "alt": "Illustration of a grey-blue valley under a pale winter sky",
+            "title": null,
+            "width": 1600,
+            "height": 900,
+            "target_type": "file",
+            "target_uuid": "47d4a8fc-c1ed-4830-b35c-dc6fd3aa72e1"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "path": [
+        {
+            "alias": null,
+            "pid": null,
+            "langcode": "en"
+        }
+    ],
+    "field_media_image": [
+        {
+            "alt": "Illustration of a grey-blue valley under a pale winter sky",
+            "title": null,
+            "width": 1600,
+            "height": 900,
+            "target_type": "file",
+            "target_uuid": "47d4a8fc-c1ed-4830-b35c-dc6fd3aa72e1"
+        }
+    ]
+}

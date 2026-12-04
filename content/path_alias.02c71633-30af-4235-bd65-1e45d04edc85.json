@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "02c71633-30af-4235-bd65-1e45d04edc85"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/cdb6b7cb-5594-4aad-a84d-69d31075a404"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/topics\/environment"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+id: council_demo_news
+label: 'Demo news'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/news.csv
+  ids:
+    - id
+process:
+  type:
+    plugin: default_value
+    default_value: news
+  title: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  moderation_state:
+    plugin: default_value
+    default_value: published
+  # Published in the morning of the story's date, so the newest is first.
+  created:
+    plugin: council_relative_date
+    source: created
+  field_date:
+    plugin: council_relative_date
+    source: created
+    format: Y-m-d
+  field_summary: summary
+  body:
+    plugin: council_formatted_text
+    source: body
+  field_hero_media:
+    plugin: migration_lookup
+    migration: council_demo_media
+    source: image
+    no_stub: true
+  field_topics:
+    - plugin: skip_on_empty
+      method: process
+      source: topics
+    - plugin: explode
+      delimiter: ;
+    - plugin: migration_lookup
+      migration: council_demo_terms
+      no_stub: true
+destination:
+  plugin: entity:node
+migration_dependencies:
+  required:
+    - council_demo_terms
+    - council_demo_media

@@ -1,0 +1,24 @@
+id,vocabulary,name,description,weight
+cat-bins,service_category,Bins and recycling,"Collections, bins, recycling centres and garden waste.",0
+cat-council-tax,service_category,Council tax,"Paying, discounts and support with council tax.",1
+cat-parking,service_category,Parking and roads,"Permits, potholes and roadworks.",2
+cat-housing,service_category,Housing,"Council housing, the housing register and help if you are homeless.",3
+cat-planning,service_category,Planning and building,Planning applications and building control.,4
+cat-libraries,service_category,Libraries and leisure,"Libraries, leisure centres, parks and sports.",5
+topic-environment,topic,Environment,,0
+topic-community,topic,Community,,1
+topic-transport,topic,Transport,,2
+topic-health,topic,Health and wellbeing,,3
+topic-business,topic,Business,,4
+topic-culture,topic,Arts and culture,,5
+type-workshop,event_type,Workshop,,0
+type-family,event_type,Family,,1
+type-exhibition,event_type,Exhibition,,2
+type-meeting,event_type,Council meeting,,3
+type-sport,event_type,Sport and fitness,,4
+type-market,event_type,Market,,5
+aud-residents,audience,Residents,,0
+aud-families,audience,Families,,1
+aud-young,audience,Young people,,2
+aud-older,audience,Older people,,3
+aud-business,audience,Businesses,,4

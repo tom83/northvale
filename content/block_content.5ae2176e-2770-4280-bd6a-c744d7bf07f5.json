@@ -1,0 +1,70 @@
+{
+    "uuid": [
+        {
+            "value": "5ae2176e-2770-4280-bd6a-c744d7bf07f5"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "card_grid",
+            "target_type": "block_content_type",
+            "target_uuid": "6f4a08cb-ce1d-4325-a13f-a9c8e3ec803f"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "info": [
+        {
+            "value": "Bins and recycling: More bin services"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "reusable": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_cards": [
+        {
+            "target_type": "paragraph",
+            "target_uuid": "28f3b773-f7f5-4e52-85d7-799188cad888"
+        },
+        {
+            "target_type": "paragraph",
+            "target_uuid": "633f7f95-d340-47cb-a932-fe0d76ee5276"
+        },
+        {
+            "target_type": "paragraph",
+            "target_uuid": "2098e9b0-ce29-4b9c-b1b3-6198d26e707d"
+        }
+    ]
+}

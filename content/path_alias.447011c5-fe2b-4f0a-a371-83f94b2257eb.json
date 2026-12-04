@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "447011c5-fe2b-4f0a-a371-83f94b2257eb"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/8c3120dd-c677-4dbe-a385-4455a2eea509"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/category\/council-tax"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

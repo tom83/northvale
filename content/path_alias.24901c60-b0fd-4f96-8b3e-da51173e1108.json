@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "24901c60-b0fd-4f96-8b3e-da51173e1108"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/6ec900ca-0d49-429a-be11-558938818ffa"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/events\/makers-market"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

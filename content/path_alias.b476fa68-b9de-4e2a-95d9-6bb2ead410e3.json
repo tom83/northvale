@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "b476fa68-b9de-4e2a-95d9-6bb2ead410e3"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/a86e4f82-0ac2-45a6-bfcd-ee291a6e6630"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/events\/repair-cafe"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

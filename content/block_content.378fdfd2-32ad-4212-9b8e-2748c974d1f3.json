@@ -1,0 +1,82 @@
+{
+    "uuid": [
+        {
+            "value": "378fdfd2-32ad-4212-9b8e-2748c974d1f3"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "media_text",
+            "target_type": "block_content_type",
+            "target_uuid": "e8c1ef5d-5c2e-49da-86d2-bf019d7b7889"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "info": [
+        {
+            "value": "Bins and recycling: media_text"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "reusable": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_body": [
+        {
+            "value": "<h2>Less waste, more recycling<\/h2><p>Northvale recycles almost half of its household waste. Food waste collections will help us recycle more.<\/p>",
+            "format": "basic_html",
+            "processed": "<h2>Less waste, more recycling<\/h2><p>Northvale recycles almost half of its household waste. Food waste collections will help us recycle more.<\/p>"
+        }
+    ],
+    "field_link": [
+        {
+            "uri": "entity:node\/22ef6c83-24c1-4e32-a611-d218264805e2",
+            "resolvable_uri": "\/news\/2026\/food-waste-collections-start-across-northvale",
+            "title": "Read about food waste collections",
+            "options": []
+        }
+    ],
+    "field_media": [
+        {
+            "target_type": "media",
+            "target_uuid": "9e7c468a-7c72-410f-8fb6-e9ad2d352a48"
+        }
+    ],
+    "field_media_position": [
+        {
+            "value": "end"
+        }
+    ]
+}

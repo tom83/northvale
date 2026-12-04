@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "6d172758-4485-4e4a-88c8-2f5c7c8a8476"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/e6d90b2f-9b3c-4ce0-af63-5bf8ac30847a"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/topics\/business"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

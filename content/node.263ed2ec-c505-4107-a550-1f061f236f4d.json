@@ -1,0 +1,122 @@
+{
+    "uuid": [
+        {
+            "value": "263ed2ec-c505-4107-a550-1f061f236f4d"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "guide",
+            "target_type": "node_type",
+            "target_uuid": "c13bbbd3-7d2a-4113-86e4-181d122f0105"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "How your council tax is spent"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/guides\/how-your-council-tax-spent",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>For every \u00a31 of council tax, about:<\/p><ul><li>52p pays for adult social care<\/li><li>18p pays for children's services<\/li><li>11p pays for bins, recycling and street cleaning<\/li><li>9p pays for roads and transport<\/li><li>10p pays for everything else, including libraries and parks<\/li><\/ul>",
+            "format": "basic_html",
+            "processed": "<p>For every \u00a31 of council tax, about:<\/p><ul><li>52p pays for adult social care<\/li><li>18p pays for children's services<\/li><li>11p pays for bins, recycling and street cleaning<\/li><li>9p pays for roads and transport<\/li><li>10p pays for everything else, including libraries and parks<\/li><\/ul>",
+            "summary": null
+        }
+    ],
+    "field_attachments": [],
+    "field_related_content": [
+        {
+            "target_type": "node",
+            "target_uuid": "8532a90a-9f86-4ade-ac1e-53d609660e05"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "17691299-1dc0-4862-a340-bef6dcc5588e"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "49269671-bff5-4ea3-a517-917ee46a972a"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Where the money goes, from social care to bin collections."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        }
+    ]
+}

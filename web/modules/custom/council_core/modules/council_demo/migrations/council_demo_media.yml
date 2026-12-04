@@ -1,0 +1,31 @@
+id: council_demo_media
+label: 'Demo images'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/images.csv
+  ids:
+    - id
+process:
+  bundle:
+    plugin: default_value
+    default_value: image
+  name: name
+  field_media_image/target_id:
+    plugin: migration_lookup
+    migration: council_demo_files
+    source: id
+    no_stub: true
+  field_media_image/alt: alt
+  uid:
+    plugin: default_value
+    default_value: 1
+  status:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: entity:media
+migration_dependencies:
+  required:
+    - council_demo_files

@@ -23,6 +23,7 @@
         "drupal/leaflet": "^10.4",
         "drupal/linkit": "^7.0",
         "drupal/metatag": "^2.2",
+        "drupal/migrate_source_csv": "^3.7",
         "drupal/paragraphs": "^1.23",
         "drupal/pathauto": "^1.16",
         "drupal/simple_sitemap": "^4.2",

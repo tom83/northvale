@@ -1,0 +1,130 @@
+{
+    "uuid": [
+        {
+            "value": "8532a90a-9f86-4ade-ac1e-53d609660e05"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Pay your council tax"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/pay-your-council-tax",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "field_eligibility": [],
+    "field_last_reviewed": [
+        {
+            "value": "2026-11-27"
+        }
+    ],
+    "field_related_services": [],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "8c3120dd-c677-4dbe-a385-4455a2eea509"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Find your council tax account number on your bill.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Find your council tax account number on your bill.<\/p>"
+        },
+        {
+            "value": "<p>Set up a Direct Debit to pay automatically on the 1st, 15th or 28th of the month, or make a one-off payment.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Set up a Direct Debit to pay automatically on the 1st, 15th or 28th of the month, or make a one-off payment.<\/p>"
+        },
+        {
+            "value": "<p>If you are struggling to pay, contact us as soon as possible.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>If you are struggling to pay, contact us as soon as possible.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Pay your council tax by Direct Debit, online, by phone or at the Town Hall."
+        }
+    ]
+}

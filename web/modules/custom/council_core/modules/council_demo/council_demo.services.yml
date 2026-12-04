@@ -1,0 +1,4 @@
+services:
+  # The service ID is the class name so Drush commands can autowire it.
+  Drupal\council_demo\DemoLandingPages:
+    arguments: ['@entity_type.manager', '@uuid', '@config.factory', '@extension.list.module']

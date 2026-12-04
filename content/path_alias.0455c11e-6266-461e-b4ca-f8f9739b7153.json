@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "0455c11e-6266-461e-b4ca-f8f9739b7153"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/bb217da3-3c51-46de-835e-08b7cf907cd9"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/locations\/fernbridge-recycling-centre"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

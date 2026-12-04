@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "9add0531-3c3b-4b0f-8942-1f35c8f141d7"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/44febdd8-cffb-41cd-a40c-0c87a627e604"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/subscribe-garden-waste-collections"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

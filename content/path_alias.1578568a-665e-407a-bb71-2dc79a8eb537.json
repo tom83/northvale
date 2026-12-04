@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "1578568a-665e-407a-bb71-2dc79a8eb537"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/9eeb7f87-5aae-428b-bf2e-6f9616b6a4c9"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/apply-council-tax-discount"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}
