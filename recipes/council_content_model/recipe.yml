@@ -57,6 +57,7 @@ config:
     simple_sitemap: '*'
     editoria11y: '*'
     taxonomy: '*'
+    smart_date: '*'
   actions:
     # Let editors pick the important part of each image, so crops keep it.
     core.entity_form_display.media.image.default:

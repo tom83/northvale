@@ -22,12 +22,12 @@
     "preferred_admin_langcode": [],
     "name": [
         {
-            "value": "admin"
+            "value": "tom.potter"
         }
     ],
     "mail": [
         {
-            "value": "admin@example.com"
+            "value": "tom.potter@example.com"
         }
     ],
     "timezone": [
@@ -53,9 +53,9 @@
     ],
     "path": [
         {
-            "alias": null,
+            "alias": "",
             "pid": null,
-            "langcode": "en"
+            "langcode": null
         }
     ]
 }
