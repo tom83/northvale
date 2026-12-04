@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * Two equal columns.
+ *
+ * Available variables:
+ * - content: The regions, keyed by region name.
+ * - attributes: HTML attributes for the layout wrapper.
+ * - region_attributes: HTML attributes for each region, keyed by region name.
+ */
+#}
+{% if content %}
+  <div{{ attributes.addClass('layout', 'layout--two-column') }}>
+    {% for region in ['first', 'second'] %}
+      {% if content[region] %}
+        <div{{ region_attributes[region].addClass('layout__region', 'layout__region--' ~ region) }}>
+          {{ content[region] }}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+{% endif %}

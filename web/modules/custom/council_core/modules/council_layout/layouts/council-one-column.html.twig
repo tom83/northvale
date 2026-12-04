@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * One column layout.
+ *
+ * Available variables:
+ * - content: The regions, keyed by region name.
+ * - attributes: HTML attributes for the layout wrapper.
+ * - region_attributes: HTML attributes for each region, keyed by region name.
+ */
+#}
+{% if content %}
+  <div{{ attributes.addClass('layout', 'layout--one-column') }}>
+    <div{{ region_attributes.content.addClass('layout__region', 'layout__region--content') }}>
+      {{ content.content }}
+    </div>
+  </div>
+{% endif %}
