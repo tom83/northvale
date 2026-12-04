@@ -103,3 +103,11 @@ Consequences:
   its `UserEntityNormalizer` never runs and users were exported with login
   timestamps. Every `drush uli` login then changed `content/`.
   `council_tome`'s `UserNormalizer` fixes this (`UserExportTest`).
+- Tome's `PathAliasNormalizer` and its content index swap an alias's entity
+  ID for a UUID only when the path starts with the entity type ID
+  (`/node/1`). Term aliases (`/taxonomy/term/1`) were exported with the ID,
+  so after a rebuild they pointed at a missing or different term, and could
+  import before their term. Found in Phase 4, when the demo content added the
+  first terms. `council_tome` now handles any entity type's canonical path
+  (`EntityPaths`, its own `PathAliasNormalizer` and
+  `PathAliasSyncSubscriber`; `PathAliasSyncTest`).

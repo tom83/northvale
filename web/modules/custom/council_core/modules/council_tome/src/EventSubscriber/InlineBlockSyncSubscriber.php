@@ -11,7 +11,6 @@ use Drupal\Core\File\FileSystemInterface;
 use Drupal\layout_builder\Field\LayoutSectionItemList;
 use Drupal\layout_builder\InlineBlockUsageInterface;
 use Drupal\layout_builder\Plugin\SectionStorage\OverridesSectionStorage;
-use Drupal\tome_sync\ContentIndexerTrait;
 use Drupal\tome_sync\Event\ContentCrudEvent;
 use Drupal\tome_sync\Event\TomeSyncEvents;
 use Drupal\tome_sync\TomeSyncHelper;
@@ -32,9 +31,7 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
  */
 final class InlineBlockSyncSubscriber implements EventSubscriberInterface {
 
-  // Tome's own index reader/writer. It's marked @internal, so this couples to
-  // Tome's index format; the Tome version is pinned in composer.lock.
-  use ContentIndexerTrait;
+  use IndexDependenciesTrait;
 
   public function __construct(
     private readonly EntityTypeManagerInterface $entityTypeManager,
@@ -60,19 +57,10 @@ final class InlineBlockSyncSubscriber implements EventSubscriberInterface {
     if (!$blocks) {
       return;
     }
-    $name = TomeSyncHelper::getContentName($event->getContent());
-    $handle = $this->acquireContentIndexLock();
-    $index = json_decode((string) stream_get_contents($handle), TRUE) ?: [];
-    $dependencies = $index[$name] ?? [];
-    foreach ($blocks as $block) {
-      $dependencies[] = TomeSyncHelper::getContentName($block);
-    }
-    $index[$name] = array_values(array_unique($dependencies));
-    ftruncate($handle, 0);
-    rewind($handle);
-    fwrite($handle, (string) json_encode($index, JSON_PRETTY_PRINT));
-    flock($handle, LOCK_UN);
-    fclose($handle);
+    $this->addIndexDependencies(
+      TomeSyncHelper::getContentName($event->getContent()),
+      array_map(TomeSyncHelper::getContentName(...), $blocks),
+    );
   }
 
   /**

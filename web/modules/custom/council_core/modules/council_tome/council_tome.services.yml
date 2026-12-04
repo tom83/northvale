@@ -25,3 +25,12 @@ services:
     arguments: ['@entity_type.manager', '@Drupal\council_core\TermSlugs']
     tags:
       - { name: event_subscriber }
+
+  Drupal\council_tome\EntityPaths:
+    arguments: ['@entity_type.manager', '@entity.repository']
+
+  council_tome.path_alias_sync_subscriber:
+    class: Drupal\council_tome\EventSubscriber\PathAliasSyncSubscriber
+    arguments: ['@Drupal\council_tome\EntityPaths', '@file_system']
+    tags:
+      - { name: event_subscriber }
