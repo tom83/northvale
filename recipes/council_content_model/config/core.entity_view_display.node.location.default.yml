@@ -28,6 +28,11 @@ content:
     third_party_settings: {  }
     weight: 10
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_address:
     type: address_default
     label: above
@@ -59,7 +64,7 @@ content:
       leaflet_map: openstreetmap
       height: 400
       height_unit: px
-      hide_empty_map: false
+      hide_empty_map: true
       disable_wheel: false
       gesture_handling: false
       fitbounds_options: '{"padding":[0,0]}'

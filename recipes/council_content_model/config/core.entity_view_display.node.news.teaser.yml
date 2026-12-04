@@ -11,6 +11,7 @@ dependencies:
     - node.type.news
   module:
     - datetime
+    - user
 id: node.news.teaser
 targetEntityType: node
 bundle: news
@@ -21,7 +22,7 @@ content:
     label: hidden
     settings:
       timezone_override: ''
-      format_type: long
+      format_type: council_date
     third_party_settings: {  }
     weight: 2
     region: content
@@ -34,6 +35,7 @@ content:
     region: content
 hidden:
   body: true
+  content_moderation_control: true
   field_hero_media: true
   field_topics: true
   links: true

@@ -24,6 +24,11 @@ targetEntityType: node
 bundle: service
 mode: default
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_contact_location:
     type: entity_reference_label
     label: above
@@ -44,7 +49,7 @@ content:
     label: inline
     settings:
       timezone_override: ''
-      format_type: long
+      format_type: council_date
     third_party_settings: {  }
     weight: 30
     region: content

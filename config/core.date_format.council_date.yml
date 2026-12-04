@@ -1,0 +1,8 @@
+uuid: 8135cbc1-2612-436e-910d-0b97143dddb1
+langcode: en
+status: true
+dependencies: {  }
+id: council_date
+label: 'Council date'
+locked: false
+pattern: 'j F Y'

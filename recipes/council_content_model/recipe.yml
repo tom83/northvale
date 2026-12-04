@@ -91,6 +91,12 @@ config:
 
     # Editors write and submit content for review. Content-type permissions
     # and workflow transitions are added with the content types.
+    # Core's per-term RSS feeds name each item's author. A council site
+    # doesn't need them, and the static export would publish every one.
+    views.view.taxonomy_term:
+      setProperties:
+        display.feed_1.display_options.enabled: false
+
     user.role.editor:
       createIfNotExists:
         label: 'Editor'
