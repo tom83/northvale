@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.location
+  module:
+    - node
+id: node_location
+label: Location
+type: 'canonical_entities:node'
+pattern: '/locations/[node:title]'
+selection_criteria:
+  1ae78edd-5480-48a0-b6f2-a069989f45a1:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      location: location
+selection_logic: and
+weight: 0
+relationships: {  }

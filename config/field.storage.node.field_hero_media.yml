@@ -1,0 +1,22 @@
+uuid: 0416193f-dd26-4d98-a890-8d548622e765
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+_core:
+  default_config_hash: 5ydFfhJ8BwQ4PJHQ0oyww8_70Iwz3tjq-p-Ok8iBNNE
+id: node.field_hero_media
+field_name: field_hero_media
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,21 @@
+uuid: 034efa32-3427-4ce5-b3fc-02333e85ccee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_facilities
+    - node.type.location
+_core:
+  default_config_hash: JsyOBglo7SwC-UsG4jzDGWfUJfXcrcJMi_B3yM4JNUE
+id: node.location.field_facilities
+field_name: field_facilities
+entity_type: node
+bundle: location
+label: Facilities
+description: 'One facility per box, for example "Free parking", "Accessible toilet" or "Hearing loop".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

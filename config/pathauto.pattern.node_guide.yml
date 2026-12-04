@@ -1,0 +1,25 @@
+uuid: 76d8d74f-58a7-4ac6-a4c3-4044380c59c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guide
+  module:
+    - node
+_core:
+  default_config_hash: 3afbg0sLm0wyFuaI0EwwpXsKmcgpCzGLJyOqz6U-g_k
+id: node_guide
+label: Guide
+type: 'canonical_entities:node'
+pattern: '/guides/[node:title]'
+selection_criteria:
+  12a8963d-d948-413f-88e1-ccd8e89f466a:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      guide: guide
+selection_logic: and
+weight: 0
+relationships: {  }

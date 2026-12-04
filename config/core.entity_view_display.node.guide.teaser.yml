@@ -1,0 +1,34 @@
+uuid: 78ec1453-2579-4bd4-b30a-84dd21bd90f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.guide.body
+    - field.field.node.guide.field_attachments
+    - field.field.node.guide.field_related_content
+    - field.field.node.guide.field_summary
+    - field.field.node.guide.field_topics
+    - node.type.guide
+  module:
+    - user
+_core:
+  default_config_hash: CwkZ05McvSabwmi0jiwZoZ5V2lOAz8G-o6uSe_IWv3c
+id: node.guide.teaser
+targetEntityType: node
+bundle: guide
+mode: teaser
+content:
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  field_attachments: true
+  field_related_content: true
+  field_topics: true
+  links: true

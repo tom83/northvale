@@ -7,7 +7,15 @@ dependencies:
     - media.type.document
     - media.type.image
     - media.type.remote_video
+    - node.type.event
+    - node.type.guide
+    - node.type.landing_page
+    - node.type.location
+    - node.type.news
+    - node.type.service
+    - workflows.workflow.editorial
   module:
+    - content_moderation
     - contextual
     - editoria11y
     - filter
@@ -26,13 +34,34 @@ permissions:
   - 'access media overview'
   - 'access navigation'
   - 'create document media'
+  - 'create event content'
+  - 'create guide content'
   - 'create image media'
+  - 'create landing_page content'
+  - 'create location content'
+  - 'create news content'
   - 'create remote_video media'
+  - 'create service content'
   - 'edit own document media'
+  - 'edit own event content'
+  - 'edit own guide content'
   - 'edit own image media'
+  - 'edit own landing_page content'
+  - 'edit own location content'
+  - 'edit own news content'
   - 'edit own remote_video media'
+  - 'edit own service content'
   - 'mark as ok in editoria11y'
+  - 'use editorial transition create_new_draft'
+  - 'use editorial transition submit_for_review'
   - 'use text format basic_html'
   - 'view editoria11y checker'
+  - 'view event revisions'
+  - 'view guide revisions'
+  - 'view landing_page revisions'
+  - 'view latest version'
+  - 'view location revisions'
+  - 'view news revisions'
   - 'view own unpublished content'
+  - 'view service revisions'
   - 'view the administration theme'

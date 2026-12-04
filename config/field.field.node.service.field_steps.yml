@@ -1,0 +1,24 @@
+uuid: b9aaa93d-30e7-4945-bf1a-0d0ab9ef0599
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_steps
+    - node.type.service
+  module:
+    - text
+_core:
+  default_config_hash: ssMIxJUKBclKZbyQyBCjM-5nTSjtc78_O0Sn4o7Fbdo
+id: node.service.field_steps
+field_name: field_steps
+entity_type: node
+bundle: service
+label: Steps
+description: 'What residents need to do, one step per box, in order. Steps are shown as a numbered list.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

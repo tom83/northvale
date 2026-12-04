@@ -1,0 +1,13 @@
+uuid: 03ced1d9-c102-4d6b-a055-6620b8142ab9
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 45_pupb9CRCsHzg5g1yWm_u2Zr7sPE6YJZOORVKyK8w
+name: Service
+type: service
+description: 'Something residents can find out about, apply for, pay for or report, such as "Report a missed bin".'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,64 @@
+uuid: 145ca616-51da-46fa-b8d5-959c5535ad62
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.event.body
+    - field.field.node.event.field_audience
+    - field.field.node.event.field_booking_link
+    - field.field.node.event.field_cost
+    - field.field.node.event.field_event_date
+    - field.field.node.event.field_event_type
+    - field.field.node.event.field_summary
+    - field.field.node.event.field_topics
+    - field.field.node.event.field_venue
+    - node.type.event
+  module:
+    - smart_date
+    - user
+_core:
+  default_config_hash: BJSvewAbVxe3mYNGsBJOxSWHU3MWnIHXU1qWJIKaiRE
+id: node.event.teaser
+targetEntityType: node
+bundle: event
+mode: teaser
+content:
+  field_event_date:
+    type: smartdate_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: medium
+      format: default
+      force_chronological: false
+      add_classes: false
+      time_wrapper: true
+      localize: false
+      parts:
+        - start
+        - end
+      duration:
+        separator: ' | '
+        unit: ''
+        decimals: 2
+        suffix: h
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  field_audience: true
+  field_booking_link: true
+  field_cost: true
+  field_event_type: true
+  field_topics: true
+  field_venue: true
+  links: true

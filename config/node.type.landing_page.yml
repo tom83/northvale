@@ -1,0 +1,13 @@
+uuid: ee396440-7216-47fa-81a8-ef2cde51a01c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 3iqMD-IPViUkn9Br_KCHlWaJJAOkdd7s53mHcOh0eXM
+name: 'Landing page'
+type: landing_page
+description: 'A flexible page for top-level sections and campaigns, built with Layout Builder.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

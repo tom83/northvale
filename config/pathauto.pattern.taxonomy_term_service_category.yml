@@ -1,0 +1,25 @@
+uuid: e48b8a34-a27a-4f64-a92a-425fc3ebc0ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.service_category
+  module:
+    - taxonomy
+_core:
+  default_config_hash: FN3j_uzi53durXAvTJHW0nwvUxJe2zToHslLxpXQFKI
+id: taxonomy_term_service_category
+label: 'Service category'
+type: 'canonical_entities:taxonomy_term'
+pattern: '/services/category/[term:name]'
+selection_criteria:
+  75f5215f-639f-4cea-8b17-7abc54112285:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      service_category: service_category
+selection_logic: and
+weight: 0
+relationships: {  }

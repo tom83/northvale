@@ -1,0 +1,38 @@
+uuid: 855ee3f3-61f1-498c-bd1a-85a863a18a5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.location.body
+    - field.field.node.location.field_address
+    - field.field.node.location.field_email
+    - field.field.node.location.field_facilities
+    - field.field.node.location.field_geolocation
+    - field.field.node.location.field_phone
+    - field.field.node.location.field_summary
+    - node.type.location
+  module:
+    - user
+_core:
+  default_config_hash: T8dMGLvRjjAVRDc0GzTc1T34w8qzl8ks9q02-BpcKf4
+id: node.location.teaser
+targetEntityType: node
+bundle: location
+mode: teaser
+content:
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  field_address: true
+  field_email: true
+  field_facilities: true
+  field_geolocation: true
+  field_phone: true
+  links: true

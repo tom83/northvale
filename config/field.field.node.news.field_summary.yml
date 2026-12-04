@@ -1,0 +1,21 @@
+uuid: 98da63d6-c0f2-4d9c-8ba7-ff9759b72a8f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.news
+_core:
+  default_config_hash: QMq9lvzhXg9HDm0YobkdOuNckTVALicj5zGFS4pKx88
+id: node.news.field_summary
+field_name: field_summary
+entity_type: node
+bundle: news
+label: Summary
+description: 'One or two plain sentences saying what this page is for. Shown in listings and search results, and used as the page description for search engines.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

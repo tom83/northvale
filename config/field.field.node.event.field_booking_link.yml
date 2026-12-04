@@ -1,0 +1,25 @@
+uuid: dc393645-44c7-4627-aae5-c6c8ee14922f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_booking_link
+    - node.type.event
+  module:
+    - link
+_core:
+  default_config_hash: fAzryM2YwSBxcNXp-MqaXDH3jTYaAIevkXuAkbjUeAE
+id: node.event.field_booking_link
+field_name: field_booking_link
+entity_type: node
+bundle: event
+label: 'Booking link'
+description: 'Where to book a place, if booking is needed.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 16
+field_type: link

@@ -1,0 +1,25 @@
+uuid: d3fc5cb3-952f-4d1a-a587-07095562b741
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.news
+  module:
+    - node
+_core:
+  default_config_hash: fUlGU-Gi-zPIBZUbiZ9lPoiqQgThjZ8ScA5BiGxsMnA
+id: node_news
+label: News
+type: 'canonical_entities:node'
+pattern: '/news/[node:field_date:date:custom:Y]/[node:title]'
+selection_criteria:
+  2743d354-6265-4b1c-bf02-97675523a0df:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      news: news
+selection_logic: and
+weight: 0
+relationships: {  }

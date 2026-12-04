@@ -1,0 +1,13 @@
+uuid: f77e84ce-4034-4e0d-8566-d10be635cfc1
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: H4Yn4VXor4W9uZUBdyiozh2EtvWIumbZqcsfcnLLVb0
+name: Location
+type: location
+description: 'Council buildings and places, such as libraries, leisure centres and recycling centres.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

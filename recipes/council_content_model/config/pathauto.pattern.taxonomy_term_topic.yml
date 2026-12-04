@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.topic
+  module:
+    - taxonomy
+id: taxonomy_term_topic
+label: Topic
+type: 'canonical_entities:taxonomy_term'
+pattern: '/topics/[term:name]'
+selection_criteria:
+  748e1d72-35ea-46fd-a5aa-b4b5a8153354:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      topic: topic
+selection_logic: and
+weight: 0
+relationships: {  }

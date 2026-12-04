@@ -1,0 +1,28 @@
+uuid: b8470673-c5cb-4f93-9986-1cd9a72152f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.landing_page.field_hero_media
+    - field.field.node.landing_page.field_summary
+    - node.type.landing_page
+  module:
+    - user
+_core:
+  default_config_hash: oa3FwI5a67UjtdvCneVQDfgYK72DB5ombzm1sy0Scks
+id: node.landing_page.teaser
+targetEntityType: node
+bundle: landing_page
+mode: teaser
+content:
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_hero_media: true
+  links: true

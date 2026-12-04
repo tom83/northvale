@@ -1,0 +1,21 @@
+uuid: 1faa4fcc-5e32-4218-a3a1-6fbac30d4e46
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+_core:
+  default_config_hash: C40jmO8cCw2y7Ak4oONU2lLRda9goADjgCslNihUwuY
+id: node.field_steps
+field_name: field_steps
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

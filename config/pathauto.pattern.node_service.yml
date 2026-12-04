@@ -1,0 +1,25 @@
+uuid: 89074435-4fa0-4539-b01b-b607c82bf871
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.service
+  module:
+    - node
+_core:
+  default_config_hash: dnoVHJfvhu3EwH_4-GtPJgWAPmtHisBJvyw-g7QrSv0
+id: node_service
+label: Service
+type: 'canonical_entities:node'
+pattern: '/services/[node:title]'
+selection_criteria:
+  fa52b6f5-af69-4d6e-8cf5-f2f7b96b55be:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      service: service
+selection_logic: and
+weight: 0
+relationships: {  }

@@ -1,0 +1,21 @@
+uuid: f999d334-c791-4e26-8efd-ba73e25aec03
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_email
+    - node.type.location
+_core:
+  default_config_hash: 9lcQuEg7poVxZG5uoyz3fQEot8E4h6qYNN4kNRk8zNo
+id: node.location.field_email
+field_name: field_email
+entity_type: node
+bundle: location
+label: Email
+description: 'A shared team inbox, not a personal address.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

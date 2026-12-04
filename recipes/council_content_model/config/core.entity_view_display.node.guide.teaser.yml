@@ -1,0 +1,29 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.guide.body
+    - field.field.node.guide.field_attachments
+    - field.field.node.guide.field_related_content
+    - field.field.node.guide.field_summary
+    - field.field.node.guide.field_topics
+    - node.type.guide
+id: node.guide.teaser
+targetEntityType: node
+bundle: guide
+mode: teaser
+content:
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  field_attachments: true
+  field_related_content: true
+  field_topics: true
+  links: true

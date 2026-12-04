@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_attachments
+    - media.type.document
+    - node.type.guide
+id: node.guide.field_attachments
+field_name: field_attachments
+entity_type: node
+bundle: guide
+label: Documents
+description: 'Downloadable documents, such as PDFs. Publish the information as a web page where you can, and only attach documents people need to download.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+field_type: entity_reference

@@ -1,0 +1,23 @@
+uuid: 28287d68-4f4d-4cab-9973-2e44b2997464
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: Rk9ov5EgPOMvD_ShcxYLh4Pe8fhFIsl42rzMWVwS32Y
+id: node.field_facilities
+field_name: field_facilities
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,26 @@
+uuid: 7b2037b8-f74d-4303-b1c0-bf5b24e98c21
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hero_media
+    - media.type.image
+    - node.type.news
+_core:
+  default_config_hash: VKLYAh8kGj7pWdm53fl5QaszMpqubnWALJAyjj-xMA0
+id: node.news.field_hero_media
+field_name: field_hero_media
+entity_type: node
+bundle: news
+label: 'Hero image'
+description: 'A wide landscape image shown at the top of the page. Set the focal point so it crops well on small screens.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+field_type: entity_reference

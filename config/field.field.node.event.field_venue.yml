@@ -1,0 +1,29 @@
+uuid: 3a0b87b5-dbc0-47ae-9f0e-567a0bcd12e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_venue
+    - node.type.event
+    - node.type.location
+_core:
+  default_config_hash: mVJ2V1Do9S0KIG13HwXOwAD2W1fwGSRSBp7quSCK7PA
+id: node.event.field_venue
+field_name: field_venue
+entity_type: node
+bundle: event
+label: Venue
+description: 'Where the event takes place. Leave empty for online events.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      location: location
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

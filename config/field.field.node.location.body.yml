@@ -1,0 +1,26 @@
+uuid: 80b1cdc2-98fd-4c91-a68c-e019a165f713
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.location
+  module:
+    - text
+_core:
+  default_config_hash: mNGrQwdl5tz-XrsF_9ZXqWTAlf-5kuamTG0To0AaW64
+id: node.location.body
+field_name: body
+entity_type: node
+bundle: location
+label: Body
+description: 'The main content. Use headings (Heading 2, then Heading 3) to break it up, and keep paragraphs short.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

@@ -1,0 +1,83 @@
+uuid: cdedfba1-abfa-4dff-8707-eeb8cd99e0a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.event
+    - node.type.guide
+    - node.type.landing_page
+    - node.type.location
+    - node.type.news
+    - node.type.service
+  module:
+    - content_moderation
+_core:
+  default_config_hash: ik5SKL4BBjVMsIgTzmWsALD1ZpkrL-g4Meg00B6vBxE
+id: editorial
+label: Editorial
+type: content_moderation
+type_settings:
+  states:
+    archived:
+      label: Archived
+      weight: 3
+      published: false
+      default_revision: true
+    draft:
+      label: Draft
+      weight: 0
+      published: false
+      default_revision: false
+    needs_review:
+      label: 'Needs review'
+      weight: 1
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 2
+      published: true
+      default_revision: true
+  transitions:
+    archive:
+      label: Archive
+      from:
+        - published
+      to: archived
+      weight: 3
+    create_new_draft:
+      label: 'Create New Draft'
+      from:
+        - draft
+        - published
+      to: draft
+      weight: 0
+    publish:
+      label: Publish
+      from:
+        - draft
+        - published
+      to: published
+      weight: 2
+    restore:
+      label: 'Restore to draft'
+      from:
+        - archived
+      to: draft
+      weight: 4
+    submit_for_review:
+      label: 'Submit for review'
+      from:
+        - draft
+        - needs_review
+      to: needs_review
+      weight: 1
+  entity_types:
+    node:
+      - event
+      - guide
+      - landing_page
+      - location
+      - news
+      - service
+  default_moderation_state: draft

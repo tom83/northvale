@@ -1,0 +1,25 @@
+uuid: 6030167c-a36a-41b9-b2d2-596e1dc52247
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.landing_page
+  module:
+    - node
+_core:
+  default_config_hash: '-IlXtg7DTWdjdoXK640SOvUtYi1V28MqwSOpYzcRkjA'
+id: node_landing_page
+label: 'Landing page'
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria:
+  8093a8fb-78ab-4a3a-a0ba-ceb14fff6819:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      landing_page: landing_page
+selection_logic: and
+weight: 0
+relationships: {  }

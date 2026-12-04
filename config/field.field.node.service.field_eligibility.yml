@@ -1,0 +1,24 @@
+uuid: 3bdf3ba8-996f-44ad-8711-217650fbf332
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_eligibility
+    - node.type.service
+  module:
+    - text
+_core:
+  default_config_hash: laB6H-jrUgEI-PyKgRRGzarqkh8wQS3_8BrbfBnmeF0
+id: node.service.field_eligibility
+field_name: field_eligibility
+entity_type: node
+bundle: service
+label: 'Who can use this service'
+description: 'Who is eligible, and anything they need before they start, such as documents or a reference number.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

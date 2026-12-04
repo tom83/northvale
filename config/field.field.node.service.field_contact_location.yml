@@ -1,0 +1,29 @@
+uuid: bc93cbbe-b984-4950-9639-73c88e53fffe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_location
+    - node.type.location
+    - node.type.service
+_core:
+  default_config_hash: zrx8I7o9W8oEHS-MwHVU0H2awQQUn5HdxSyHIKACOLE
+id: node.service.field_contact_location
+field_name: field_contact_location
+entity_type: node
+bundle: service
+label: Contact
+description: 'The council location that handles this service. Its address, phone number and email are shown as the contact details.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      location: location
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

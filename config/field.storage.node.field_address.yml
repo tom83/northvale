@@ -1,0 +1,21 @@
+uuid: 5120e21a-0376-472b-aea7-28f0f2e3ec69
+langcode: en
+status: true
+dependencies:
+  module:
+    - address
+    - node
+_core:
+  default_config_hash: KnCDqiloQWmVAtxJm8JmlncHEsenBWBGQI01GSF4tBg
+id: node.field_address
+field_name: field_address
+entity_type: node
+type: address
+settings: {  }
+module: address
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

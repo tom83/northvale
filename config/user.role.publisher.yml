@@ -8,11 +8,18 @@ dependencies:
     - media.type.document
     - media.type.image
     - media.type.remote_video
+    - node.type.event
+    - node.type.guide
+    - node.type.landing_page
+    - node.type.location
+    - node.type.news
+    - node.type.service
     - taxonomy.vocabulary.audience
     - taxonomy.vocabulary.event_type
     - taxonomy.vocabulary.service_category
     - taxonomy.vocabulary.topic
     - taxonomy.vocabulary.ward
+    - workflows.workflow.editorial
   module:
     - content_moderation
     - contextual
@@ -36,8 +43,14 @@ permissions:
   - 'access navigation'
   - 'access taxonomy overview'
   - 'create document media'
+  - 'create event content'
+  - 'create guide content'
   - 'create image media'
+  - 'create landing_page content'
+  - 'create location content'
+  - 'create news content'
   - 'create remote_video media'
+  - 'create service content'
   - 'create terms in audience'
   - 'create terms in event_type'
   - 'create terms in service_category'
@@ -45,16 +58,28 @@ permissions:
   - 'create terms in ward'
   - 'create url aliases'
   - 'delete any document media'
+  - 'delete any event content'
+  - 'delete any guide content'
   - 'delete any image media'
+  - 'delete any landing_page content'
+  - 'delete any location content'
+  - 'delete any news content'
   - 'delete any remote_video media'
+  - 'delete any service content'
   - 'delete terms in audience'
   - 'delete terms in event_type'
   - 'delete terms in service_category'
   - 'delete terms in topic'
   - 'delete terms in ward'
   - 'edit any document media'
+  - 'edit any event content'
+  - 'edit any guide content'
   - 'edit any image media'
+  - 'edit any landing_page content'
+  - 'edit any location content'
+  - 'edit any news content'
   - 'edit any remote_video media'
+  - 'edit any service content'
   - 'edit terms in audience'
   - 'edit terms in event_type'
   - 'edit terms in service_category'
@@ -63,9 +88,26 @@ permissions:
   - 'manage editoria11y results'
   - 'mark as hidden in editoria11y'
   - 'mark as ok in editoria11y'
+  - 'revert event revisions'
+  - 'revert guide revisions'
+  - 'revert landing_page revisions'
+  - 'revert location revisions'
+  - 'revert news revisions'
+  - 'revert service revisions'
+  - 'use editorial transition archive'
+  - 'use editorial transition create_new_draft'
+  - 'use editorial transition publish'
+  - 'use editorial transition restore'
+  - 'use editorial transition submit_for_review'
   - 'use text format basic_html'
   - 'use text format full_html'
   - 'view any unpublished content'
   - 'view editoria11y checker'
+  - 'view event revisions'
+  - 'view guide revisions'
+  - 'view landing_page revisions'
   - 'view latest version'
+  - 'view location revisions'
+  - 'view news revisions'
+  - 'view service revisions'
   - 'view the administration theme'

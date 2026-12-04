@@ -1,0 +1,21 @@
+uuid: 4623a730-821d-402b-a476-2961834c3e8b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.event
+_core:
+  default_config_hash: 510PAIONLFEyOXMKvJmIgbqs5lsA023QpiinXFbPLr0
+id: node.event.field_summary
+field_name: field_summary
+entity_type: node
+bundle: event
+label: Summary
+description: 'One or two plain sentences saying what this page is for. Shown in listings and search results, and used as the page description for search engines.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

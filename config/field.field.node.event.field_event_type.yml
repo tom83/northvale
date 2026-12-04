@@ -1,0 +1,27 @@
+uuid: 03abe0f4-803a-4314-82a3-d35fac1d4559
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event_type
+    - node.type.event
+    - taxonomy.vocabulary.event_type
+_core:
+  default_config_hash: v5H3XWVGU71GRgASzmOiobWQfaoqj4m_sfK0QpcEce4
+id: node.event.field_event_type
+field_name: field_event_type
+entity_type: node
+bundle: event
+label: 'Event type'
+description: 'Used to filter the events listing.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      event_type: event_type
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,13 @@
+uuid: c13bbbd3-7d2a-4113-86e4-181d122f0105
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 3tN86AkhN8BwZBLFHkwHjNu_72r7BMgWRwDT3BTTjOY
+name: Guide
+type: guide
+description: 'Longer-form guidance and information pages, with optional downloadable documents.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -34,6 +34,14 @@ install:
   - linkit
   - editoria11y
   - focal_point
+  # Field types used by the content types.
+  - link
+  - telephone
+  - address
+  - geofield
+  - leaflet
+  - smart_date
+  - smart_date_recur
 
 config:
   strict: false
@@ -82,6 +90,10 @@ config:
       createIfNotExists:
         label: 'Editor'
         weight: 2
+      grantPermissionsForEachNodeType:
+        - 'create %bundle content'
+        - 'edit own %bundle content'
+        - 'view %bundle revisions'
       grantPermissions:
         - 'access administration pages'
         - 'access content overview'
@@ -99,12 +111,21 @@ config:
         - 'use text format basic_html'
         - 'view editoria11y checker'
         - 'mark as ok in editoria11y'
+        - 'view latest version'
+        - 'use editorial transition create_new_draft'
+        - 'use editorial transition submit_for_review'
 
     # Publishers review and publish everyone's content.
     user.role.publisher:
       createIfNotExists:
         label: 'Publisher'
         weight: 3
+      grantPermissionsForEachNodeType:
+        - 'create %bundle content'
+        - 'edit any %bundle content'
+        - 'delete any %bundle content'
+        - 'view %bundle revisions'
+        - 'revert %bundle revisions'
       grantPermissions:
         - 'access administration pages'
         - 'access content overview'
@@ -146,3 +167,8 @@ config:
         - 'create terms in audience'
         - 'edit terms in audience'
         - 'delete terms in audience'
+        - 'use editorial transition create_new_draft'
+        - 'use editorial transition submit_for_review'
+        - 'use editorial transition publish'
+        - 'use editorial transition archive'
+        - 'use editorial transition restore'

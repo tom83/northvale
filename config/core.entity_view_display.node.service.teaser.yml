@@ -1,0 +1,40 @@
+uuid: da3085be-90dc-441a-bce5-f778469949ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.service.field_contact_location
+    - field.field.node.service.field_eligibility
+    - field.field.node.service.field_last_reviewed
+    - field.field.node.service.field_related_services
+    - field.field.node.service.field_service_category
+    - field.field.node.service.field_start_link
+    - field.field.node.service.field_steps
+    - field.field.node.service.field_summary
+    - node.type.service
+  module:
+    - user
+_core:
+  default_config_hash: hCBqIvfePwEr4zPBVNlRYM9YoeSlE54_N-CihgE1vDM
+id: node.service.teaser
+targetEntityType: node
+bundle: service
+mode: teaser
+content:
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_contact_location: true
+  field_eligibility: true
+  field_last_reviewed: true
+  field_related_services: true
+  field_service_category: true
+  field_start_link: true
+  field_steps: true
+  links: true

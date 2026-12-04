@@ -1,0 +1,28 @@
+uuid: 8f504b79-7d32-4d65-8d7c-be3270eb64e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event_date
+    - node.type.event
+  module:
+    - smart_date
+    - smart_date_recur
+third_party_settings:
+  smart_date_recur:
+    allow_recurring: true
+    month_limit: 12
+_core:
+  default_config_hash: N0nUBGGZPXx6BPhfvKZS7rFd1jJZ0atDwhhZMk15HRI
+id: node.event.field_event_date
+field_name: field_event_date
+entity_type: node
+bundle: event
+label: 'Date and time'
+description: 'When the event happens. For a repeating event, such as a weekly class, set the first date and use "Repeats" to add the rest.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: smartdate

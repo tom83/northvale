@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_start_link
+    - node.type.service
+  module:
+    - link
+id: node.service.field_start_link
+field_name: field_start_link
+entity_type: node
+bundle: service
+label: '"Start now" link'
+description: 'Where residents go to use the service, for example an online form. Shown as the green "Start now" button. Leave empty if there is nothing to start online.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

@@ -1,0 +1,21 @@
+uuid: bc9b5875-ba50-458b-9629-1353a11e6c56
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+_core:
+  default_config_hash: V90Fyv-mtT0m6_CAZEgZv6zGGowhpKjjmAVvExaW_VQ
+id: node.field_start_link
+field_name: field_start_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

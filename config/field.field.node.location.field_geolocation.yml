@@ -1,0 +1,23 @@
+uuid: cddf16de-97dd-4f77-86a6-75c12eb84d77
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_geolocation
+    - node.type.location
+  module:
+    - geofield
+_core:
+  default_config_hash: yGWlhJexK6zEaDWvvd_p4jrBpme43XtY7E82fkbSUHE
+id: node.location.field_geolocation
+field_name: field_geolocation
+entity_type: node
+bundle: location
+label: 'Map location'
+description: 'Latitude and longitude, used to place the location on maps. You can copy these from a mapping service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: geofield

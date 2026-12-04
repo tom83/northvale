@@ -1,0 +1,13 @@
+uuid: 81365c61-d7b5-4eae-8d59-1ed20ee29e48
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: _Ump-8Lo9MQPU1O1pgLqP__bDkaINV3rZOWCAxpwvZc
+name: Event
+type: event
+description: 'Things happening in the district, including one-off and recurring events.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

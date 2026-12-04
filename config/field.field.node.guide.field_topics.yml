@@ -1,0 +1,27 @@
+uuid: e33de649-3769-454a-94ab-023cb0790658
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_topics
+    - node.type.guide
+    - taxonomy.vocabulary.topic
+_core:
+  default_config_hash: W3JtcbjG2ZyQxLs1BkbBQfQuJmhkckRd4YcrY3NmB1s
+id: node.guide.field_topics
+field_name: field_topics
+entity_type: node
+bundle: guide
+label: Topics
+description: 'Choose every topic this is about. Topics link related services, news and guides together.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      topic: topic
+    auto_create: false
+field_type: entity_reference

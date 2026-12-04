@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Service
+type: service
+description: 'Something residents can find out about, apply for, pay for or report, such as "Report a missed bin".'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

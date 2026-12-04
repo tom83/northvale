@@ -1,0 +1,23 @@
+uuid: 263262ad-1065-43e0-a983-a1fcef61ef9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.news
+  module:
+    - datetime
+_core:
+  default_config_hash: 69rggQf6WUuV0oZBBbF4jzFXrZTUvJp6qWqJO9PU6qw
+id: node.news.field_date
+field_name: field_date
+entity_type: node
+bundle: news
+label: Date
+description: 'The date of the announcement. News is listed newest first by this date.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

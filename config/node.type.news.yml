@@ -1,0 +1,13 @@
+uuid: 1ee47b6d-05b8-40f4-81cb-8c7408517b0e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: kYW1ADBaHOg53N2XcIcBnvwKB4pQwbmQ8b8V65Izg_0
+name: News
+type: news
+description: 'Press releases and council news.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

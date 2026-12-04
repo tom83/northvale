@@ -1,0 +1,21 @@
+uuid: 3beabc46-e420-4b4f-8119-ff243409d4b8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: huncPPYbsTr-t8L0LWLDQXJOykAsFk-VgO5_TW8Vf20
+id: node.field_venue
+field_name: field_venue
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

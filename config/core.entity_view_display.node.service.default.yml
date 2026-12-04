@@ -1,0 +1,94 @@
+uuid: 66db8821-7980-4e90-b2fc-474082e22a4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.service.field_contact_location
+    - field.field.node.service.field_eligibility
+    - field.field.node.service.field_last_reviewed
+    - field.field.node.service.field_related_services
+    - field.field.node.service.field_service_category
+    - field.field.node.service.field_start_link
+    - field.field.node.service.field_steps
+    - field.field.node.service.field_summary
+    - node.type.service
+  module:
+    - datetime
+    - link
+    - text
+    - user
+_core:
+  default_config_hash: k-UeDzYgCmwlvEDbvqjvaYGlKe41KsKH4QGHBdauN4E
+id: node.service.default
+targetEntityType: node
+bundle: service
+mode: default
+content:
+  field_contact_location:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_eligibility:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_last_reviewed:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: ''
+      format_type: long
+    third_party_settings: {  }
+    weight: 30
+    region: content
+  field_related_services:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_service_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_start_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_steps:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  links: true

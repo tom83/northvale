@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_facilities
+    - node.type.location
+id: node.location.field_facilities
+field_name: field_facilities
+entity_type: node
+bundle: location
+label: Facilities
+description: 'One facility per box, for example "Free parking", "Accessible toilet" or "Hearing loop".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,25 @@
+uuid: 80456b13-8076-4375-9e21-0b5546cd7292
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.event
+  module:
+    - node
+_core:
+  default_config_hash: y0ZOEQuSo5XZuukBoiuLTeTcVF-fG3DwmKFJuiCtEPM
+id: node_event
+label: Event
+type: 'canonical_entities:node'
+pattern: '/events/[node:title]'
+selection_criteria:
+  7c8473cd-2b79-4530-b65c-02c4e7d407bb:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      event: event
+selection_logic: and
+weight: 0
+relationships: {  }

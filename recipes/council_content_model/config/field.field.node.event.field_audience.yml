@@ -1,0 +1,24 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_audience
+    - node.type.event
+    - taxonomy.vocabulary.audience
+id: node.event.field_audience
+field_name: field_audience
+entity_type: node
+bundle: event
+label: 'Who it is for'
+description: 'Choose everyone the event is suitable for.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      audience: audience
+    auto_create: false
+field_type: entity_reference

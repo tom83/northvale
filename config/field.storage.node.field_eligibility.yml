@@ -1,0 +1,21 @@
+uuid: 6a65447f-4e5a-4082-8fdc-91961f19e170
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+_core:
+  default_config_hash: qM4LDAWouRkn5tGt1xMPf6ytHmRK2dPg1OnUABi9e_U
+id: node.field_eligibility
+field_name: field_eligibility
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
