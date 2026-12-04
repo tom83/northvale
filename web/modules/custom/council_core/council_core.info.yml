@@ -3,3 +3,7 @@ type: module
 description: 'Site-specific functionality for the Northvale Council website.'
 package: Northvale
 core_version_requirement: ^11.1
+dependencies:
+  - drupal:taxonomy
+  - drupal:views
+  - pathauto:pathauto

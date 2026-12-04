@@ -1,0 +1,3 @@
+views.argument_validator.council_term_slug:
+  type: views.argument_validator_entity
+  label: 'Taxonomy term slug'

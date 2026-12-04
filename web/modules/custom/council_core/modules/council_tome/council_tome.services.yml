@@ -19,3 +19,9 @@ services:
     arguments: ['@entity_type.manager', '@inline_block.usage', '@file_system']
     tags:
       - { name: event_subscriber }
+
+  council_tome.term_listing_paths_subscriber:
+    class: Drupal\council_tome\EventSubscriber\TermListingPathsSubscriber
+    arguments: ['@entity_type.manager', '@Drupal\council_core\TermSlugs']
+    tags:
+      - { name: event_subscriber }
