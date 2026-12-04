@@ -1,0 +1,74 @@
+{
+    "uuid": [
+        {
+            "value": "adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "vid": [
+        {
+            "target_id": "service_category",
+            "target_type": "taxonomy_vocabulary",
+            "target_uuid": "8ece5012-5c8a-4e88-9886-de895b75d368"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log_message": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "name": [
+        {
+            "value": "Bins and recycling"
+        }
+    ],
+    "description": [
+        {
+            "value": "Collections, bins, recycling centres and garden waste.",
+            "format": "plain_text",
+            "processed": "<p>Collections, bins, recycling centres and garden waste.<\/p>\n"
+        }
+    ],
+    "weight": [
+        {
+            "value": 0
+        }
+    ],
+    "parent": [
+        {
+            "target_id": null
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/category\/bins-and-recycling",
+            "langcode": "en"
+        }
+    ]
+}

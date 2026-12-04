@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "6011fe1e-7b26-4693-8dbe-6ddeb3341ae5"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/a058fe87-b55c-44f3-bd2c-3a6089d2b980"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/topics\/health-and-wellbeing"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

@@ -1,0 +1,121 @@
+# Demo landing pages, built with Layout Builder by `drush council:demo-pages`.
+#
+# Each section has a layout and, per region, a list of blocks:
+# - type: an inline block type, with its fields; or
+# - plugin: any other block plugin, such as a Views block.
+# Give a block a label to show it as a heading.
+#
+# Field values can refer to demo content:
+# - {node: Title} or {media: Name}: the entity with that title or name.
+# - {link: Title} links to the page with that title, using it as link text
+#   unless a title is given. {link: 'internal:/news'} or an https:// URL
+#   link anywhere and need a title.
+# - {html: '<p>...</p>'}: text in the basic HTML format.
+# - {paragraph: type, fields: {...}}: a paragraph, for card grids and
+#   accordions.
+
+- title: Home
+  summary: 'Council services, news and events for Northvale.'
+  alias: /home
+  front_page: true
+  sections:
+    - layout: council_one_column
+      regions:
+        content:
+          - type: hero
+            fields:
+              field_heading: 'Welcome to Northvale Council'
+              field_text: 'Find services, pay for things, report problems and find out what is happening in Northvale.'
+              field_media: {media: 'Morning hills'}
+              field_link: {link: 'internal:/services', title: 'Find a council service'}
+          - type: top_tasks
+            label: 'Most popular'
+            fields:
+              field_links:
+                - {link: 'Check your bin collection day'}
+                - {link: 'Pay your council tax'}
+                - {link: 'Report a pothole'}
+                - {link: 'Apply for a resident parking permit'}
+                - {link: 'Join the housing register'}
+                - {link: 'Comment on a planning application'}
+    - layout: council_main_sidebar
+      regions:
+        main:
+          - plugin: 'views_block:news-block_1'
+            label: 'Latest news'
+          - plugin: 'views_block:events-block_1'
+            label: 'Coming up'
+        sidebar:
+          - type: quick_links
+            label: 'Browse services'
+            fields:
+              field_links:
+                - {link: 'internal:/services/category/bins-and-recycling', title: 'Bins and recycling'}
+                - {link: 'internal:/services/category/council-tax', title: 'Council tax'}
+                - {link: 'internal:/services/category/parking-and-roads', title: 'Parking and roads'}
+                - {link: 'internal:/services/category/housing', title: 'Housing'}
+                - {link: 'internal:/services/category/planning-and-building', title: 'Planning and building'}
+                - {link: 'internal:/services/category/libraries-and-leisure', title: 'Libraries and leisure'}
+          - type: contact_panel
+            label: 'Contact us'
+            fields:
+              field_location: {node: 'Northvale Town Hall'}
+              field_text: 'Our customer service centre is open Monday to Friday. You can also call us.'
+
+- title: Bins and recycling
+  summary: 'Collection days, bins, bulky waste and the recycling centre.'
+  sections:
+    - layout: council_one_column
+      regions:
+        content:
+          - type: alert
+            fields:
+              field_alert_level: info
+              field_body: {html: '<p>Food waste collections are starting. Every household will get a food caddy.</p>'}
+          - type: top_tasks
+            fields:
+              field_links:
+                - {link: 'Check your bin collection day'}
+                - {link: 'Order a new or replacement bin'}
+                - {link: 'Book a bulky waste collection'}
+    - layout: council_two_column
+      regions:
+        first:
+          - type: card_grid
+            label: 'More bin services'
+            fields:
+              field_cards:
+                - {paragraph: content_card, fields: {field_content: {node: 'Subscribe to garden waste collections'}}}
+                - {paragraph: content_card, fields: {field_content: {node: 'Visit a recycling centre'}}}
+                - {paragraph: content_card, fields: {field_content: {node: 'A guide to recycling at home'}}}
+        second:
+          - type: media_text
+            fields:
+              field_media: {media: 'Spring meadow'}
+              field_media_position: end
+              field_body: {html: '<h2>Less waste, more recycling</h2><p>Northvale recycles almost half of its household waste. Food waste collections will help us recycle more.</p>'}
+              field_link: {link: 'Food waste collections start across Northvale', title: 'Read about food waste collections'}
+    - layout: council_main_sidebar
+      regions:
+        main:
+          - type: accordion
+            label: 'Common questions'
+            fields:
+              field_items:
+                - paragraph: accordion_item
+                  fields:
+                    field_heading: 'My bin was not collected'
+                    field_body: {html: '<p>Leave your bin out. If it has not been collected by 4pm the day after your collection day, tell us and we will come back.</p>'}
+                - paragraph: accordion_item
+                  fields:
+                    field_heading: 'Collections on bank holidays'
+                    field_body: {html: '<p>Collections are a day later than usual in the week of a bank holiday. Christmas collections can change more: check your collection day.</p>'}
+                - paragraph: accordion_item
+                  fields:
+                    field_heading: 'Assisted collections'
+                    field_body: {html: '<p>If you cannot move your bins because of a disability or ill health, and nobody can help, we can collect them from your property.</p>'}
+        sidebar:
+          - type: contact_panel
+            label: 'Recycling centre'
+            fields:
+              field_location: {node: 'Fernbridge Recycling Centre'}

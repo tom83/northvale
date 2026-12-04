@@ -1,0 +1,62 @@
+# Related services can only name rows earlier in the CSV: lookups don't make
+# stub pages.
+id: council_demo_services
+label: 'Demo services'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/services.csv
+  ids:
+    - id
+process:
+  type:
+    plugin: default_value
+    default_value: service
+  title: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  moderation_state:
+    plugin: default_value
+    default_value: published
+  field_summary: summary
+  field_service_category:
+    plugin: migration_lookup
+    migration: council_demo_terms
+    source: category
+    no_stub: true
+  field_eligibility:
+    plugin: council_formatted_text
+    source: eligibility
+  field_steps:
+    - plugin: skip_on_empty
+      method: process
+      source: steps
+    - plugin: explode
+      delimiter: '|'
+    - plugin: council_formatted_text
+  field_contact_location:
+    plugin: migration_lookup
+    migration: council_demo_locations
+    source: location
+    no_stub: true
+  field_related_services:
+    - plugin: skip_on_empty
+      method: process
+      source: related
+    - plugin: explode
+      delimiter: ;
+    - plugin: migration_lookup
+      migration: council_demo_services
+      no_stub: true
+  field_last_reviewed:
+    plugin: council_relative_date
+    source: reviewed
+    format: Y-m-d
+destination:
+  plugin: entity:node
+migration_dependencies:
+  required:
+    - council_demo_terms
+    - council_demo_locations

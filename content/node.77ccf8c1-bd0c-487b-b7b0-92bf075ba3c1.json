@@ -1,0 +1,144 @@
+{
+    "uuid": [
+        {
+            "value": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "location",
+            "target_type": "node_type",
+            "target_uuid": "f77e84ce-4034-4e0d-8566-d10be635cfc1"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Northvale Town Hall"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/locations\/northvale-town-hall",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Our customer service team can help with council tax, housing, benefits and most other council services. You do not need an appointment for general enquiries.<\/p><p>Full council and committee meetings are held in the council chamber and are open to the public.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Our customer service team can help with council tax, housing, benefits and most other council services. You do not need an appointment for general enquiries.<\/p><p>Full council and committee meetings are held in the council chamber and are open to the public.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_address": [
+        {
+            "langcode": null,
+            "country_code": "GB",
+            "administrative_area": null,
+            "locality": "Northvale",
+            "dependent_locality": null,
+            "postal_code": null,
+            "sorting_code": null,
+            "address_line1": "Town Hall",
+            "address_line2": "Market Square",
+            "address_line3": null,
+            "organization": "Northvale Council"
+        }
+    ],
+    "field_email": [
+        {
+            "value": "customer.services@northvale.example"
+        }
+    ],
+    "field_facilities": [
+        {
+            "value": "Step-free access"
+        },
+        {
+            "value": "Accessible toilets"
+        },
+        {
+            "value": "Hearing loop"
+        },
+        {
+            "value": "Baby changing"
+        },
+        {
+            "value": "Free Wi-Fi"
+        }
+    ],
+    "field_geolocation": [],
+    "field_phone": [
+        {
+            "value": "01632 960001"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "The council's main office and customer service centre."
+        }
+    ]
+}

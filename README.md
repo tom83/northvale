@@ -9,10 +9,10 @@ Northvale is a fictional council. This project shows the architecture, content
 modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
-> Status: Phase 3. Layout Builder for landing pages
-> (`recipes/council_layout_builder`): council layouts and eight block types,
-> with plain templates until the theme (Phase 5). Builds on the content model
-> (`recipes/council_content_model`).
+> Status: Phase 4, in progress. Demo content (`council_demo`) and the
+> homepage are in; opening hours and the bin-day lookup are next. Layout
+> Builder for landing pages is in `recipes/council_layout_builder`, on top of
+> the content model (`recipes/council_content_model`).
 
 ## How it works
 
@@ -47,6 +47,24 @@ Run `ddev rebuild` again whenever you want a clean database that matches git.
 Content and config are exported automatically when you save them in the UI.
 To export everything at once, run `ddev drush tome:export -y`.
 
+## Demo content
+
+Northvale's pages, news, events and images are in `content/` and `files/`
+like any other content, so `ddev rebuild` brings them back. They were made
+from the CSV files in `council_demo/data` with core Migrate, and dates are
+relative to the day of the import, so news is recent and events are coming
+up. To make them again on a site without them:
+
+```bash
+ddev drush en council_demo -y
+ddev drush migrate:import --tag=council_demo
+ddev drush council:demo-pages          # the homepage and other landing pages
+```
+
+The demo is fictional: no postcodes, phone numbers from Ofcom's drama range
+(01632 960xxx) and `.example` email addresses. Images are drawn by
+`scripts/demo/make-images.php`.
+
 ## Commands
 
 | Command | What it does |
@@ -56,6 +74,7 @@ To export everything at once, run `ddev drush tome:export -y`.
 | `ddev qa` | PHPCS (Drupal standards) + PHPStan (level 6) + PHPUnit |
 | `ddev qa lint` / `analyse` / `test` | Run just one of those |
 | `ddev build-static [uri]` | Export the site to `./html` |
+| `ddev drush council:refresh-demo-dates` | Move demo events that have ended forward, keeping their weekday and time |
 | `ddev spike` | Phase 0 Tome checks in `./.spike` (**wipes the local DB**) |
 
 ## Layout

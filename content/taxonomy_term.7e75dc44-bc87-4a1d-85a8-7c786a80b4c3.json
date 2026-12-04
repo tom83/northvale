@@ -1,0 +1,75 @@
+{
+    "uuid": [
+        {
+            "value": "7e75dc44-bc87-4a1d-85a8-7c786a80b4c3"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "vid": [
+        {
+            "target_id": "audience",
+            "target_type": "taxonomy_vocabulary",
+            "target_uuid": "009ca563-6d20-428f-a19c-c5eca31573d2"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log_message": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "name": [
+        {
+            "value": "Businesses"
+        }
+    ],
+    "description": [
+        {
+            "value": null,
+            "format": null,
+            "processed": ""
+        }
+    ],
+    "weight": [
+        {
+            "value": 4
+        }
+    ],
+    "parent": [
+        {
+            "target_id": null
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "path": [
+        {
+            "alias": null,
+            "pid": null,
+            "langcode": "en"
+        }
+    ]
+}

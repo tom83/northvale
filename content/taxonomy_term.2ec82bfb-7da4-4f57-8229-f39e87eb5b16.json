@@ -1,0 +1,74 @@
+{
+    "uuid": [
+        {
+            "value": "2ec82bfb-7da4-4f57-8229-f39e87eb5b16"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "vid": [
+        {
+            "target_id": "service_category",
+            "target_type": "taxonomy_vocabulary",
+            "target_uuid": "8ece5012-5c8a-4e88-9886-de895b75d368"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log_message": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "name": [
+        {
+            "value": "Housing"
+        }
+    ],
+    "description": [
+        {
+            "value": "Council housing, the housing register and help if you are homeless.",
+            "format": "plain_text",
+            "processed": "<p>Council housing, the housing register and help if you are homeless.<\/p>\n"
+        }
+    ],
+    "weight": [
+        {
+            "value": 3
+        }
+    ],
+    "parent": [
+        {
+            "target_id": null
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/category\/housing",
+            "langcode": "en"
+        }
+    ]
+}

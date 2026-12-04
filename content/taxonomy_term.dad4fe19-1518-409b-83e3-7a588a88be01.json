@@ -1,0 +1,74 @@
+{
+    "uuid": [
+        {
+            "value": "dad4fe19-1518-409b-83e3-7a588a88be01"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "vid": [
+        {
+            "target_id": "service_category",
+            "target_type": "taxonomy_vocabulary",
+            "target_uuid": "8ece5012-5c8a-4e88-9886-de895b75d368"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log_message": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "name": [
+        {
+            "value": "Libraries and leisure"
+        }
+    ],
+    "description": [
+        {
+            "value": "Libraries, leisure centres, parks and sports.",
+            "format": "plain_text",
+            "processed": "<p>Libraries, leisure centres, parks and sports.<\/p>\n"
+        }
+    ],
+    "weight": [
+        {
+            "value": 5
+        }
+    ],
+    "parent": [
+        {
+            "target_id": null
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/category\/libraries-and-leisure",
+            "langcode": "en"
+        }
+    ]
+}

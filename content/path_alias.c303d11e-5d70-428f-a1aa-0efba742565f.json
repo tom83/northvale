@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "c303d11e-5d70-428f-a1aa-0efba742565f"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/dad4fe19-1518-409b-83e3-7a588a88be01"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/category\/libraries-and-leisure"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

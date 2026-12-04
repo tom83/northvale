@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "a97ee0a2-300f-497f-94d7-310aee782d97"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/153e38f5-f6b5-480f-96d7-332108c13989"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/category\/planning-and-building"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

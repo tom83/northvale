@@ -29,5 +29,7 @@ settings:
       override: hidden
     organization:
       override: optional
+    postalCode:
+      override: optional
   fields: {  }
 field_type: address

@@ -1,0 +1,76 @@
+{
+    "uuid": [
+        {
+            "value": "b4d03203-2f72-4d0c-ac35-acb72e840c14"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "top_tasks",
+            "target_type": "block_content_type",
+            "target_uuid": "5bce4135-a8da-4621-9d44-447be763e79a"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "info": [
+        {
+            "value": "Bins and recycling: top_tasks"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "reusable": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_links": [
+        {
+            "uri": "entity:node\/4b829830-6c74-47f9-a917-7d6c2b3cd241",
+            "resolvable_uri": "\/services\/check-your-bin-collection-day",
+            "title": "Check your bin collection day",
+            "options": []
+        },
+        {
+            "uri": "entity:node\/8a4958d1-65b6-4894-b627-20e05ffee1ee",
+            "resolvable_uri": "\/services\/order-new-or-replacement-bin",
+            "title": "Order a new or replacement bin",
+            "options": []
+        },
+        {
+            "uri": "entity:node\/a8b767f0-a8f1-4bc2-a51a-35131fb44a19",
+            "resolvable_uri": "\/services\/book-bulky-waste-collection",
+            "title": "Book a bulky waste collection",
+            "options": []
+        }
+    ]
+}

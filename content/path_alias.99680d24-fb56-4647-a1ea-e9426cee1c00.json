@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "99680d24-fb56-4647-a1ea-e9426cee1c00"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/3843c298-e7ea-4152-8ab0-2511751efa53"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/events\/northvale-through-years"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

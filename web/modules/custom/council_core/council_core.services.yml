@@ -2,3 +2,5 @@ services:
   # The service ID is the class name so plugins can autowire it.
   Drupal\council_core\TermSlugs:
     arguments: ['@entity_type.manager', '@pathauto.alias_cleaner']
+  Drupal\council_core\EventDates:
+    arguments: ['@datetime.time', '@config.factory']

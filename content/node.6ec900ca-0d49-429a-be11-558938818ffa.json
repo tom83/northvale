@@ -1,0 +1,149 @@
+{
+    "uuid": [
+        {
+            "value": "6ec900ca-0d49-429a-be11-558938818ffa"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "event",
+            "target_type": "node_type",
+            "target_uuid": "81365c61-d7b5-4eae-8d59-1ed20ee29e48"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Makers market"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/events\/makers-market",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>More than 30 stalls selling crafts, food and gifts from Northvale businesses.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>More than 30 stalls selling crafts, food and gifts from Northvale businesses.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_audience": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "eeeb808d-cb72-485a-a37d-32299b04e8ef"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "7e75dc44-bc87-4a1d-85a8-7c786a80b4c3"
+        }
+    ],
+    "field_booking_link": [],
+    "field_cost": [
+        {
+            "value": "Free entry"
+        }
+    ],
+    "field_event_date": [
+        {
+            "value": "2027-01-02T10:00:00+00:00",
+            "end_value": "2027-01-02T16:00:00+00:00",
+            "duration": 360,
+            "rrule": null,
+            "rrule_index": null,
+            "timezone": ""
+        }
+    ],
+    "field_event_type": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "4a0c83b5-70ed-450a-a481-39c96f9cc6ed"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Local makers, food producers and artists in the Town Hall."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "e6d90b2f-9b3c-4ce0-af63-5bf8ac30847a"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "20b971c7-b9d3-4c6a-84ea-7722821e794d"
+        }
+    ],
+    "field_venue": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ]
+}

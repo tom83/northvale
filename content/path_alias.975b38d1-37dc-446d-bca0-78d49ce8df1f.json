@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "975b38d1-37dc-446d-bca0-78d49ce8df1f"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/e4dfd42b-d115-4104-b64f-a3175a5d112c"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/events\/full-council-meeting"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

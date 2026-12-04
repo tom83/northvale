@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "66c7fc78-df1e-4adb-bd8b-4bed9d2b1629"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/2ec82bfb-7da4-4f57-8229-f39e87eb5b16"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/category\/housing"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

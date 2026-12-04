@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "9895bb34-7adc-49f3-9557-8418d021b005"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/topics\/community"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

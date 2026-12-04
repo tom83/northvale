@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e44cbacb-c148-4f9c-ac09-81fa7107867a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/8b1e1485-42a2-4597-9e15-04bac81bcd3c"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/events\/toddler-storytime"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

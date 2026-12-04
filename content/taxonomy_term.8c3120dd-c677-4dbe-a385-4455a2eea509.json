@@ -1,0 +1,74 @@
+{
+    "uuid": [
+        {
+            "value": "8c3120dd-c677-4dbe-a385-4455a2eea509"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "vid": [
+        {
+            "target_id": "service_category",
+            "target_type": "taxonomy_vocabulary",
+            "target_uuid": "8ece5012-5c8a-4e88-9886-de895b75d368"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log_message": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "name": [
+        {
+            "value": "Council tax"
+        }
+    ],
+    "description": [
+        {
+            "value": "Paying, discounts and support with council tax.",
+            "format": "plain_text",
+            "processed": "<p>Paying, discounts and support with council tax.<\/p>\n"
+        }
+    ],
+    "weight": [
+        {
+            "value": 1
+        }
+    ],
+    "parent": [
+        {
+            "target_id": null
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/category\/council-tax",
+            "langcode": "en"
+        }
+    ]
+}

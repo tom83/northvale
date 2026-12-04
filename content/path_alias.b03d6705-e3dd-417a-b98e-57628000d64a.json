@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "b03d6705-e3dd-417a-b98e-57628000d64a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/fe57fa83-9ec3-4b83-b477-1b965a1a6c70"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/apply-resident-parking-permit"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

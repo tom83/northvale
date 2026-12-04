@@ -1,0 +1,68 @@
+# Dates are relative to the day of the import, so events are always coming
+# up. PHP applies a weekday before an offset: "saturday +1 week 10:00" is the
+# first Saturday from today, plus a week. council:refresh-demo-dates moves
+# past events forward.
+id: council_demo_events
+label: 'Demo events'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/events.csv
+  ids:
+    - id
+process:
+  type:
+    plugin: default_value
+    default_value: event
+  title: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  moderation_state:
+    plugin: default_value
+    default_value: published
+  field_summary: summary
+  body:
+    plugin: council_formatted_text
+    source: body
+  field_event_date:
+    plugin: council_relative_smart_date
+    source:
+      - start
+      - end
+  field_event_type:
+    plugin: migration_lookup
+    migration: council_demo_terms
+    source: type
+    no_stub: true
+  field_venue:
+    plugin: migration_lookup
+    migration: council_demo_locations
+    source: venue
+    no_stub: true
+  field_cost: cost
+  field_audience:
+    - plugin: skip_on_empty
+      method: process
+      source: audience
+    - plugin: explode
+      delimiter: ;
+    - plugin: migration_lookup
+      migration: council_demo_terms
+      no_stub: true
+  field_topics:
+    - plugin: skip_on_empty
+      method: process
+      source: topics
+    - plugin: explode
+      delimiter: ;
+    - plugin: migration_lookup
+      migration: council_demo_terms
+      no_stub: true
+destination:
+  plugin: entity:node
+migration_dependencies:
+  required:
+    - council_demo_terms
+    - council_demo_locations

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "25257c2a-4c7d-4761-85a6-77882d64fee9"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/42f48e93-4164-421d-89d7-39ddf87f4463"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/events\/family-fun-swim"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

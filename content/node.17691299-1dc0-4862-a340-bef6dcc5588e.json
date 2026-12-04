@@ -1,0 +1,122 @@
+{
+    "uuid": [
+        {
+            "value": "17691299-1dc0-4862-a340-bef6dcc5588e"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "news",
+            "target_type": "node_type",
+            "target_uuid": "1ee47b6d-05b8-40f4-81cb-8c7408517b0e"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Council sets budget for next year"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-11-28T10:00:00+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/news\/2026\/council-sets-budget-next-year",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Full council has agreed the budget for next year. It includes \u00a33 million for road and pavement repairs and keeps every library open.<\/p><p>Council tax will rise by 2.99%. For a Band D home, that is about \u00a31.10 a week.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Full council has agreed the budget for next year. It includes \u00a33 million for road and pavement repairs and keeps every library open.<\/p><p>Council tax will rise by 2.99%. For a Band D home, that is about \u00a31.10 a week.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_date": [
+        {
+            "value": "2026-11-28"
+        }
+    ],
+    "field_hero_media": [
+        {
+            "target_type": "media",
+            "target_uuid": "94f861db-343f-4984-9276-a43de0dcb175"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Councillors have agreed a budget that protects frontline services and invests in roads."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "c731b7dc-bb7f-4f7c-bf3d-2ced90d671bb"
+        }
+    ]
+}

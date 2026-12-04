@@ -1,0 +1,122 @@
+{
+    "uuid": [
+        {
+            "value": "94c0dceb-bb3a-490c-992b-7b3cbbba84fb"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "guide",
+            "target_type": "node_type",
+            "target_uuid": "c13bbbd3-7d2a-4113-86e4-181d122f0105"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Preparing for winter weather"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/guides\/preparing-winter-weather",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<h2>Gritting<\/h2><p>We grit main roads, bus routes and routes to hospitals and schools first.<\/p><h2>Staying warm<\/h2><p>If you are worried about paying for heating, you might be able to get help with your energy bills or a council tax discount.<\/p>",
+            "format": "basic_html",
+            "processed": "<h2>Gritting<\/h2><p>We grit main roads, bus routes and routes to hospitals and schools first.<\/p><h2>Staying warm<\/h2><p>If you are worried about paying for heating, you might be able to get help with your energy bills or a council tax discount.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_attachments": [],
+    "field_related_content": [
+        {
+            "target_type": "node",
+            "target_uuid": "9eeb7f87-5aae-428b-bf2e-6f9616b6a4c9"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "7c9725a5-5e6a-43c9-a36f-54458a122781"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "How to stay safe and warm in winter, and what the council does when it snows."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "a058fe87-b55c-44f3-bd2c-3a6089d2b980"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "c731b7dc-bb7f-4f7c-bf3d-2ced90d671bb"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+name: Council Demo
+type: module
+description: 'Demo content for the Northvale site, imported from CSV files with core Migrate.'
+package: Northvale
+core_version_requirement: ^11.1
+dependencies:
+  - council_core:council_core
+  - council_core:council_layout
+  - drupal:content_moderation
+  - drupal:media
+  - drupal:migrate
+  - drupal:node
+  - drupal:taxonomy
+  - address:address
+  - migrate_source_csv:migrate_source_csv
+  - smart_date:smart_date

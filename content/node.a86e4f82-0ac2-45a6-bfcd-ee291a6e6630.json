@@ -1,0 +1,145 @@
+{
+    "uuid": [
+        {
+            "value": "a86e4f82-0ac2-45a6-bfcd-ee291a6e6630"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "event",
+            "target_type": "node_type",
+            "target_uuid": "81365c61-d7b5-4eae-8d59-1ed20ee29e48"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Repair caf\u00e9"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/events\/repair-cafe",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Our volunteers can help with small electricals, clothes, bikes and furniture. Bring one item per person.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Our volunteers can help with small electricals, clothes, bikes and furniture. Bring one item per person.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_audience": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "eeeb808d-cb72-485a-a37d-32299b04e8ef"
+        }
+    ],
+    "field_booking_link": [],
+    "field_cost": [
+        {
+            "value": "Free"
+        }
+    ],
+    "field_event_date": [
+        {
+            "value": "2026-12-05T10:00:00+00:00",
+            "end_value": "2026-12-05T13:00:00+00:00",
+            "duration": 180,
+            "rrule": null,
+            "rrule_index": null,
+            "timezone": ""
+        }
+    ],
+    "field_event_type": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "1bcc632f-ed2f-4617-86b4-cf826e661dd5"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Bring broken household items and learn how to fix them with our volunteer repairers."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "cdb6b7cb-5594-4aad-a84d-69d31075a404"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        }
+    ],
+    "field_venue": [
+        {
+            "target_type": "node",
+            "target_uuid": "3b72137a-8163-4ffa-ac64-bcc72083cda0"
+        }
+    ]
+}

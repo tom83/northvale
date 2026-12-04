@@ -1,0 +1,130 @@
+{
+    "uuid": [
+        {
+            "value": "56066baa-693a-4a9b-be2c-f21b867a6201"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Join the library"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/join-library",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "3b72137a-8163-4ffa-ac64-bcc72083cda0"
+        }
+    ],
+    "field_eligibility": [],
+    "field_last_reviewed": [
+        {
+            "value": "2026-11-19"
+        }
+    ],
+    "field_related_services": [],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "dad4fe19-1518-409b-83e3-7a588a88be01"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Join online or at any library.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Join online or at any library.<\/p>"
+        },
+        {
+            "value": "<p>Bring proof of address to collect your card. Children can join with a parent or carer.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Bring proof of address to collect your card. Children can join with a parent or carer.<\/p>"
+        },
+        {
+            "value": "<p>Use your card to borrow books and ebooks, and to book computers.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Use your card to borrow books and ebooks, and to book computers.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Library membership is free for everyone who lives, works or studies in Northvale."
+        }
+    ]
+}

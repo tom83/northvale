@@ -1,0 +1,53 @@
+id: council_demo_guides
+label: 'Demo guides'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/guides.csv
+  ids:
+    - id
+process:
+  type:
+    plugin: default_value
+    default_value: guide
+  title: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  moderation_state:
+    plugin: default_value
+    default_value: published
+  field_summary: summary
+  body:
+    plugin: council_formatted_text
+    source: body
+  field_topics:
+    - plugin: skip_on_empty
+      method: process
+      source: topics
+    - plugin: explode
+      delimiter: ;
+    - plugin: migration_lookup
+      migration: council_demo_terms
+      no_stub: true
+  # Services, news or earlier guides.
+  field_related_content:
+    - plugin: skip_on_empty
+      method: process
+      source: related
+    - plugin: explode
+      delimiter: ;
+    - plugin: migration_lookup
+      migration:
+        - council_demo_services
+        - council_demo_news
+        - council_demo_guides
+      no_stub: true
+destination:
+  plugin: entity:node
+migration_dependencies:
+  required:
+    - council_demo_terms
+    - council_demo_services
+    - council_demo_news

@@ -1,0 +1,147 @@
+{
+    "uuid": [
+        {
+            "value": "3b72137a-8163-4ffa-ac64-bcc72083cda0"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "location",
+            "target_type": "node_type",
+            "target_uuid": "f77e84ce-4034-4e0d-8566-d10be635cfc1"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Northvale Central Library"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/locations\/northvale-central-library",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Borrow books, ebooks and audiobooks, use a computer or Wi-Fi for free, or book a room for a community group.<\/p><p>Library members can use the computers for two hours a day.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Borrow books, ebooks and audiobooks, use a computer or Wi-Fi for free, or book a room for a community group.<\/p><p>Library members can use the computers for two hours a day.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_address": [
+        {
+            "langcode": null,
+            "country_code": "GB",
+            "administrative_area": null,
+            "locality": "Northvale",
+            "dependent_locality": null,
+            "postal_code": null,
+            "sorting_code": null,
+            "address_line1": "12 Church Lane",
+            "address_line2": "",
+            "address_line3": null,
+            "organization": ""
+        }
+    ],
+    "field_email": [
+        {
+            "value": "libraries@northvale.example"
+        }
+    ],
+    "field_facilities": [
+        {
+            "value": "Step-free access"
+        },
+        {
+            "value": "Accessible toilets"
+        },
+        {
+            "value": "Free Wi-Fi"
+        },
+        {
+            "value": "Public computers"
+        },
+        {
+            "value": "Printing and scanning"
+        },
+        {
+            "value": "Children's library"
+        }
+    ],
+    "field_geolocation": [],
+    "field_phone": [
+        {
+            "value": "01632 960002"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Books, computers, study space and children's activities."
+        }
+    ]
+}

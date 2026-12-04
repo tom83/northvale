@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "ed8ea953-82f2-4717-8237-a97f52f191fb"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/7c9725a5-5e6a-43c9-a36f-54458a122781"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/report-pothole"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+# Terms for every vocabulary. IDs are unique across vocabularies, so content
+# can look terms up by ID alone.
+id: council_demo_terms
+label: 'Demo terms'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/terms.csv
+  ids:
+    - id
+process:
+  vid: vocabulary
+  name: name
+  description/value: description
+  description/format:
+    plugin: default_value
+    default_value: plain_text
+  weight: weight
+destination:
+  plugin: entity:taxonomy_term

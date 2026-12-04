@@ -1,0 +1,136 @@
+{
+    "uuid": [
+        {
+            "value": "c0d92bc3-77be-4b51-8103-89231706bfbf"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Join the housing register"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/join-housing-register",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "field_eligibility": [
+        {
+            "value": "<p>You usually need to have lived in Northvale for 2 years. Some people, such as members of the armed forces, do not need to meet this rule.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>You usually need to have lived in Northvale for 2 years. Some people, such as members of the armed forces, do not need to meet this rule.<\/p>"
+        }
+    ],
+    "field_last_reviewed": [
+        {
+            "value": "2026-10-25"
+        }
+    ],
+    "field_related_services": [],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "2ec82bfb-7da4-4f57-8229-f39e87eb5b16"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Check whether you can join the register.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Check whether you can join the register.<\/p>"
+        },
+        {
+            "value": "<p>Apply online. You'll need details of everyone who will live with you.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Apply online. You'll need details of everyone who will live with you.<\/p>"
+        },
+        {
+            "value": "<p>We'll place you in a band based on your housing need. You can then bid for homes each week.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>We'll place you in a band based on your housing need. You can then bid for homes each week.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Apply to rent a council or housing association home in Northvale."
+        }
+    ]
+}

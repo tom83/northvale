@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e0ef6828-881b-4534-b238-1ac3efeeba8c"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/c731b7dc-bb7f-4f7c-bf3d-2ced90d671bb"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/topics\/transport"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

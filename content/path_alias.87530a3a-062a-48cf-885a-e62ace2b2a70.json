@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "87530a3a-062a-48cf-885a-e62ace2b2a70"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/56066baa-693a-4a9b-be2c-f21b867a6201"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/join-library"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

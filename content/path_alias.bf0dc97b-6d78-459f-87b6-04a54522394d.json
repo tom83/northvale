@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "bf0dc97b-6d78-459f-87b6-04a54522394d"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/da5322cb-4c99-46fe-8504-86cbb7036540"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/visit-recycling-centre"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

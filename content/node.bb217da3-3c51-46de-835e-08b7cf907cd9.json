@@ -1,0 +1,138 @@
+{
+    "uuid": [
+        {
+            "value": "bb217da3-3c51-46de-835e-08b7cf907cd9"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "location",
+            "target_type": "node_type",
+            "target_uuid": "f77e84ce-4034-4e0d-8566-d10be635cfc1"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Fernbridge Recycling Centre"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/locations\/fernbridge-recycling-centre",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Bring household waste, garden waste and recycling that does not go in your bins. You need to show proof that you live in Northvale.<\/p><p>Vans and trailers need a permit.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Bring household waste, garden waste and recycling that does not go in your bins. You need to show proof that you live in Northvale.<\/p><p>Vans and trailers need a permit.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_address": [
+        {
+            "langcode": null,
+            "country_code": "GB",
+            "administrative_area": null,
+            "locality": "Northvale",
+            "dependent_locality": null,
+            "postal_code": null,
+            "sorting_code": null,
+            "address_line1": "Mill Road Industrial Estate",
+            "address_line2": "Fernbridge",
+            "address_line3": null,
+            "organization": ""
+        }
+    ],
+    "field_email": [
+        {
+            "value": "recycling@northvale.example"
+        }
+    ],
+    "field_facilities": [
+        {
+            "value": "Parking"
+        },
+        {
+            "value": "Reuse shop"
+        },
+        {
+            "value": "Staff help with heavy items"
+        }
+    ],
+    "field_geolocation": [],
+    "field_phone": [
+        {
+            "value": "01632 960003"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Household waste and recycling centre for Northvale residents."
+        }
+    ]
+}

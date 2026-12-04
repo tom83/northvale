@@ -1,0 +1,67 @@
+{
+    "uuid": [
+        {
+            "value": "bf99d4a8-d998-4554-9d14-7eaa248cf31a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "contact_panel",
+            "target_type": "block_content_type",
+            "target_uuid": "a5a7809f-e362-4d71-b738-825b7899bbe4"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "info": [
+        {
+            "value": "Home: Contact us"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "reusable": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_location": [
+        {
+            "target_type": "node",
+            "target_uuid": "77ccf8c1-bd0c-487b-b7b0-92bf075ba3c1"
+        }
+    ],
+    "field_text": [
+        {
+            "value": "Our customer service centre is open Monday to Friday. You can also call us."
+        }
+    ]
+}

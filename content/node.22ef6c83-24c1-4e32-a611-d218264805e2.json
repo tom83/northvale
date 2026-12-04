@@ -1,0 +1,118 @@
+{
+    "uuid": [
+        {
+            "value": "22ef6c83-24c1-4e32-a611-d218264805e2"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "news",
+            "target_type": "node_type",
+            "target_uuid": "1ee47b6d-05b8-40f4-81cb-8c7408517b0e"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Food waste collections start across Northvale"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-02T09:15:00+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/news\/2026\/food-waste-collections-start-across-northvale",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>Weekly food waste collections are coming to every home in Northvale. Each household will get a kitchen caddy, an outdoor caddy and a roll of liners.<\/p><p>Food waste will be turned into energy and fertiliser, and it means less waste goes into your general waste bin.<\/p><h2>What you need to do<\/h2><p>Put your outdoor caddy out with your other bins on your usual collection day. Find your collection day online.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Weekly food waste collections are coming to every home in Northvale. Each household will get a kitchen caddy, an outdoor caddy and a roll of liners.<\/p><p>Food waste will be turned into energy and fertiliser, and it means less waste goes into your general waste bin.<\/p><h2>What you need to do<\/h2><p>Put your outdoor caddy out with your other bins on your usual collection day. Find your collection day online.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_date": [
+        {
+            "value": "2026-12-02"
+        }
+    ],
+    "field_hero_media": [
+        {
+            "target_type": "media",
+            "target_uuid": "9e7c468a-7c72-410f-8fb6-e9ad2d352a48"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Every household will get a food caddy and weekly food waste collections from next month."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "cdb6b7cb-5594-4aad-a84d-69d31075a404"
+        }
+    ]
+}

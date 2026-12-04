@@ -1,0 +1,136 @@
+{
+    "uuid": [
+        {
+            "value": "a8b767f0-a8f1-4bc2-a51a-35131fb44a19"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "service",
+            "target_type": "node_type",
+            "target_uuid": "03ced1d9-c102-4d6b-a055-6620b8142ab9"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Book a bulky waste collection"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/services\/book-bulky-waste-collection",
+            "langcode": "en"
+        }
+    ],
+    "field_contact_location": [],
+    "field_eligibility": [
+        {
+            "value": "<p>Up to 3 items cost \u00a330. Each extra item costs \u00a38. There are reduced prices if you get Council Tax Reduction.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Up to 3 items cost \u00a330. Each extra item costs \u00a38. There are reduced prices if you get Council Tax Reduction.<\/p>"
+        }
+    ],
+    "field_last_reviewed": [
+        {
+            "value": "2026-10-20"
+        }
+    ],
+    "field_related_services": [
+        {
+            "target_type": "node",
+            "target_uuid": "4b829830-6c74-47f9-a917-7d6c2b3cd241"
+        }
+    ],
+    "field_service_category": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
+        }
+    ],
+    "field_start_link": [],
+    "field_steps": [
+        {
+            "value": "<p>Make a list of the items you want collected.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Make a list of the items you want collected.<\/p>"
+        },
+        {
+            "value": "<p>Book and pay for a collection. You'll get a date by email.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Book and pay for a collection. You'll get a date by email.<\/p>"
+        },
+        {
+            "value": "<p>Leave the items outside your property by 7am on the collection day.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Leave the items outside your property by 7am on the collection day.<\/p>"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "We can collect large items like furniture and fridges from your home for a fee."
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "71e02b0f-f3eb-479b-bf8c-13056fbec750"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/94c0dceb-bb3a-490c-992b-7b3cbbba84fb"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/guides\/preparing-winter-weather"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

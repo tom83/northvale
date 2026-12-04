@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "6aa7a6b3-b601-44e3-a97a-41fcdb125e6b"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/category\/bins-and-recycling"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

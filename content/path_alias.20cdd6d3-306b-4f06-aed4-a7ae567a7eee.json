@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "20cdd6d3-306b-4f06-aed4-a7ae567a7eee"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/206e2e0e-6bb8-4ced-9d31-4e148ac0c552"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/locations\/ashby-cross-leisure-centre"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

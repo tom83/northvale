@@ -1,0 +1,144 @@
+{
+    "uuid": [
+        {
+            "value": "206e2e0e-6bb8-4ced-9d31-4e148ac0c552"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "location",
+            "target_type": "node_type",
+            "target_uuid": "f77e84ce-4034-4e0d-8566-d10be635cfc1"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Ashby Cross Leisure Centre"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/locations\/ashby-cross-leisure-centre",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>A 25-metre pool, a learner pool, a gym and a sports hall for badminton, netball and five-a-side football.<\/p><p>Discounts are available for people on low incomes, students and over-60s.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>A 25-metre pool, a learner pool, a gym and a sports hall for badminton, netball and five-a-side football.<\/p><p>Discounts are available for people on low incomes, students and over-60s.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_address": [
+        {
+            "langcode": null,
+            "country_code": "GB",
+            "administrative_area": null,
+            "locality": "Northvale",
+            "dependent_locality": null,
+            "postal_code": null,
+            "sorting_code": null,
+            "address_line1": "Park Road",
+            "address_line2": "Ashby Cross",
+            "address_line3": null,
+            "organization": ""
+        }
+    ],
+    "field_email": [
+        {
+            "value": "leisure@northvale.example"
+        }
+    ],
+    "field_facilities": [
+        {
+            "value": "Step-free access"
+        },
+        {
+            "value": "Accessible changing rooms"
+        },
+        {
+            "value": "Pool hoist"
+        },
+        {
+            "value": "Parking"
+        },
+        {
+            "value": "Caf\u00e9"
+        }
+    ],
+    "field_geolocation": [],
+    "field_phone": [
+        {
+            "value": "01632 960004"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Swimming pool, gym, sports hall and fitness classes."
+        }
+    ]
+}

@@ -1,0 +1,145 @@
+{
+    "uuid": [
+        {
+            "value": "3843c298-e7ea-4152-8ab0-2511751efa53"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "event",
+            "target_type": "node_type",
+            "target_uuid": "81365c61-d7b5-4eae-8d59-1ed20ee29e48"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Northvale through the years"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/events\/northvale-through-years",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>See how Northvale's market square, mills and railway have changed over 150 years.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>See how Northvale's market square, mills and railway have changed over 150 years.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_audience": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "eeeb808d-cb72-485a-a37d-32299b04e8ef"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "26e8ceef-b69a-4393-9886-d19a89fffb1e"
+        }
+    ],
+    "field_booking_link": [],
+    "field_cost": [
+        {
+            "value": "Free"
+        }
+    ],
+    "field_event_date": [
+        {
+            "value": "2026-12-24T09:00:00+00:00",
+            "end_value": "2026-12-24T17:00:00+00:00",
+            "duration": 480,
+            "rrule": null,
+            "rrule_index": null,
+            "timezone": ""
+        }
+    ],
+    "field_event_type": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "31f0f1cf-b5c8-4deb-be5f-6aee5f03921a"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "An exhibition of photographs and maps from the library's local history collection."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "20b971c7-b9d3-4c6a-84ea-7722821e794d"
+        }
+    ],
+    "field_venue": [
+        {
+            "target_type": "node",
+            "target_uuid": "3b72137a-8163-4ffa-ac64-bcc72083cda0"
+        }
+    ]
+}

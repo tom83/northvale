@@ -1,0 +1,122 @@
+{
+    "uuid": [
+        {
+            "value": "9d3c33d2-f78d-4667-97ab-56792d9d105f"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "news",
+            "target_type": "node_type",
+            "target_uuid": "1ee47b6d-05b8-40f4-81cb-8c7408517b0e"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Northvale Arts Trail opens studio doors"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-10-05T11:00:00+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/news\/2026\/northvale-arts-trail-opens-studio-doors",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<p>The Northvale Arts Trail is back, with more than 40 artists opening their studios and workshops to visitors.<\/p><p>All events are free. Look out for the yellow flags.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>The Northvale Arts Trail is back, with more than 40 artists opening their studios and workshops to visitors.<\/p><p>All events are free. Look out for the yellow flags.<\/p>",
+            "summary": null
+        }
+    ],
+    "field_date": [
+        {
+            "value": "2026-10-05"
+        }
+    ],
+    "field_hero_media": [
+        {
+            "target_type": "media",
+            "target_uuid": "f24abc96-0549-4da4-8e10-99fc1ce674d1"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "Artists across the borough are opening their studios for two weekends of free events."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "20b971c7-b9d3-4c6a-84ea-7722821e794d"
+        },
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        }
+    ]
+}

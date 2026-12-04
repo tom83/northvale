@@ -1,0 +1,126 @@
+{
+    "uuid": [
+        {
+            "value": "49269671-bff5-4ea3-a517-917ee46a972a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "guide",
+            "target_type": "node_type",
+            "target_uuid": "c13bbbd3-7d2a-4113-86e4-181d122f0105"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Moving to Northvale: a checklist"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-04T20:51:58+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/guides\/moving-northvale-checklist",
+            "langcode": "en"
+        }
+    ],
+    "body": [
+        {
+            "value": "<ol><li>Tell us you have moved, so your council tax bill is correct.<\/li><li>Check your bin collection days.<\/li><li>Register to vote.<\/li><li>Apply for a parking permit if you live in a parking zone.<\/li><li>Join the library. It's free.<\/li><\/ol>",
+            "format": "basic_html",
+            "processed": "<ol><li>Tell us you have moved, so your council tax bill is correct.<\/li><li>Check your bin collection days.<\/li><li>Register to vote.<\/li><li>Apply for a parking permit if you live in a parking zone.<\/li><li>Join the library. It's free.<\/li><\/ol>",
+            "summary": null
+        }
+    ],
+    "field_attachments": [],
+    "field_related_content": [
+        {
+            "target_type": "node",
+            "target_uuid": "8532a90a-9f86-4ade-ac1e-53d609660e05"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "4b829830-6c74-47f9-a917-7d6c2b3cd241"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "fe57fa83-9ec3-4b83-b477-1b965a1a6c70"
+        },
+        {
+            "target_type": "node",
+            "target_uuid": "56066baa-693a-4a9b-be2c-f21b867a6201"
+        }
+    ],
+    "field_summary": [
+        {
+            "value": "The council services to set up when you move into a new home in Northvale."
+        }
+    ],
+    "field_topics": [
+        {
+            "target_type": "taxonomy_term",
+            "target_uuid": "5a81c7ba-e8da-493f-a960-f612e88e21cb"
+        }
+    ]
+}

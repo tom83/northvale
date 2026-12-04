@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "f8804b35-841b-430e-86ac-d746f6f92d09"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/taxonomy\/term\/20b971c7-b9d3-4c6a-84ea-7722821e794d"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/topics\/arts-and-culture"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

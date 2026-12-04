@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "81f3cc15-4e95-41b2-be94-2f815ce76639"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/4b829830-6c74-47f9-a917-7d6c2b3cd241"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/services\/check-your-bin-collection-day"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

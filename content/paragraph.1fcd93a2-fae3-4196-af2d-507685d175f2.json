@@ -1,0 +1,56 @@
+{
+    "uuid": [
+        {
+            "value": "1fcd93a2-fae3-4196-af2d-507685d175f2"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "accordion_item",
+            "target_type": "paragraphs_type",
+            "target_uuid": "fb4cd5c4-d25a-4745-869d-f2ff8ae8ae35"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-04T20:58:41+00:00"
+        }
+    ],
+    "behavior_settings": [
+        {
+            "value": []
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_body": [
+        {
+            "value": "<p>Collections are a day later than usual in the week of a bank holiday. Christmas collections can change more: check your collection day.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Collections are a day later than usual in the week of a bank holiday. Christmas collections can change more: check your collection day.<\/p>"
+        }
+    ],
+    "field_heading": [
+        {
+            "value": "Collections on bank holidays"
+        }
+    ]
+}
