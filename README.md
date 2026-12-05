@@ -9,8 +9,9 @@ Northvale is a fictional council. This project shows the architecture, content
 modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
-> Status: Phase 4, in progress. Demo content (`council_demo`) and the
-> homepage are in; opening hours and the bin-day lookup are next. Layout
+> Status: Phase 4, in progress. Demo content (`council_demo`), the homepage
+> and opening hours (with an "open now" status worked out in the browser) are
+> in; the bin-day lookup is next. Layout
 > Builder for landing pages is in `recipes/council_layout_builder`, on top of
 > the content model (`recipes/council_content_model`).
 
@@ -71,8 +72,8 @@ The demo is fictional: no postcodes, phone numbers from Ofcom's drama range
 |---|---|
 | `ddev apply-recipe [dir]` | Apply a recipe (default: `recipes/council_content_model`), then export the whole site with Tome |
 | `ddev rebuild` | Rebuild the database from the Tome export (**wipes the local DB**) |
-| `ddev qa` | PHPCS (Drupal standards) + PHPStan (level 6) + PHPUnit |
-| `ddev qa lint` / `analyse` / `test` | Run just one of those |
+| `ddev qa` | PHPCS (Drupal standards) + PHPStan (level 6) + PHPUnit + JavaScript tests (`node --test`) |
+| `ddev qa lint` / `analyse` / `test` / `test:js` | Run just one of those |
 | `ddev build-static [uri]` | Export the site to `./html` |
 | `ddev drush council:refresh-demo-dates` | Move demo events that have ended forward, keeping their weekday and time |
 | `ddev spike` | Phase 0 Tome checks in `./.spike` (**wipes the local DB**) |

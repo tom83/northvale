@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Drupal\Tests\council_demo\Unit;
 
 use Drupal\council_demo\Plugin\migrate\process\FormattedText;
+use Drupal\council_demo\Plugin\migrate\process\OpeningHours;
 use Drupal\council_demo\Plugin\migrate\process\RelativeDate;
 use Drupal\council_demo\Plugin\migrate\process\RelativeSmartDate;
 use Drupal\migrate\MigrateException;
@@ -137,9 +138,72 @@ final class ProcessPluginsTest extends UnitTestCase {
   }
 
   /**
+   * Weekly hours: day ranges, lists, several periods, closed days omitted.
+   */
+  public function testOpeningHoursWeekly(): void {
+    $items = $this->transform(new OpeningHours([], 'council_opening_hours', []), [
+      'Mon-Wed 9:00-12:30,13:30-17:00; Fri 9:00-17:00; Sat-Sun 10:00-13:00',
+      '',
+    ]);
+    $summary = array_map(static fn (array $i): string => "{$i['day']}:{$i['starthours']}-{$i['endhours']}", $items);
+    $this->assertSame([
+      '1:900-1230', '1:1330-1700',
+      '2:900-1230', '2:1330-1700',
+      '3:900-1230', '3:1330-1700',
+      '5:900-1700',
+      '6:1000-1300', '0:1000-1300',
+    ], $summary);
+    $this->assertSame([0, 1], [$items[0]['day_delta'], $items[1]['day_delta']]);
+  }
+
+  /**
+   * Dates: the next occurrence of a fixed date, relative dates, comments.
+   */
+  public function testOpeningHoursChanges(): void {
+    $today = new \DateTimeImmutable('today');
+    $items = $this->transform(new OpeningHours([], 'council_opening_hours', []), [
+      '',
+      'yesterday: closed; tuesday +1 week: 13:00-18:00 (Opens late)',
+    ]);
+
+    // A fixed date that has passed this year is next year's.
+    $this->assertSame($today->modify('-1 day')->modify('+1 year')->getTimestamp(), $items[0]['day']);
+    $this->assertNull($items[0]['starthours']);
+    // Closed dates keep their one item: that's how office_hours stores them.
+    $this->assertSame(0, $items[0]['day_delta']);
+
+    $this->assertSame($today->modify('tuesday +1 week')->getTimestamp(), $items[1]['day']);
+    $this->assertSame([1300, 1800, 'Opens late'], [$items[1]['starthours'], $items[1]['endhours'], $items[1]['comment']]);
+  }
+
+  /**
+   * Mistakes in the CSV fail the row.
+   */
+  #[DataProvider('providerInvalidOpeningHours')]
+  public function testInvalidOpeningHours(string $weekly, string $changes, string $message): void {
+    $this->expectException(MigrateException::class);
+    $this->expectExceptionMessage($message);
+    $this->transform(new OpeningHours([], 'council_opening_hours', []), [$weekly, $changes]);
+  }
+
+  /**
+   * Data provider for testInvalidOpeningHours().
+   *
+   * @return array<string, array{string, string, string}>
+   *   Weekly hours, changes and the expected message.
+   */
+  public static function providerInvalidOpeningHours(): array {
+    return [
+      'unknown day' => ['Mon-Fry 9:00-17:00', '', 'Unknown day "fry".'],
+      'bad time' => ['Mon 9am-5pm', '', 'Can\'t read the opening times "9am-5pm".'],
+      'bad date' => ['', 'Blursday: closed', 'Can\'t read the date "Blursday".'],
+    ];
+  }
+
+  /**
    * Runs a process plugin on a value.
    */
-  private function transform(RelativeDate|FormattedText $plugin, mixed $value): mixed {
+  private function transform(RelativeDate|FormattedText|OpeningHours $plugin, mixed $value): mixed {
     return $plugin->transform($value, $this->createMock(MigrateExecutableInterface::class), new Row(), 'field');
   }
 

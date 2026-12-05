@@ -1,0 +1,45 @@
+{#
+/**
+ * @file
+ * Opening hours, with an "open now" status filled in by JavaScript.
+ *
+ * Available variables:
+ * - week: Rows of weekly hours, each with "days" (such as "Monday to
+ *   Friday") and "hours" (such as "9am to 5pm" or "Closed").
+ * - exceptions: Upcoming dates with different hours, each with "date"
+ *   (Y-m-d), "label" (such as "Friday 25 December") and "hours".
+ * - schedule_json: The hours as JSON, for js/opening-hours.js.
+ * - attributes: HTML attributes for the wrapper.
+ *
+ * The status paragraph stays hidden without JavaScript: the table has the
+ * same information.
+ */
+#}
+<div{{ attributes.addClass('opening-hours') }} data-council-opening-hours>
+  <p class="opening-hours__status" data-opening-hours-status hidden></p>
+  <table class="opening-hours__week">
+    <caption class="visually-hidden">{{ 'Regular opening hours'|t }}</caption>
+    <tbody>
+      {% for row in week %}
+        <tr>
+          <th scope="row">{{ row.days }}</th>
+          <td>{{ row.hours }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% if exceptions %}
+    <table class="opening-hours__exceptions">
+      <caption>{{ 'Changes to opening hours'|t }}</caption>
+      <tbody>
+        {% for row in exceptions %}
+          <tr>
+            <th scope="row"><time datetime="{{ row.date }}">{{ row.label }}</time></th>
+            <td>{{ row.hours }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+  <script type="application/json" data-opening-hours-schedule>{{ schedule_json|raw }}</script>
+</div>

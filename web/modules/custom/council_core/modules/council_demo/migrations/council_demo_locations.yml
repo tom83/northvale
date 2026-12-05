@@ -41,5 +41,10 @@ process:
       delimiter: ;
     - plugin: callback
       callable: trim
+  field_opening_hours:
+    plugin: council_opening_hours
+    source:
+      - hours
+      - hours_changes
 destination:
   plugin: entity:node

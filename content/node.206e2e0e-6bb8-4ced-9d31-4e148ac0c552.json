@@ -131,6 +131,71 @@
         }
     ],
     "field_geolocation": [],
+    "field_opening_hours": [
+        {
+            "day": 1,
+            "all_day": false,
+            "starthours": 630,
+            "endhours": 2200,
+            "comment": ""
+        },
+        {
+            "day": 2,
+            "all_day": false,
+            "starthours": 630,
+            "endhours": 2200,
+            "comment": ""
+        },
+        {
+            "day": 3,
+            "all_day": false,
+            "starthours": 630,
+            "endhours": 2200,
+            "comment": ""
+        },
+        {
+            "day": 4,
+            "all_day": false,
+            "starthours": 630,
+            "endhours": 2200,
+            "comment": ""
+        },
+        {
+            "day": 5,
+            "all_day": false,
+            "starthours": 630,
+            "endhours": 2200,
+            "comment": ""
+        },
+        {
+            "day": 6,
+            "all_day": false,
+            "starthours": 800,
+            "endhours": 1800,
+            "comment": ""
+        },
+        {
+            "day": 0,
+            "all_day": false,
+            "starthours": 800,
+            "endhours": 1800,
+            "comment": ""
+        },
+        {
+            "day": 1798070400,
+            "all_day": false,
+            "starthours": 800,
+            "endhours": 1400,
+            "comment": ""
+        },
+        {
+            "day": 1798156800,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        }
+    ],
     "field_phone": [
         {
             "value": "01632 960004"

@@ -46,6 +46,10 @@ jobs:
       - name: PHPUnit
         run: composer test
 
+      # Node comes with GitHub's Ubuntu runners.
+      - name: JavaScript tests
+        run: composer test:js
+
   build:
     name: Build static site
     needs: quality

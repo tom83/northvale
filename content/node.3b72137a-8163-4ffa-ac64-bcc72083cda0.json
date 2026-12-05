@@ -134,6 +134,78 @@
         }
     ],
     "field_geolocation": [],
+    "field_opening_hours": [
+        {
+            "day": 1,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1800,
+            "comment": ""
+        },
+        {
+            "day": 2,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1800,
+            "comment": ""
+        },
+        {
+            "day": 4,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1800,
+            "comment": ""
+        },
+        {
+            "day": 5,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1800,
+            "comment": ""
+        },
+        {
+            "day": 3,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1300,
+            "comment": ""
+        },
+        {
+            "day": 6,
+            "all_day": false,
+            "starthours": 930,
+            "endhours": 1600,
+            "comment": ""
+        },
+        {
+            "day": 1797292800,
+            "all_day": false,
+            "starthours": 1300,
+            "endhours": 1800,
+            "comment": "Opens late for staff training"
+        },
+        {
+            "day": 1798156800,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        },
+        {
+            "day": 1798243200,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        },
+        {
+            "day": 1798761600,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        }
+    ],
     "field_phone": [
         {
             "value": "01632 960002"

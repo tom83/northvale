@@ -1,0 +1,7 @@
+opening_hours:
+  js:
+    js/opening-hours-status.js: {}
+    js/opening-hours.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-## Description: Run PHPCS, PHPStan and PHPUnit against custom code.
-## Usage: qa [lint|analyse|test]
+## Description: Run PHPCS, PHPStan, PHPUnit and the JavaScript tests against custom code.
+## Usage: qa [lint|analyse|test|test:js]
 ## Example: "ddev qa" or "ddev qa lint"
 
 set -euo pipefail
@@ -10,6 +10,7 @@ case "${1:-all}" in
   lint) composer lint ;;
   analyse) composer analyse ;;
   test) composer test ;;
+  test:js) composer test:js ;;
   all) composer qa ;;
-  *) echo "Unknown target: $1 (use lint, analyse or test)"; exit 1 ;;
+  *) echo "Unknown target: $1 (use lint, analyse, test or test:js)"; exit 1 ;;
 esac

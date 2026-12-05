@@ -131,6 +131,71 @@
         }
     ],
     "field_geolocation": [],
+    "field_opening_hours": [
+        {
+            "day": 1,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1700,
+            "comment": ""
+        },
+        {
+            "day": 2,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1700,
+            "comment": ""
+        },
+        {
+            "day": 3,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1700,
+            "comment": ""
+        },
+        {
+            "day": 4,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1700,
+            "comment": ""
+        },
+        {
+            "day": 5,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1700,
+            "comment": ""
+        },
+        {
+            "day": 1798070400,
+            "all_day": false,
+            "starthours": 900,
+            "endhours": 1300,
+            "comment": ""
+        },
+        {
+            "day": 1798156800,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        },
+        {
+            "day": 1798243200,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        },
+        {
+            "day": 1798761600,
+            "all_day": false,
+            "starthours": null,
+            "endhours": null,
+            "comment": ""
+        }
+    ],
     "field_phone": [
         {
             "value": "01632 960001"
