@@ -13,4 +13,5 @@ dependencies:
   - drupal:taxonomy
   - address:address
   - migrate_source_csv:migrate_source_csv
+  - office_hours:office_hours
   - smart_date:smart_date

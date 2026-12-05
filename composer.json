@@ -24,6 +24,7 @@
         "drupal/linkit": "^7.0",
         "drupal/metatag": "^2.2",
         "drupal/migrate_source_csv": "^3.7",
+        "drupal/office_hours": "^1.25",
         "drupal/paragraphs": "^1.23",
         "drupal/pathauto": "^1.16",
         "drupal/simple_sitemap": "^4.2",
@@ -79,6 +80,7 @@
         "lint": "phpcs",
         "analyse": "phpstan analyse --no-progress --memory-limit=1G",
         "test": "phpunit",
-        "qa": ["@lint", "@analyse", "@test"]
+        "test:js": "node --test 'web/modules/custom/**/tests/js/*.test.js'",
+        "qa": ["@lint", "@analyse", "@test", "@test:js"]
     }
 }

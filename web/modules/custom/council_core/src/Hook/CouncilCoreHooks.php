@@ -29,4 +29,23 @@ final class CouncilCoreHooks {
     return '<p>' . $this->t('Site-specific functionality for the Northvale Council website: content model helpers, Layout Builder plugins and static-export integrations.') . '</p>';
   }
 
+  /**
+   * Implements hook_theme().
+   *
+   * @return array<string, array<string, mixed>>
+   *   The theme hooks.
+   */
+  #[Hook('theme')]
+  public function theme(): array {
+    return [
+      'council_opening_hours' => [
+        'variables' => [
+          'week' => [],
+          'exceptions' => [],
+          'schedule_json' => '{}',
+        ],
+      ],
+    ];
+  }
+
 }

@@ -44,7 +44,9 @@ install:
   - leaflet
   - smart_date
   - smart_date_recur
-  # Site code: the term-slug validator used by the listing views.
+  - office_hours
+  # Site code: the term-slug validator used by the listing views, and the
+  # opening hours formatter.
   - council_core
 
 config:
