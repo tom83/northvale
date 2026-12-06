@@ -2,7 +2,7 @@
 #
 # Each section has a layout and, per region, a list of blocks:
 # - type: an inline block type, with its fields; or
-# - plugin: any other block plugin, such as a Views block.
+# - plugin: any other block plugin, such as a Views block, with its settings.
 # Give a block a label to show it as a heading.
 #
 # Field values can refer to demo content:
@@ -72,6 +72,10 @@
             fields:
               field_alert_level: info
               field_body: {html: '<p>Food waste collections are starting. Every household will get a food caddy.</p>'}
+          - plugin: council_bin_lookup
+            label: 'Check your bin collection day'
+            settings:
+              no_script_message: 'The collection day lookup needs JavaScript. You can also call us on 01632 960001 to find out your collection day.'
           - type: top_tasks
             fields:
               field_links:

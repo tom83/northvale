@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e8f3870d-9b79-47be-b2b3-a4c9fd1fd6bc"
+        }
+    ],
+    "name": [
+        {
+            "value": "High Street"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Ashby Cross"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 3
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+administer bin streets:
+  title: 'Administer bin collection streets'
+  description: 'Add, change and delete the streets used by the bin collection day lookup.'
+  restrict access: true

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "eab502d4-d88c-4d0f-b510-c41678cccdaf"
+        }
+    ],
+    "name": [
+        {
+            "value": "Meadow View"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Ashby Cross"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

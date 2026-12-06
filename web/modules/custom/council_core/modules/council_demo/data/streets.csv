@@ -1,0 +1,35 @@
+id,name,locality,day,week
+street-northvale-church-lane,Church Lane,Northvale,1,A
+street-northvale-market-street,Market Street,Northvale,2,A
+street-northvale-high-street,High Street,Northvale,1,B
+street-northvale-station-road,Station Road,Northvale,2,B
+street-northvale-victoria-street,Victoria Street,Northvale,1,A
+street-northvale-king-street,King Street,Northvale,2,A
+street-northvale-queens-road,Queen's Road,Northvale,1,B
+street-northvale-chapel-street,Chapel Street,Northvale,2,B
+street-northvale-school-lane,School Lane,Northvale,1,A
+street-northvale-orchard-close,Orchard Close,Northvale,2,A
+street-northvale-willow-way,Willow Way,Northvale,1,B
+street-northvale-beech-avenue,Beech Avenue,Northvale,2,B
+street-northvale-northvale-road,Northvale Road,Northvale,1,A
+street-northvale-castle-hill,Castle Hill,Northvale,2,A
+street-ashby-cross-high-street,High Street,Ashby Cross,3,A
+street-ashby-cross-park-road,Park Road,Ashby Cross,4,A
+street-ashby-cross-st-marys-road,St Mary's Road,Ashby Cross,3,B
+street-ashby-cross-elm-grove,Elm Grove,Ashby Cross,4,B
+street-ashby-cross-oak-drive,Oak Drive,Ashby Cross,3,A
+street-ashby-cross-hawthorn-close,Hawthorn Close,Ashby Cross,4,A
+street-ashby-cross-ashby-road,Ashby Road,Ashby Cross,3,B
+street-ashby-cross-green-lane,Green Lane,Ashby Cross,4,B
+street-ashby-cross-sandy-lane,Sandy Lane,Ashby Cross,3,A
+street-ashby-cross-meadow-view,Meadow View,Ashby Cross,4,A
+street-fernbridge-church-lane,Church Lane,Fernbridge,4,A
+street-fernbridge-mill-road,Mill Road,Fernbridge,5,A
+street-fernbridge-bridge-street,Bridge Street,Fernbridge,4,B
+street-fernbridge-riverside-walk,Riverside Walk,Fernbridge,5,B
+street-fernbridge-brookside,Brookside,Fernbridge,4,A
+street-fernbridge-fern-close,Fern Close,Fernbridge,5,A
+street-fernbridge-moor-lane,Moor Lane,Fernbridge,4,B
+street-fernbridge-valley-road,Valley Road,Fernbridge,5,B
+street-fernbridge-hill-top,Hill Top,Fernbridge,4,A
+street-fernbridge-cross-street,Cross Street,Fernbridge,5,A

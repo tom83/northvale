@@ -134,7 +134,7 @@ final class DemoLandingPages {
       ];
     }
     else {
-      $configuration += ['id' => $block['plugin']];
+      $configuration += ['id' => $block['plugin']] + ($block['settings'] ?? []);
       // Views blocks take their heading from the view unless overridden.
       if (str_starts_with($block['plugin'], 'views_block:') && isset($block['label'])) {
         $configuration['views_label'] = $block['label'];

@@ -1,0 +1,9 @@
+# The street list for the lookup. It has no parameters and anonymous users
+# can see it, so Tome's static export includes it as a file.
+council_bins.streets:
+  path: '/bin-collection-day/streets.json'
+  defaults:
+    _controller: '\Drupal\council_bins\Controller\StreetsController'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'

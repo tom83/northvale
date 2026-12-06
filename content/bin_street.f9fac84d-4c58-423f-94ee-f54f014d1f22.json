@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "f9fac84d-4c58-423f-94ee-f54f014d1f22"
+        }
+    ],
+    "name": [
+        {
+            "value": "Victoria Street"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 1
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e73f41a7-9d53-4ddc-9d77-28f6d3713c17"
+        }
+    ],
+    "name": [
+        {
+            "value": "Hawthorn Close"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Ashby Cross"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

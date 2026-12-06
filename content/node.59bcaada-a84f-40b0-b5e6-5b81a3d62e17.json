@@ -1,0 +1,194 @@
+{
+    "uuid": [
+        {
+            "value": "59bcaada-a84f-40b0-b5e6-5b81a3d62e17"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "landing_page",
+            "target_type": "node_type",
+            "target_uuid": "ee396440-7216-47fa-81a8-ef2cde51a01c"
+        }
+    ],
+    "revision_timestamp": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "revision_uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "uid": [
+        {
+            "target_type": "user",
+            "target_uuid": "9b4f0d1b-5236-4cf5-87e6-ed0fcf4f5302"
+        }
+    ],
+    "title": [
+        {
+            "value": "Home"
+        }
+    ],
+    "created": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "promote": [
+        {
+            "value": false
+        }
+    ],
+    "sticky": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "moderation_state": [
+        {
+            "value": "published"
+        }
+    ],
+    "path": [
+        {
+            "alias": "\/home",
+            "langcode": "en"
+        }
+    ],
+    "field_hero_media": [],
+    "field_summary": [
+        {
+            "value": "Council services, news and events for Northvale."
+        }
+    ],
+    "layout_builder__layout": [
+        {
+            "layout_id": "council_one_column",
+            "layout_settings": {
+                "label": ""
+            },
+            "components": {
+                "a0991f56-732a-4b37-9feb-fc9c2f5d676c": {
+                    "uuid": "a0991f56-732a-4b37-9feb-fc9c2f5d676c",
+                    "region": "content",
+                    "configuration": {
+                        "id": "inline_block:hero",
+                        "label": "",
+                        "label_display": "0",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "007a1fa4-e897-428e-ab54-b6f398188f41"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "787c338c-f25d-431c-8602-f43a28a60931": {
+                    "uuid": "787c338c-f25d-431c-8602-f43a28a60931",
+                    "region": "content",
+                    "configuration": {
+                        "id": "inline_block:top_tasks",
+                        "label": "Most popular",
+                        "label_display": "visible",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "21b8bbc7-3a41-4de9-853f-6c5d16418bcd"
+                    },
+                    "weight": 0,
+                    "additional": []
+                }
+            },
+            "third_party_settings": []
+        },
+        {
+            "layout_id": "council_main_sidebar",
+            "layout_settings": {
+                "label": ""
+            },
+            "components": {
+                "3978cb70-1745-428f-b311-03ef2e444e6a": {
+                    "uuid": "3978cb70-1745-428f-b311-03ef2e444e6a",
+                    "region": "main",
+                    "configuration": {
+                        "label": "Latest news",
+                        "label_display": "visible",
+                        "id": "views_block:news-block_1",
+                        "views_label": "Latest news"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "9e82d808-037a-4781-9702-d759cb1a037d": {
+                    "uuid": "9e82d808-037a-4781-9702-d759cb1a037d",
+                    "region": "main",
+                    "configuration": {
+                        "label": "Coming up",
+                        "label_display": "visible",
+                        "id": "views_block:events-block_1",
+                        "views_label": "Coming up"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "7ae8e1f1-04fa-496f-822a-cf33e053f241": {
+                    "uuid": "7ae8e1f1-04fa-496f-822a-cf33e053f241",
+                    "region": "sidebar",
+                    "configuration": {
+                        "id": "inline_block:quick_links",
+                        "label": "Browse services",
+                        "label_display": "visible",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "2421a519-6947-489f-9249-356f1911464b"
+                    },
+                    "weight": 0,
+                    "additional": []
+                },
+                "a10d78cf-92bc-4893-8f81-84cefef07e15": {
+                    "uuid": "a10d78cf-92bc-4893-8f81-84cefef07e15",
+                    "region": "sidebar",
+                    "configuration": {
+                        "id": "inline_block:contact_panel",
+                        "label": "Contact us",
+                        "label_display": "visible",
+                        "provider": "layout_builder",
+                        "view_mode": "full",
+                        "block_uuid": "dd3ae6ee-b5da-49ad-9a9e-7bdb555fd23c"
+                    },
+                    "weight": 0,
+                    "additional": []
+                }
+            },
+            "third_party_settings": []
+        }
+    ]
+}

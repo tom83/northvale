@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "bbb179a7-7fab-4c04-884f-dd9bd618cb6a"
+        }
+    ],
+    "name": [
+        {
+            "value": "Valley Road"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 5
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

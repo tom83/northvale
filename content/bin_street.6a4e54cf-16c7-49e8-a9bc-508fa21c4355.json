@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "6a4e54cf-16c7-49e8-a9bc-508fa21c4355"
+        }
+    ],
+    "name": [
+        {
+            "value": "Chapel Street"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 2
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "70f34a1a-3b5b-4b68-a808-bc8ff312782a"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/5d6e1e00-f012-44f4-9ddd-b4af27aafb57"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/bins-and-recycling"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

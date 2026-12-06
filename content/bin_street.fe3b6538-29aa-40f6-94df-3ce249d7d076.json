@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "fe3b6538-29aa-40f6-94df-3ce249d7d076"
+        }
+    ],
+    "name": [
+        {
+            "value": "Fern Close"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 5
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

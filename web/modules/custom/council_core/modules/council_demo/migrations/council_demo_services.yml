@@ -50,6 +50,8 @@ process:
     - plugin: migration_lookup
       migration: council_demo_services
       no_stub: true
+  field_start_link/uri: start_link
+  field_start_link/title: start_text
   field_last_reviewed:
     plugin: council_relative_date
     source: reviewed

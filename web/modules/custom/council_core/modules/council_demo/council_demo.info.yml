@@ -5,6 +5,7 @@ package: Northvale
 core_version_requirement: ^11.1
 dependencies:
   - council_core:council_core
+  - council_core:council_bins
   - council_core:council_layout
   - drupal:content_moderation
   - drupal:media

@@ -16,6 +16,8 @@ install:
   - layout_builder_browser
   # Site code: the layouts, block templates and the setLayoutSections action.
   - council_layout
+  # The bin collection day lookup block.
+  - council_bins
 
 config:
   strict: false
@@ -60,7 +62,7 @@ config:
                   settings: {  }
                   third_party_settings: {  }
       # Editors get the council layouts, the eight block types, the news and
-      # events listings and the page's own fields. Every other block category
+      # events listings, the bin day lookup and the page's own fields. Every other block category
       # is closed. A category added by a later module is open until listed
       # here.
       setThirdPartySettings:
@@ -93,6 +95,8 @@ config:
               'Content fields':
                 - 'field_block:node:landing_page:field_hero_media'
                 - 'field_block:node:landing_page:field_summary'
+              'Council tools':
+                - council_bin_lookup
             restricted_categories:
               - Announcements
               - Block

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "338eeeb5-7708-461c-a2cd-f224bbab07f0"
+        }
+    ],
+    "name": [
+        {
+            "value": "Elm Grove"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Ashby Cross"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e9fb67fa-9caf-41f9-b699-7f51359591a5"
+        }
+    ],
+    "name": [
+        {
+            "value": "Willow Way"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 1
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

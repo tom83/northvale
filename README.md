@@ -9,9 +9,9 @@ Northvale is a fictional council. This project shows the architecture, content
 modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
-> Status: Phase 4, in progress. Demo content (`council_demo`), the homepage
-> and opening hours (with an "open now" status worked out in the browser) are
-> in; the bin-day lookup is next. Layout
+> Status: Phase 4. Demo content (`council_demo`), the homepage, opening
+> hours with an "open now" status, and a bin collection day lookup
+> (`council_bins`), all working on the static site. Layout
 > Builder for landing pages is in `recipes/council_layout_builder`, on top of
 > the content model (`recipes/council_content_model`).
 

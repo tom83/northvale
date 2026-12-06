@@ -1,0 +1,27 @@
+{#
+/**
+ * @file
+ * The bin collection day lookup.
+ *
+ * Available variables:
+ * - streets_url: The street list (JSON) the lookup searches.
+ * - no_script_message: Shown instead of the form without JavaScript.
+ * - attributes: HTML attributes for the wrapper.
+ *
+ * The form needs JavaScript, so it starts hidden; js/bin-lookup.js shows it
+ * and hides the message.
+ */
+#}
+{% set input_id = 'bin-lookup-street'|clean_unique_id %}
+<div{{ attributes.addClass('bin-lookup') }} data-council-bin-lookup data-streets-url="{{ streets_url }}">
+  <p class="bin-lookup__no-js" data-bin-lookup-no-js>
+    {{ no_script_message }}
+  </p>
+  <form class="bin-lookup__form" role="search" data-bin-lookup-form hidden>
+    <label for="{{ input_id }}">{{ 'Street name'|t }}</label>
+    <p class="bin-lookup__hint" id="{{ input_id }}-hint">{{ 'For example, Church Lane. You can type part of the name.'|t }}</p>
+    <input type="text" id="{{ input_id }}" name="street" autocomplete="address-line1" aria-describedby="{{ input_id }}-hint" required>
+    <button type="submit">{{ 'Find collection days'|t }}</button>
+  </form>
+  <div class="bin-lookup__results" data-bin-lookup-results aria-live="polite"></div>
+</div>

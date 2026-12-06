@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "843398f0-a2a3-4f88-840f-9376a019356b"
+        }
+    ],
+    "name": [
+        {
+            "value": "Moor Lane"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}
