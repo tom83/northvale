@@ -9,6 +9,7 @@ dependencies:
   - council_core:council_layout
   - drupal:content_moderation
   - drupal:media
+  - drupal:menu_link_content
   - drupal:migrate
   - drupal:node
   - drupal:taxonomy

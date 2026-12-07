@@ -1,0 +1,33 @@
+name: Northvale
+type: theme
+'base theme': false
+package: Northvale
+libraries:
+  - northvale/global
+libraries-extend:
+  user/drupal.user:
+    - northvale/user
+  core/drupal.dropbutton:
+    - northvale/dropbutton
+  core/drupal.dialog:
+    - northvale/dialog
+  file/drupal.file:
+    - northvale/file
+  core/drupal.item-list:
+    - northvale/item-list
+  core/drupal.progress:
+    - northvale/progress
+  core/drupal.tablesort:
+    - northvale/drupal.tablesort
+description: 'Public theme for Northvale Council: design tokens, GOV.UK-style patterns, plain CSS.'
+core_version_requirement: ^11
+generator: 'starterkit_theme:11.4.14'
+logo: logo.svg
+regions:
+  header: Header
+  primary_menu: 'Main navigation'
+  breadcrumb: Breadcrumb
+  highlighted: Highlighted
+  help: Help
+  content: Content
+  footer: Footer

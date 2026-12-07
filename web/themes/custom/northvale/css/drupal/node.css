@@ -1,0 +1,11 @@
+/**
+ * @file
+ * Visual styles for nodes.
+ */
+
+/* Starterkit's styles, in the lowest layer so the theme's own win. */
+@layer drupal {
+  .node--unpublished {
+    background-color: #fff4f4;
+  }
+}

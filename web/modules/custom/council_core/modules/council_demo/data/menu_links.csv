@@ -1,0 +1,10 @@
+id,menu,title,link,weight
+main-services,main,Services,internal:/services,0
+main-bins,main,Bins and recycling,internal:/bins-and-recycling,1
+main-news,main,News,internal:/news,2
+main-events,main,Events,internal:/events,3
+main-locations,main,Locations,internal:/locations,4
+footer-services,footer,All services,internal:/services,0
+footer-locations,footer,Opening times,internal:/locations,1
+footer-news,footer,News,internal:/news,2
+footer-events,footer,Events,internal:/events,3

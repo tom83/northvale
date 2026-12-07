@@ -1,0 +1,74 @@
+/**
+ * @file
+ * Buttons: a solid colour with a shadow below, which presses down.
+ */
+
+@layer components {
+  .button,
+  button:not([class*="dialog"]):not(.link),
+  input:is([type="submit"], [type="button"], [type="reset"]) {
+    display: inline-block;
+    margin: 0 0 var(--nv-space-5);
+    padding: 0.4em 0.6em 0.35em;
+    border: 2px solid transparent;
+    border-radius: var(--nv-radius);
+    background: var(--nv-button);
+    box-shadow: 0 2px 0 var(--nv-button-shadow);
+    color: var(--nv-button-text);
+    font: inherit;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .button:is(:link, :visited) {
+    color: var(--nv-button-text);
+  }
+
+  .button:hover,
+  button:not([class*="dialog"]):not(.link):hover,
+  input:is([type="submit"], [type="button"], [type="reset"]):hover {
+    background: var(--nv-button-hover);
+    color: var(--nv-button-text);
+  }
+
+  .button:active,
+  button:not([class*="dialog"]):not(.link):active,
+  input:is([type="submit"], [type="button"], [type="reset"]):active {
+    transform: translateY(2px);
+    box-shadow: none;
+  }
+
+  .button:focus-visible,
+  button:not([class*="dialog"]):not(.link):focus-visible,
+  input:is([type="submit"], [type="button"], [type="reset"]):focus-visible {
+    border-color: var(--nv-focus);
+    outline: var(--nv-focus-width) solid transparent;
+    background: var(--nv-focus);
+    box-shadow: inset 0 0 0 1px var(--nv-focus), 0 2px 0 var(--nv-focus-text);
+    color: var(--nv-focus-text);
+  }
+
+  .button--secondary,
+  .button--secondary:is(:link, :visited) {
+    background: var(--nv-button-secondary);
+    box-shadow: 0 2px 0 var(--nv-button-secondary-shadow);
+    color: var(--nv-text);
+  }
+
+  .button--secondary:hover {
+    background: var(--nv-button-secondary-hover);
+    color: var(--nv-text);
+  }
+
+  .button:disabled,
+  button:disabled,
+  input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - northvale
+id: northvale_site_info
+theme: northvale
+region: footer
+weight: 10
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site information'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: false
+  use_site_slogan: true
+visibility: {  }

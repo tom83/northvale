@@ -14,6 +14,13 @@ services:
     tags:
       - { name: normalizer, priority: 5 }
 
+  # Above Smart Date's own item normalizer (9, from its service provider),
+  # whose import loses the end date and breaks the start.
+  council_tome.normalizer.smart_date_item:
+    class: Drupal\council_tome\Normalizer\SmartDateItemNormalizer
+    tags:
+      - { name: normalizer, priority: 10 }
+
   council_tome.inline_block_sync_subscriber:
     class: Drupal\council_tome\EventSubscriber\InlineBlockSyncSubscriber
     arguments: ['@entity_type.manager', '@inline_block.usage', '@file_system']

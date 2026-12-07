@@ -1,0 +1,95 @@
+/**
+ * @file
+ * Design tokens: every colour, size and space the theme uses.
+ *
+ * The first block is the brand. Another council can be a sub-theme that
+ * overrides only those, or any others. Everything else follows the GOV.UK
+ * Design System's choices, which are tested with users of assistive
+ * technology; the brand itself is Northvale's, not GOV.UK's.
+ *
+ * Every text colour here meets WCAG 2.2 AA (4.5:1) on the backgrounds it is
+ * used with, and most meet AAA (7:1).
+ */
+
+/* The order of the theme's layers, lowest first. Starterkit's styles go in
+   "drupal", below everything of the theme's. */
+@layer drupal, tokens, base, layout, components, utilities;
+
+@layer tokens {
+  :root {
+    /* Brand. */
+    --nv-brand: #0b5c4f;
+    --nv-brand-dark: #073d35;
+    --nv-brand-light: #e3f0ed;
+    --nv-on-brand: #ffffff;
+    --nv-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+    /* Text and surfaces. */
+    --nv-text: #0b0c0c;
+    --nv-text-secondary: #484949;
+    --nv-background: #ffffff;
+    --nv-surface: #f3f2f1;
+    --nv-border: #b1b4b6;
+    --nv-border-input: #0b0c0c;
+
+    /* Links. */
+    --nv-link: #1d70b8;
+    --nv-link-hover: #003078;
+    --nv-link-visited: #4c2c92;
+    --nv-link-active: #0b0c0c;
+
+    /* Focus: yellow behind dark text, the same everywhere, on any colour. */
+    --nv-focus: #ffdd00;
+    --nv-focus-text: #0b0c0c;
+    --nv-focus-width: 3px;
+
+    /* States. */
+    --nv-error: #d4351c;
+    --nv-success: #00703c;
+    --nv-warning: #f47738;
+
+    /* Buttons. */
+    --nv-button: var(--nv-brand);
+    --nv-button-hover: var(--nv-brand-dark);
+    --nv-button-shadow: #002d18;
+    --nv-button-text: var(--nv-on-brand);
+    --nv-button-secondary: var(--nv-surface);
+    --nv-button-secondary-hover: #dbdad9;
+    --nv-button-secondary-shadow: #858686;
+
+    /*
+     * Type: sizes grow from small screens to large, between 320px and
+     * 1020px wide, so there are no jumps at breakpoints.
+     */
+    --nv-font-size-small: clamp(0.875rem, 0.83rem + 0.22vw, 1rem);
+    --nv-font-size-body: clamp(1rem, 0.92rem + 0.4vw, 1.1875rem);
+    --nv-font-size-lead: clamp(1.125rem, 1.03rem + 0.45vw, 1.5rem);
+    --nv-font-size-h4: var(--nv-font-size-body);
+    --nv-font-size-h3: clamp(1.125rem, 1.03rem + 0.45vw, 1.5rem);
+    --nv-font-size-h2: clamp(1.5rem, 1.3rem + 1vw, 2.25rem);
+    --nv-font-size-h1: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+    --nv-line-height: 1.4;
+    --nv-line-height-heading: 1.15;
+    --nv-font-weight-bold: 700;
+    /* Comfortable line length for reading. */
+    --nv-measure: 40em;
+
+    /* Space: a scale, also fluid. */
+    --nv-space-1: 0.3125rem;
+    --nv-space-2: 0.625rem;
+    --nv-space-3: clamp(0.625rem, 0.53rem + 0.45vw, 0.9375rem);
+    --nv-space-4: clamp(0.9375rem, 0.84rem + 0.45vw, 1.25rem);
+    --nv-space-5: clamp(0.9375rem, 0.75rem + 0.9vw, 1.5625rem);
+    --nv-space-6: clamp(1.25rem, 1.07rem + 0.9vw, 1.875rem);
+    --nv-space-7: clamp(1.5625rem, 1.2rem + 1.8vw, 2.5rem);
+    --nv-space-8: clamp(1.875rem, 1.33rem + 2.7vw, 3.125rem);
+    --nv-space-9: clamp(2.5rem, 1.95rem + 2.7vw, 3.75rem);
+
+    /* Page. */
+    --nv-page-width: 68.75rem;
+    --nv-gutter: clamp(0.9375rem, 0.75rem + 0.9vw, 1.875rem);
+    --nv-border-width: 1px;
+    --nv-border-width-thick: 5px;
+    --nv-radius: 0;
+  }
+}

@@ -1,0 +1,39 @@
+/**
+ * @file
+ * Breadcrumbs, with chevrons between the links.
+ */
+
+@layer components {
+  .breadcrumb {
+    padding-block-start: var(--nv-space-3);
+    font-size: var(--nv-font-size-small);
+  }
+
+  .breadcrumb__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .breadcrumb__item {
+    margin: 0;
+    max-width: none;
+  }
+
+  .breadcrumb__item + .breadcrumb__item::before {
+    display: inline-block;
+    width: 0.4em;
+    height: 0.4em;
+    margin-inline: 0.6em 0.7em;
+    border: solid var(--nv-text-secondary);
+    border-width: 1px 1px 0 0;
+    content: "";
+    transform: translateY(-0.1em) rotate(45deg);
+  }
+
+  .breadcrumb__link:is(:link, :visited) {
+    color: var(--nv-text);
+  }
+}

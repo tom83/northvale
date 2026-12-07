@@ -53,7 +53,8 @@ ddev exec --dir /var/www/html/.claude/skills/run-northvale node driver.mjs --ano
 Output is one line per page (`ok`/`FAIL`, status, path, title, screenshot).
 Exit code is non-zero on any failure. Screenshots land in
 `.claude/skills/run-northvale/shots/NN-<path-slug>.png` (gitignored, cleared each run). **Read
-them.** The site is unstyled (minimal profile, Stark theme), and that's normal.
+them.** The public theme is `northvale` (`web/themes/custom/northvale`); admin
+pages use Claro.
 
 Quick server check without a browser:
 
@@ -116,13 +117,12 @@ Passes with 1 PHPUnit test. PHPStan prints a harmless
   reinstalls the system libraries when `libnspr4` is missing.
 - **Inside the container, use `http://localhost`, not `https://northvale.ddev.site`.**
   The driver defaults to that; override with `BASE_URL=...`.
-- **No logout link exists to prove login.** The minimal profile places no
-  account menu. The driver checks `/admin` returns 200 instead.
-- **`/` is the user page when logged in and the login form when anonymous.**
-  The minimal profile has no front page or content types, so `/node/add`
-  lists nothing and the static `html/index.html` is the login form.
-- **The `council_core` help text isn't reachable in the UI.** The Help module
-  isn't installed, so use the `php:eval` call above to exercise it.
+- **No logout link exists to prove login.** The theme places no account
+  menu. The driver checks `/admin` returns 200 instead.
+- **`/` is the Home landing page** (`/home`), for anonymous and logged-in
+  users alike.
+- **Layout Builder's block browser is a modal** (`.ui-dialog`), not the
+  off-canvas tray, and editors see it in the public theme.
 
 ## Troubleshooting
 

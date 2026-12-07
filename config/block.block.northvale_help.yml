@@ -1,0 +1,20 @@
+uuid: 80e18d31-f19e-413d-8f76-a9d83d169865
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - northvale
+id: northvale_help
+theme: northvale
+region: help
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

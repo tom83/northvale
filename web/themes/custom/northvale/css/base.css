@@ -1,0 +1,217 @@
+/**
+ * @file
+ * Elements: type, links, focus, lists, tables, media.
+ */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: var(--nv-background);
+    color: var(--nv-text);
+    font-family: var(--nv-font);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-size: var(--nv-font-size-body);
+    line-height: var(--nv-line-height);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin-block: 0 var(--nv-space-4);
+    font-weight: var(--nv-font-weight-bold);
+    line-height: var(--nv-line-height-heading);
+    text-wrap: balance;
+  }
+
+  h1 {
+    margin-block-end: var(--nv-space-6);
+    font-size: var(--nv-font-size-h1);
+  }
+
+  h2 {
+    margin-block-start: var(--nv-space-7);
+    font-size: var(--nv-font-size-h2);
+  }
+
+  h3 {
+    margin-block-start: var(--nv-space-6);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  h4 {
+    margin-block-start: var(--nv-space-5);
+    font-size: var(--nv-font-size-h4);
+  }
+
+  /* A heading straight after another, or first in its box, needs no gap. */
+  :is(h1, h2, h3, h4) + :is(h2, h3, h4),
+  :is(h2, h3, h4):first-child {
+    margin-block-start: 0;
+  }
+
+  p,
+  ul,
+  ol,
+  dl,
+  table,
+  figure,
+  blockquote {
+    margin-block: 0 var(--nv-space-4);
+  }
+
+  p,
+  li,
+  dd {
+    max-width: var(--nv-measure);
+  }
+
+  ul,
+  ol {
+    padding-inline-start: 1.25em;
+  }
+
+  li + li {
+    margin-block-start: var(--nv-space-1);
+  }
+
+  strong,
+  b,
+  dt {
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  small {
+    font-size: var(--nv-font-size-small);
+  }
+
+  hr {
+    margin-block: var(--nv-space-7);
+    border: 0;
+    border-block-start: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  blockquote {
+    margin-inline: 0;
+    padding: var(--nv-space-3) var(--nv-space-4);
+    border-inline-start: 10px solid var(--nv-border);
+  }
+
+  img,
+  svg,
+  video,
+  iframe {
+    max-width: 100%;
+    height: auto;
+  }
+
+  img {
+    display: block;
+  }
+
+  figure {
+    margin-inline: 0;
+  }
+
+  figcaption {
+    margin-block-start: var(--nv-space-2);
+    color: var(--nv-text-secondary);
+    font-size: var(--nv-font-size-small);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+
+  th,
+  td {
+    padding: var(--nv-space-2) var(--nv-space-4) var(--nv-space-2) 0;
+    border-block-end: var(--nv-border-width) solid var(--nv-border);
+    text-align: start;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  caption {
+    margin-block-end: var(--nv-space-3);
+    font-weight: var(--nv-font-weight-bold);
+    text-align: start;
+  }
+
+  /* Links. Underlines stay, so links don't rely on colour. */
+  a {
+    color: var(--nv-link);
+    text-decoration-thickness: max(1px, 0.0625rem);
+    text-underline-offset: 0.15em;
+  }
+
+  a:visited {
+    color: var(--nv-link-visited);
+  }
+
+  a:hover {
+    color: var(--nv-link-hover);
+    text-decoration-thickness: max(3px, 0.1875rem);
+  }
+
+  a:active {
+    color: var(--nv-link-active);
+  }
+
+  /*
+   * Focus: a yellow background with a thick dark underline, visible on any
+   * colour (WCAG 2.2 "Focus appearance"). Only when using the keyboard.
+   */
+  a:focus-visible {
+    outline: var(--nv-focus-width) solid transparent;
+    background-color: var(--nv-focus);
+    box-shadow:
+      0 -2px var(--nv-focus),
+      0 4px var(--nv-focus-text);
+    color: var(--nv-focus-text);
+    text-decoration: none;
+  }
+
+  /* Forced colours (Windows High Contrast) keep the outline. */
+  :focus-visible {
+    outline: var(--nv-focus-width) solid var(--nv-focus);
+    outline-offset: 0;
+    box-shadow: inset 0 0 0 2px var(--nv-focus-text);
+  }
+
+  /* Headings that take focus from script, like the bin lookup's results. */
+  [tabindex="-1"]:focus {
+    outline: none;
+    box-shadow: none;
+  }
+
+  ::selection {
+    background: var(--nv-focus);
+    color: var(--nv-focus-text);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

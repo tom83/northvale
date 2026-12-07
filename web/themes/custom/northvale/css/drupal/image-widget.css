@@ -1,0 +1,25 @@
+/**
+ * @file
+ * Image upload widget.
+ */
+
+/* Starterkit's styles, in the lowest layer so the theme's own win. */
+@layer drupal {
+  .image-preview {
+    float: left; /* LTR */
+    padding: 0 10px 10px 0; /* LTR */
+  }
+  [dir="rtl"] .image-preview {
+    float: right;
+    padding: 0 0 10px 10px;
+  }
+  .image-widget-data {
+    float: left; /* LTR */
+  }
+  [dir="rtl"] .image-widget-data {
+    float: right;
+  }
+  .image-widget-data .text-field {
+    width: auto;
+  }
+}

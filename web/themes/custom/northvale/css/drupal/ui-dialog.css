@@ -1,0 +1,18 @@
+/**
+ * @file
+ * Styles for modal windows.
+ */
+
+/* Starterkit's styles, in the lowest layer so the theme's own win. */
+@layer drupal {
+  .ui-dialog--narrow {
+    max-width: 500px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .ui-dialog--narrow {
+      min-width: 95%;
+      max-width: 95%;
+    }
+  }
+}

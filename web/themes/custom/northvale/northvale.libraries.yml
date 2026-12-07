@@ -1,0 +1,121 @@
+# The theme's own styles. tokens.css comes first: it sets the order of the
+# cascade layers that every other file uses.
+global:
+  version: VERSION
+  css:
+    base:
+      css/tokens.css:
+        weight: -100
+      css/base.css: {}
+    layout:
+      css/layout.css: {}
+    component:
+      css/components/skip-link.css: {}
+      css/components/header.css: {}
+      css/components/navigation.css: {}
+      css/components/breadcrumb.css: {}
+      css/components/footer.css: {}
+      css/components/button.css: {}
+      css/components/form.css: {}
+      css/components/messages.css: {}
+      css/components/tabs.css: {}
+      css/components/pager.css: {}
+      css/components/dialog.css: {}
+  dependencies:
+    - northvale/drupal
+
+# Starterkit's functional styles (dropbuttons, table drag, dialogs...), in
+# the "drupal" layer, below the theme's.
+drupal:
+  version: VERSION
+  css:
+    component:
+      css/drupal/action-links.css:
+        weight: -10
+      css/drupal/container-inline.css:
+        weight: -10
+      css/drupal/details.css:
+        weight: -10
+      css/drupal/exposed-filters.css:
+        weight: -10
+      css/drupal/field.css:
+        weight: -10
+      css/drupal/icons.css:
+        weight: -10
+      css/drupal/inline-form.css:
+        weight: -10
+      css/drupal/links.css:
+        weight: -10
+      css/drupal/more-link.css:
+        weight: -10
+      css/drupal/tabledrag.css:
+        weight: -10
+      css/drupal/tableselect.css:
+        weight: -10
+      css/drupal/textarea.css:
+        weight: -10
+      css/drupal/ui-dialog.css:
+        weight: -10
+dialog:
+  version: VERSION
+  css:
+    component:
+      css/drupal/dialog.css:
+        weight: -10
+dropbutton:
+  version: VERSION
+  css:
+    component:
+      css/drupal/dropbutton.css:
+        weight: -10
+file:
+  version: VERSION
+  css:
+    component:
+      css/drupal/file.css:
+        weight: -10
+image-widget:
+  version: VERSION
+  css:
+    component:
+      css/drupal/image-widget.css: {  }
+indented:
+  version: VERSION
+  css:
+    component:
+      css/drupal/indented.css: {  }
+node:
+  version: VERSION
+  css:
+    component:
+      css/drupal/node.css:
+        weight: -10
+progress:
+  version: VERSION
+  css:
+    component:
+      css/drupal/progress.css:
+        weight: -10
+drupal.tablesort:
+  version: VERSION
+  css:
+    component:
+      css/drupal/tablesort.css:
+        weight: -10
+item-list:
+  version: VERSION
+  css:
+    component:
+      css/drupal/item-list.css:
+        weight: -10
+search-results:
+  version: VERSION
+  css:
+    component:
+      css/drupal/search-results.css: {  }
+user:
+  version: VERSION
+  css:
+    component:
+      css/drupal/user.css:
+        weight: -10
