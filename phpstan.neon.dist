@@ -14,3 +14,7 @@ parameters:
     -
       identifier: classExtendsInternalClass.classExtendsInternalClass
       path: web/modules/custom/council_core/modules/council_tome/src/Normalizer/*
+    # Likewise its path matcher, which Tome's static export resets.
+    -
+      identifier: classExtendsInternalClass.classExtendsInternalClass
+      path: web/modules/custom/council_core/modules/council_tome/src/Path/*

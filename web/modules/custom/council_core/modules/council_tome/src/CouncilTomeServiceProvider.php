@@ -8,13 +8,15 @@ use Drupal\Core\DependencyInjection\ContainerBuilder;
 use Drupal\Core\DependencyInjection\ServiceProviderBase;
 use Drupal\council_tome\Normalizer\PathAliasNormalizer;
 use Drupal\council_tome\Normalizer\UriNormalizer;
+use Drupal\council_tome\Path\FrontPagePathMatcher;
 use Symfony\Component\DependencyInjection\Reference;
 
 /**
- * Swaps in fixed versions of two of Tome's normalizers.
+ * Swaps in fixed versions of Tome's normalizers and path matcher.
  *
  * @see \Drupal\council_tome\Normalizer\UriNormalizer
  * @see \Drupal\council_tome\Normalizer\PathAliasNormalizer
+ * @see \Drupal\council_tome\Path\FrontPagePathMatcher
  */
 final class CouncilTomeServiceProvider extends ServiceProviderBase {
 
@@ -29,6 +31,11 @@ final class CouncilTomeServiceProvider extends ServiceProviderBase {
       $container->getDefinition('serializer.normalizer.path_alias_tome_sync')
         ->setClass(PathAliasNormalizer::class)
         ->addArgument(new Reference(EntityPaths::class));
+    }
+    // Tome's path matcher inherits its arguments from path.matcher, which
+    // council_core gives the alias manager.
+    if ($container->hasDefinition('tome_static.path.matcher')) {
+      $container->getDefinition('tome_static.path.matcher')->setClass(FrontPagePathMatcher::class);
     }
   }
 
