@@ -1,0 +1,20 @@
+uuid: 3a66195c-b913-4825-9830-ddba2deb905d
+langcode: en
+status: true
+dependencies:
+  theme:
+    - northvale
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: northvale_page_title
+theme: northvale
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

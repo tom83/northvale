@@ -1,0 +1,20 @@
+# Links in the main navigation and the footer.
+id: council_demo_menu_links
+label: 'Demo menu links'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/menu_links.csv
+  ids:
+    - id
+process:
+  menu_name: menu
+  title: title
+  link/uri: link
+  weight: weight
+  expanded:
+    plugin: default_value
+    default_value: false
+destination:
+  plugin: entity:menu_link_content

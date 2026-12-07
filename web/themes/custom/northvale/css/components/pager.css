@@ -1,0 +1,39 @@
+/**
+ * @file
+ * The pager on news, events and other listings.
+ */
+
+@layer components {
+  .pager__items {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--nv-space-1);
+    margin: var(--nv-space-6) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .pager__item {
+    margin: 0;
+  }
+
+  .pager__item a {
+    display: block;
+    min-width: 2.75rem;
+    padding: var(--nv-space-2) var(--nv-space-3);
+    font-weight: var(--nv-font-weight-bold);
+    text-align: center;
+  }
+
+  .pager__item.is-active a {
+    background: var(--nv-link);
+    color: var(--nv-background);
+    text-decoration: none;
+  }
+
+  .pager__item.is-active a:focus-visible {
+    background: var(--nv-focus);
+    color: var(--nv-focus-text);
+  }
+}

@@ -75,6 +75,6 @@ module:
   paragraphs: 11
   minimal: 1000
 theme:
-  stark: 0
   claro: 0
+  northvale: 0
 profile: minimal

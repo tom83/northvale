@@ -9,11 +9,13 @@ Northvale is a fictional council. This project shows the architecture, content
 modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
-> Status: Phase 4. Demo content (`council_demo`), the homepage, opening
-> hours with an "open now" status, and a bin collection day lookup
-> (`council_bins`), all working on the static site. Layout
-> Builder for landing pages is in `recipes/council_layout_builder`, on top of
-> the content model (`recipes/council_content_model`).
+> Status: Phase 5. The public theme, `northvale`, is in
+> `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns and plain
+> CSS. Phase 4 added demo content (`council_demo`), opening hours with an
+> "open now" status and a bin collection day lookup (`council_bins`), all
+> working on the static site. The site is three recipes: the content model
+> (`recipes/council_content_model`), Layout Builder for landing pages
+> (`recipes/council_layout_builder`) and the theme (`recipes/council_theme`).
 
 ## How it works
 
@@ -89,6 +91,8 @@ config/                     Drupal config (Tome Sync)
 content/                    Content as JSON (Tome Sync)
 files/                      Uploaded files (Tome Sync)
 web/modules/custom/         Custom modules (council_core, ...)
+web/themes/custom/northvale The public theme
+recipes/                    The content model, Layout Builder and theme recipes
 web/sites/default/settings.php
 scripts/spike/              Phase 0 risk checks
 docs/adr/                   Architecture decision records

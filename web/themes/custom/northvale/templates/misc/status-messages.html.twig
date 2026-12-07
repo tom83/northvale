@@ -1,0 +1,45 @@
+{#
+/**
+ * @file
+ * Theme override for status messages.
+ *
+ * Messages are grouped by type. Errors are an alert, so screen readers read
+ * them straight away; the others are a status. Core's template uses the
+ * "contentinfo" role, which belongs to the page footer, so screen readers
+ * would list each message as another footer.
+ *
+ * Available variables:
+ * - message_list: List of messages to be displayed, grouped by type.
+ * - status_headings: List of all status types.
+ * - attributes: HTML attributes for the element, including:
+ *   - class: HTML classes.
+ */
+#}
+<div data-drupal-messages>
+{% block messages %}
+{% for type, messages in message_list %}
+  {%
+    set classes = [
+      'messages',
+      'messages--' ~ type,
+    ]
+  %}
+  <div role="{{ type == 'error' ? 'alert' : 'status' }}"{{ attributes.addClass(classes)|without('role', 'aria-label') }}>
+    {% if status_headings[type] %}
+      <h2 class="visually-hidden">{{ status_headings[type] }}</h2>
+    {% endif %}
+    {% if messages|length > 1 %}
+      <ul class="messages__list">
+        {% for message in messages %}
+          <li class="messages__item">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="messages__item">{{ messages|first }}</p>
+    {% endif %}
+  </div>
+  {# Remove type specific classes. #}
+  {% set attributes = attributes.removeClass(classes) %}
+{% endfor %}
+{% endblock messages %}
+</div>

@@ -1,0 +1,44 @@
+/**
+ * @file
+ * Tabs for editors: View, Edit, Layout and so on.
+ */
+
+@layer components {
+  .tabs-wrapper {
+    margin-block-end: var(--nv-space-6);
+    border-block-end: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nv-space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tabs > li {
+    margin: 0;
+  }
+
+  .tabs a {
+    display: block;
+    margin-block-end: -1px;
+    padding: var(--nv-space-2) var(--nv-space-4);
+    border: var(--nv-border-width) solid transparent;
+    background: var(--nv-surface);
+    text-decoration: none;
+  }
+
+  .tabs a:is(:link, :visited) {
+    color: var(--nv-text);
+  }
+
+  .tabs .is-active a,
+  .tabs a.is-active {
+    border-color: var(--nv-border);
+    border-block-end-color: var(--nv-background);
+    background: var(--nv-background);
+  }
+}

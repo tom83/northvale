@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Northvale: hills under a rising sun, in a shield. Drawn in white for
+       the brand-coloured header. -->
+  <path d="M24 2 L44 8 V24 C44 36 35 43 24 46 C13 43 4 36 4 24 V8 Z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="24" cy="18" r="5" fill="#fff"/>
+  <path d="M6.5 30 C12 24 17 24 22 28 C27 23 34 22 41.5 28 V31 C34 26 28 27 23 31 C18 27 12 27 7 33 Z" fill="#fff"/>
+  <path d="M9.5 36 C15 32 20 32 25 35 C30 32 35 32 39 34 C36 39 31 42.5 24 44 C17 42.5 12 39.5 9.5 36 Z" fill="#fff"/>
+</svg>

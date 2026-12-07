@@ -1,0 +1,63 @@
+/**
+ * @file
+ * Menus: the main navigation in the header and the footer links.
+ *
+ * The main navigation wraps on small screens rather than hiding behind a
+ * button: a council's top level is a handful of links, and this needs no
+ * JavaScript.
+ */
+
+@layer components {
+  .navigation .menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .navigation .menu-item {
+    margin: 0;
+  }
+
+  /* Main navigation. */
+  .menu--main > .menu {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--nv-space-6);
+  }
+
+  .menu--main > .menu > .menu-item > a {
+    display: block;
+    padding-block: var(--nv-space-3);
+    border-block-end: var(--nv-border-width-thick) solid transparent;
+    font-weight: var(--nv-font-weight-bold);
+    text-decoration: none;
+  }
+
+  .menu--main > .menu > .menu-item > a:is(:link, :visited) {
+    color: var(--nv-link);
+  }
+
+  .menu--main > .menu > .menu-item > a:hover {
+    color: var(--nv-link-hover);
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+  }
+
+  /* The section you are in. Marked by more than colour. */
+  .menu--main .menu-item--active-trail > a,
+  .menu--main a.is-active {
+    border-block-end-color: var(--nv-brand);
+  }
+
+  .menu--main > .menu > .menu-item > a:focus-visible {
+    border-block-end-color: var(--nv-focus-text);
+    box-shadow: none;
+  }
+
+  /* Footer links. */
+  .menu--footer > .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nv-space-2) var(--nv-space-6);
+  }
+}

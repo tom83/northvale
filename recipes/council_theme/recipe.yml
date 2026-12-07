@@ -1,0 +1,19 @@
+name: 'Council theme'
+description: 'The Northvale public theme, with its blocks placed, as the default theme.'
+type: 'Site'
+
+# The theme brings its own block placements (config/optional), so the
+# default theme's blocks, such as admin menus, are not copied into it.
+install:
+  - northvale
+
+config:
+  strict: false
+  # Recipes install an extension's simple config only; the block placements
+  # are config entities, so they are imported here.
+  import:
+    northvale: '*'
+  actions:
+    system.theme:
+      simpleConfigUpdate:
+        default: northvale

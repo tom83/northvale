@@ -1,0 +1,80 @@
+/**
+ * @file
+ * The page: width, header, main content, footer, and the council layouts
+ * that editors use on landing pages.
+ */
+
+@layer layout {
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  .dialog-off-canvas-main-canvas {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .width-container {
+    width: 100%;
+    max-width: calc(var(--nv-page-width) + 2 * var(--nv-gutter));
+    margin-inline: auto;
+    padding-inline: var(--nv-gutter);
+  }
+
+  .site-main {
+    flex: 1;
+    padding-block: var(--nv-space-6) var(--nv-space-9);
+  }
+
+  /* Breadcrumbs sit just above the main content. */
+  .site-breadcrumb + .site-main {
+    padding-block-start: var(--nv-space-5);
+  }
+
+  /*
+   * Council layouts. Region names describe content, not position, so on
+   * small screens everything stacks in source order.
+   */
+  .layout {
+    display: grid;
+    gap: var(--nv-space-6) var(--nv-gutter);
+    margin-block-end: var(--nv-space-8);
+  }
+
+  .layout:last-child {
+    margin-block-end: 0;
+  }
+
+  .layout__region {
+    min-width: 0;
+  }
+
+  /* Blocks in a region are spaced evenly. */
+  .layout__region > * + * {
+    margin-block-start: var(--nv-space-6);
+  }
+
+  @media (min-width: 40em) {
+    .layout--two-column {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* A column left empty still keeps its place. */
+    .layout--two-column > .layout__region--second:only-child {
+      grid-column: 2;
+    }
+  }
+
+  @media (min-width: 48em) {
+    .layout--main-sidebar {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+
+    .layout--main-sidebar > .layout__region--sidebar:only-child {
+      grid-column: 2;
+    }
+  }
+}

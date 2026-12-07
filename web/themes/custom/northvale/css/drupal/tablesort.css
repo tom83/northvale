@@ -1,0 +1,14 @@
+/**
+ * @file
+ * Table sort indicator.
+ */
+
+/* Starterkit's styles, in the lowest layer so the theme's own win. */
+@layer drupal {
+  th.is-active img {
+    display: inline;
+  }
+  td.is-active {
+    background-color: #ddd;
+  }
+}

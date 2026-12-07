@@ -1,0 +1,37 @@
+/**
+ * @file
+ * The site footer.
+ */
+
+@layer components {
+  .site-footer {
+    border-block-start: var(--nv-border-width-thick) solid var(--nv-brand);
+    background: var(--nv-surface);
+    font-size: var(--nv-font-size-small);
+  }
+
+  .site-footer__inner {
+    padding-block: var(--nv-space-7);
+  }
+
+  .site-footer .region {
+    display: grid;
+    gap: var(--nv-space-5);
+  }
+
+  .site-footer a:is(:link, :visited) {
+    color: var(--nv-text);
+  }
+
+  .site-footer a:hover {
+    color: var(--nv-text);
+  }
+
+  .site-footer a:focus-visible {
+    color: var(--nv-focus-text);
+  }
+
+  .site-footer p {
+    margin: 0;
+  }
+}

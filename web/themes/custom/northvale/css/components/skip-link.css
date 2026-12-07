@@ -1,0 +1,24 @@
+/**
+ * @file
+ * The skip link: hidden until a keyboard user reaches it.
+ */
+
+@layer components {
+  .skip-link {
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0;
+    z-index: 1000;
+    padding: var(--nv-space-2) var(--nv-space-3);
+    transform: translateY(-100%);
+  }
+
+  .skip-link:focus-visible {
+    transform: none;
+  }
+
+  .skip-link:link,
+  .skip-link:visited {
+    color: var(--nv-focus-text);
+  }
+}

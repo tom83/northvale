@@ -1,0 +1,20 @@
+uuid: 828977b7-a38b-419c-8a2f-27ed09437ed2
+langcode: en
+status: true
+dependencies:
+  theme:
+    - northvale
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: northvale_local_actions
+theme: northvale
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

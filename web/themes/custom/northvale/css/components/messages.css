@@ -1,0 +1,29 @@
+/**
+ * @file
+ * Status, warning and error messages.
+ */
+
+@layer components {
+  .messages {
+    margin-block: 0 var(--nv-space-6);
+    padding: var(--nv-space-4);
+    border: var(--nv-border-width-thick) solid var(--nv-success);
+  }
+
+  .messages--warning {
+    border-color: var(--nv-warning);
+  }
+
+  .messages--error {
+    border-color: var(--nv-error);
+  }
+
+  .messages__list {
+    margin: 0;
+    padding-inline-start: 1.25em;
+  }
+
+  p.messages__item {
+    margin: 0;
+  }
+}

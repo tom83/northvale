@@ -1,0 +1,26 @@
+/**
+ * @file
+ * Dialogs, such as Layout Builder's block browser, which editors see in this
+ * theme while they change a page's layout.
+ */
+
+@layer components {
+  .ui-dialog .ui-dialog-title {
+    margin: 0;
+    font-size: var(--nv-font-size-h3);
+  }
+}
+
+/*
+ * jQuery UI centres a modal in the whole window, so with the admin sidebar
+ * open its left side is hidden under the sidebar. Centre it in the space
+ * beside the sidebar instead. Drupal sets --drupal-displace-offset-left to
+ * the sidebar's width, and jQuery UI sets position and width inline, so this
+ * needs !important. Outside the layers, so it beats core's dialog styles.
+ */
+.ui-dialog:not(.ui-dialog-off-canvas) {
+  --nv-dialog-space: calc(100vw - var(--drupal-displace-offset-left, 0px) - 2rem);
+  left: calc(var(--drupal-displace-offset-left, 0px) + 1rem + (var(--nv-dialog-space) - min(var(--nv-dialog-space), 64rem)) / 2) !important;
+  width: min(var(--nv-dialog-space), 64rem) !important;
+  max-width: none !important;
+}
