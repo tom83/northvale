@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "7d1b90ed-2221-4f33-9aec-658c35d57575"
+        }
+    ],
+    "name": [
+        {
+            "value": "Brookside"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

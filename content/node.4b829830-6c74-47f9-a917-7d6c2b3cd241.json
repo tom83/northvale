@@ -89,7 +89,7 @@
     "field_eligibility": [],
     "field_last_reviewed": [
         {
-            "value": "2026-11-20"
+            "value": "2026-11-21"
         }
     ],
     "field_related_services": [],
@@ -99,7 +99,14 @@
             "target_uuid": "adce10a8-8472-4cce-bbe0-a5ea62e0a8ce"
         }
     ],
-    "field_start_link": [],
+    "field_start_link": [
+        {
+            "uri": "internal:\/bins-and-recycling",
+            "resolvable_uri": "\/bins-and-recycling",
+            "title": "Check your collection day",
+            "options": []
+        }
+    ],
     "field_steps": [
         {
             "value": "<p>Look up your street to see your collection day and whether it is a recycling or general waste week.<\/p>",

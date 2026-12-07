@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "08b94495-6519-4aca-b528-cd090bce2eb4"
+        }
+    ],
+    "name": [
+        {
+            "value": "Green Lane"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Ashby Cross"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

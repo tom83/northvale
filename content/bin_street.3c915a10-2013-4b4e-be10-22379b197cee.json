@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "3c915a10-2013-4b4e-be10-22379b197cee"
+        }
+    ],
+    "name": [
+        {
+            "value": "Orchard Close"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 2
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

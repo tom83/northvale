@@ -1,0 +1,10 @@
+uuid: 7883ff2f-87b4-4039-acc2-d194d2d714bd
+langcode: en
+status: true
+dependencies: {  }
+id: tools
+label: 'Council tools'
+weight: 4
+opened: true
+image_path: null
+image_alt: null

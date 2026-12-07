@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "0bfa1e44-bfab-4e07-abdf-48dab71aa69d"
+        }
+    ],
+    "name": [
+        {
+            "value": "Church Lane"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 1
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

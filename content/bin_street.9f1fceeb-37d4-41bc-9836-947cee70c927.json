@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "9f1fceeb-37d4-41bc-9836-947cee70c927"
+        }
+    ],
+    "name": [
+        {
+            "value": "Riverside Walk"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 5
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

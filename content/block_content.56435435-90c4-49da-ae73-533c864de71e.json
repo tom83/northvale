@@ -1,0 +1,70 @@
+{
+    "uuid": [
+        {
+            "value": "56435435-90c4-49da-ae73-533c864de71e"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "accordion",
+            "target_type": "block_content_type",
+            "target_uuid": "6ff0c87f-03d5-44f3-82f3-9748dcc31434"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "info": [
+        {
+            "value": "Bins and recycling: Common questions"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "reusable": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_items": [
+        {
+            "target_type": "paragraph",
+            "target_uuid": "b7b85cbc-928d-485b-80d6-f70747124d3d"
+        },
+        {
+            "target_type": "paragraph",
+            "target_uuid": "e1673539-58de-4f22-8b69-406931cca70d"
+        },
+        {
+            "target_type": "paragraph",
+            "target_uuid": "336374c8-2181-4186-926e-1b197eb67d74"
+        }
+    ]
+}

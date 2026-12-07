@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e05d833e-ce38-4146-a794-7c54e668a317"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/node\/59bcaada-a84f-40b0-b5e6-5b81a3d62e17"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/home"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

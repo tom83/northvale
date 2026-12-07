@@ -1,0 +1,18 @@
+# Streets for the bin collection day lookup. Day is 1 (Monday) to 5; week is
+# the street's recycling week, A or B.
+id: council_demo_streets
+label: 'Demo streets (bin collections)'
+migration_tags:
+  - council_demo
+source:
+  plugin: csv
+  path: modules/custom/council_core/modules/council_demo/data/streets.csv
+  ids:
+    - id
+process:
+  name: name
+  locality: locality
+  collection_day: day
+  recycling_week: week
+destination:
+  plugin: entity:bin_street

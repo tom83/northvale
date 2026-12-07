@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "5abe0d50-9675-45ab-9644-d5e3b7b1c3ac"
+        }
+    ],
+    "name": [
+        {
+            "value": "Oak Drive"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Ashby Cross"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 3
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

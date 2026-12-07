@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "b9082fb5-1d39-4e59-8c36-eed2903368be"
+        }
+    ],
+    "name": [
+        {
+            "value": "Hill Top"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "776b8517-7409-4992-8cc4-6df82cf3357c"
+        }
+    ],
+    "name": [
+        {
+            "value": "High Street"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 1
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

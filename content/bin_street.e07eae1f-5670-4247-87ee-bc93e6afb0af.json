@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "e07eae1f-5670-4247-87ee-bc93e6afb0af"
+        }
+    ],
+    "name": [
+        {
+            "value": "Bridge Street"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

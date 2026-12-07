@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "0fbf425e-d094-4230-95a3-bbb4b62c4fb5"
+        }
+    ],
+    "name": [
+        {
+            "value": "Church Lane"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 4
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

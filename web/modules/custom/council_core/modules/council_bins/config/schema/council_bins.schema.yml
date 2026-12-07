@@ -1,0 +1,36 @@
+council_bins.settings:
+  type: config_object
+  label: 'Bin collection settings'
+  mapping:
+    week_a_start:
+      type: string
+      label: 'A Monday that starts an "A" week (Y-m-d). Weeks alternate A, B, A, B from it.'
+      constraints:
+        Regex:
+          pattern: '/^\d{4}-\d{2}-\d{2}$/'
+    garden_waste:
+      type: mapping
+      label: 'Garden waste season'
+      mapping:
+        first_month:
+          type: integer
+          label: 'First month of garden waste collections (1 to 12)'
+          constraints:
+            Range:
+              min: 1
+              max: 12
+        last_month:
+          type: integer
+          label: 'Last month of garden waste collections (1 to 12)'
+          constraints:
+            Range:
+              min: 1
+              max: 12
+
+block.settings.council_bin_lookup:
+  type: block_settings
+  label: 'Bin collection day lookup block'
+  mapping:
+    no_script_message:
+      type: text
+      label: 'Message without JavaScript'

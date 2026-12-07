@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "d8e506a7-5688-417f-a7e0-8bdad0fc7b16"
+        }
+    ],
+    "name": [
+        {
+            "value": "Mill Road"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Fernbridge"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 5
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "A"
+        }
+    ]
+}

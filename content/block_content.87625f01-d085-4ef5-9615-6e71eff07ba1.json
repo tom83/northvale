@@ -1,0 +1,68 @@
+{
+    "uuid": [
+        {
+            "value": "87625f01-d085-4ef5-9615-6e71eff07ba1"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "en"
+        }
+    ],
+    "type": [
+        {
+            "target_id": "alert",
+            "target_type": "block_content_type",
+            "target_uuid": "2cdec9d4-c755-49a5-b074-e0e28594a14c"
+        }
+    ],
+    "revision_created": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "revision_user": [],
+    "revision_log": [],
+    "status": [
+        {
+            "value": true
+        }
+    ],
+    "info": [
+        {
+            "value": "Bins and recycling: alert"
+        }
+    ],
+    "changed": [
+        {
+            "value": "2026-12-05T14:05:43+00:00"
+        }
+    ],
+    "reusable": [
+        {
+            "value": false
+        }
+    ],
+    "default_langcode": [
+        {
+            "value": true
+        }
+    ],
+    "revision_translation_affected": [
+        {
+            "value": true
+        }
+    ],
+    "field_alert_level": [
+        {
+            "value": "info"
+        }
+    ],
+    "field_body": [
+        {
+            "value": "<p>Food waste collections are starting. Every household will get a food caddy.<\/p>",
+            "format": "basic_html",
+            "processed": "<p>Food waste collections are starting. Every household will get a food caddy.<\/p>"
+        }
+    ]
+}

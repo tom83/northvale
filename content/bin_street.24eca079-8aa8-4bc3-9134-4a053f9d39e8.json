@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "24eca079-8aa8-4bc3-9134-4a053f9d39e8"
+        }
+    ],
+    "name": [
+        {
+            "value": "Queen's Road"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 1
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

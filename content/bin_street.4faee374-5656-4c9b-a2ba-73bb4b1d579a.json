@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "4faee374-5656-4c9b-a2ba-73bb4b1d579a"
+        }
+    ],
+    "name": [
+        {
+            "value": "Beech Avenue"
+        }
+    ],
+    "locality": [
+        {
+            "value": "Northvale"
+        }
+    ],
+    "collection_day": [
+        {
+            "value": 2
+        }
+    ],
+    "recycling_week": [
+        {
+            "value": "B"
+        }
+    ]
+}

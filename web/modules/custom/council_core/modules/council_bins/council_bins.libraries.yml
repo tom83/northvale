@@ -1,0 +1,7 @@
+bin_lookup:
+  js:
+    js/bin-collections.js: {}
+    js/bin-lookup.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
