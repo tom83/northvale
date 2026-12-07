@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * A guide: its text and documents, with related pages beside it.
+ */
+#}
+{% extends '@northvale/includes/content-page.html.twig' %}
+{% import '@northvale/includes/macros.html.twig' as page %}
+
+{% block main %}
+  {{ content.body }}
+  {{ page.section(content.field_attachments) }}
+  {{ page.section(content.field_topics) }}
+{% endblock %}
+
+{% block aside %}
+  {{ page.section(content.field_related_content) }}
+{% endblock %}

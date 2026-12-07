@@ -1,0 +1,40 @@
+{#
+/**
+ * @file
+ * Base template for content pages: a reading column, and a side column for
+ * related links. The page title is a block, above this.
+ *
+ * Templates for each content type extend this, filling these blocks:
+ * - lead: Under the title, before the main content.
+ * - main: The main content.
+ * - aside: Related links. Without any, the main column stays the same width
+ *   and the side is empty.
+ */
+#}
+{%
+  set classes = [
+    'node',
+    'node--type-' ~ node.bundle|clean_class,
+    'node--view-mode-full',
+    not node.isPublished() ? 'node--unpublished',
+  ]
+%}
+{% set aside_output %}{% block aside %}{% endblock %}{% endset %}
+<article{{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+  <div class="content-page">
+    <div class="content-page__main">
+      {% if node.field_summary.value %}
+        <p class="lead">{{ node.field_summary.value }}</p>
+      {% endif %}
+      {% block main %}{% endblock %}
+    </div>
+    {% if aside_output|trim %}
+      <aside class="content-page__aside" aria-label="{{ 'Related'|t }}">
+        {{ aside_output }}
+      </aside>
+    {% endif %}
+  </div>
+</article>
+

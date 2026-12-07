@@ -1,0 +1,19 @@
+/**
+ * @file
+ * The start button. Other buttons are styled in css/components/button.css,
+ * since Drupal's forms make their own.
+ */
+
+@layer components {
+  .button--start {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--nv-space-2);
+    font-size: var(--nv-font-size-lead);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .button__arrow {
+    flex: none;
+  }
+}

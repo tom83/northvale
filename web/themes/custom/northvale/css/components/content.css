@@ -1,0 +1,163 @@
+/**
+ * @file
+ * Content pages: the reading column, the lead paragraph, sections, summary
+ * lists and the related links beside them.
+ */
+
+@layer components {
+  /* Two thirds for reading, one third for related links. */
+  .content-page {
+    display: grid;
+    gap: var(--nv-space-7) var(--nv-gutter);
+  }
+
+  @media (min-width: 48em) {
+    .content-page {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+  }
+
+  .lead {
+    margin-block-end: var(--nv-space-6);
+    font-size: var(--nv-font-size-lead);
+  }
+
+  .content-meta {
+    color: var(--nv-text-secondary);
+  }
+
+  .content-section {
+    margin-block-end: var(--nv-space-7);
+  }
+
+  .content-section__heading {
+    margin-block-start: 0;
+  }
+
+  /* Related links: a brand line above, smaller headings. */
+  .content-page__aside {
+    align-self: start;
+    padding-block-start: var(--nv-space-3);
+    border-block-start: var(--nv-border-width-thick) solid var(--nv-brand);
+  }
+
+  .content-page__aside .content-section {
+    margin-block-end: var(--nv-space-6);
+  }
+
+  .content-page__aside .content-section__heading {
+    font-size: var(--nv-font-size-h3);
+  }
+
+  /* Lists of links and terms. */
+  .field__items {
+    margin: 0 0 var(--nv-space-4);
+    padding: 0;
+    list-style: none;
+  }
+
+  .field__items > .field__item + .field__item {
+    margin-block-start: var(--nv-space-2);
+  }
+
+  /* Topics, audiences and the like: a row of tags. */
+  .field--name-field-topics .field__items,
+  .field--name-field-audience .field__items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nv-space-2);
+  }
+
+  .field--name-field-topics .field__items > .field__item,
+  .field--name-field-audience .field__items > .field__item {
+    margin: 0;
+  }
+
+  /* Topics close a page, below a line. */
+  .content-section:has(> .field--name-field-topics) {
+    margin-block-start: var(--nv-space-8);
+    padding-block-start: var(--nv-space-4);
+    border-block-start: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .content-section:has(> .field--name-field-topics) > .content-section__heading {
+    font-size: var(--nv-font-size-h3);
+  }
+
+  /* Facilities: a plain bulleted list. */
+  .field--name-field-facilities .field__items {
+    padding-inline-start: 1.25em;
+    list-style: disc;
+  }
+
+  .field--name-field-facilities .field__items > .field__item + .field__item {
+    margin-block-start: var(--nv-space-1);
+  }
+
+  /* Fields with their label on the same line, such as "Last reviewed". */
+  .field--label-inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.4em;
+  }
+
+  .field--label-inline .field__label {
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .field--label-inline .field__label::after {
+    content: ":";
+  }
+
+  .field--label-above > .field__label {
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .field--name-field-last-reviewed {
+    margin-block-start: var(--nv-space-7);
+    color: var(--nv-text-secondary);
+    font-size: var(--nv-font-size-small);
+  }
+
+  .field--name-field-hero-media,
+  .field--name-field-geolocation {
+    margin-block-end: var(--nv-space-6);
+  }
+
+  /* Summary list: key facts, key beside value on wide screens. */
+  .summary-list {
+    margin: 0 0 var(--nv-space-6);
+  }
+
+  .summary-list__row {
+    padding-block: var(--nv-space-2);
+    border-block-end: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .summary-list__key {
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .summary-list__value {
+    margin: 0;
+  }
+
+  .summary-list__value > .field,
+  .summary-list__value .field__items,
+  .summary-list__value p {
+    margin: 0;
+  }
+
+  @media (min-width: 40em) {
+    .summary-list__row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: var(--nv-space-4);
+    }
+  }
+
+  /* Listing pages: rows of cards, a line under the last. */
+  .view-content > :last-child .card {
+    border-block-end: var(--nv-border-width) solid var(--nv-border);
+  }
+}

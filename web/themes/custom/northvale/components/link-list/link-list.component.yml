@@ -1,0 +1,23 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: 'Link list'
+description: 'A list of links. "Tasks" is a grid of bold links for the most used tasks; "quick" is a plain list.'
+props:
+  type: object
+  required: [items]
+  properties:
+    items:
+      type: array
+      title: Links
+      items:
+        type: object
+        required: [title, url]
+        properties:
+          title:
+            type: string
+          url:
+            type: string
+    variant:
+      type: string
+      title: Variant
+      enum: [tasks, quick]
+      default: quick

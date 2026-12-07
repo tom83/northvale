@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * Macros for content pages.
+ */
+#}
+{#
+  A field under a heading of its own, with the field's label as the heading.
+  Empty fields are left out.
+#}
+{% macro section(field, level) %}
+  {% if field['#items'] is defined and field['#items']|length %}
+    <section class="content-section">
+      <{{ level|default('h2') }} class="content-section__heading">{{ field['#title'] }}</{{ level|default('h2') }}>
+      {{ field|merge({'#label_display': 'hidden'}) }}
+    </section>
+  {% endif %}
+{% endmacro %}

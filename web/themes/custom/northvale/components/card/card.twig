@@ -1,0 +1,26 @@
+{#
+  A card. The heading is the only link, so screen reader and keyboard users
+  meet one link per card; the CSS stretches its click area over the card.
+#}
+{% set heading_level = heading_level|default('h2') %}
+{% set media_output %}{% block media %}{{ media }}{% endblock %}{% endset %}
+<div class="card{{ media_output|trim ? ' card--with-media' }}">
+  {% if media_output|trim %}
+    <div class="card__media">{{ media_output }}</div>
+  {% endif %}
+  <div class="card__body">
+    <{{ heading_level }} class="card__heading">
+      {% if url %}
+        <a href="{{ url }}" class="card__link">{{ heading }}</a>
+      {% else %}
+        {{ heading }}
+      {% endif %}
+    </{{ heading_level }}>
+    {% if meta %}
+      <p class="card__meta">{{ meta }}</p>
+    {% endif %}
+    {% if text %}
+      <p class="card__text">{{ text }}</p>
+    {% endif %}
+  </div>
+</div>

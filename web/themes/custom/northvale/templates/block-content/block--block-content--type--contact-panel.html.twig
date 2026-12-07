@@ -1,0 +1,16 @@
+{#
+/**
+ * @file
+ * Contact panel block: a box with how to get in touch, and a location's
+ * address, phone, email and opening hours.
+ */
+#}
+<div{{ attributes.addClass('block', 'block--contact-panel', 'contact-panel') }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes.addClass('block__title') }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {{ content.field_text }}
+  {{ content.field_location }}
+</div>

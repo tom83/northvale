@@ -1,0 +1,68 @@
+/**
+ * @file
+ * The bin collection day lookup: a search form in a box, then the results.
+ */
+
+@layer components {
+  .bin-lookup {
+    padding: var(--nv-space-5);
+    border-block-start: var(--nv-border-width-thick) solid var(--nv-brand);
+    background: var(--nv-surface);
+  }
+
+  .bin-lookup__hint {
+    margin-block-end: var(--nv-space-2);
+    color: var(--nv-text-secondary);
+  }
+
+  /* The text box and button share a line when there is room. */
+  .bin-lookup__form input {
+    width: min(100%, 25rem);
+    margin: 0 var(--nv-space-3) var(--nv-space-4) 0;
+    vertical-align: top;
+  }
+
+  .bin-lookup__form button {
+    margin-block-end: var(--nv-space-4);
+  }
+
+  .bin-lookup__heading {
+    margin-block: var(--nv-space-4) var(--nv-space-3);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  .bin-lookup__collections {
+    padding: 0;
+    list-style: none;
+  }
+
+  .bin-lookup__collections > li {
+    padding-block: var(--nv-space-2);
+    border-block-end: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .bin-lookup__moved {
+    display: block;
+    color: var(--nv-text);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .bin-lookup__moved::before {
+    content: "";
+    display: inline-block;
+    width: 0.25rem;
+    height: 1em;
+    margin-inline-end: var(--nv-space-2);
+    background: var(--nv-warning-strong);
+    vertical-align: -0.15em;
+  }
+
+  .bin-lookup__choices {
+    padding: 0;
+    list-style: none;
+  }
+
+  .bin-lookup__choices button {
+    margin-block-end: var(--nv-space-2);
+  }
+}

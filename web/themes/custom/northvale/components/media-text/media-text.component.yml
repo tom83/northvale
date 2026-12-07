@@ -1,0 +1,21 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: 'Media and text'
+description: 'A picture beside text, with an optional link. Stacks on small screens, picture first.'
+props:
+  type: object
+  properties:
+    media_position:
+      type: string
+      title: 'Picture position on wide screens'
+      enum: [start, end]
+      default: start
+    heading:
+      type: string
+      title: Heading
+slots:
+  media:
+    title: Picture
+  content:
+    title: Text
+  actions:
+    title: Actions

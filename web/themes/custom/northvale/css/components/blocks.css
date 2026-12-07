@@ -1,0 +1,115 @@
+/**
+ * @file
+ * Layout Builder blocks without a component of their own: the accordion,
+ * the contact panel and the card grid's layout.
+ */
+
+@layer components {
+  .block__title {
+    margin-block-start: 0;
+  }
+
+  /* Card grid: up to three columns of cards. */
+  .card-grid .field__items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: var(--nv-gutter);
+    margin: 0;
+  }
+
+  .card-grid .field__items > .field__item + .field__item {
+    margin: 0;
+  }
+
+  /* Accordion: <details> sections between lines. */
+  .accordion__item {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-block-start: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .accordion .field__item:last-child .accordion__item {
+    border-block-end: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .accordion .field__items > .field__item + .field__item {
+    margin: 0;
+  }
+
+  .accordion__heading {
+    display: flex;
+    align-items: center;
+    gap: var(--nv-space-3);
+    padding-block: var(--nv-space-3);
+    color: var(--nv-link);
+    font-weight: var(--nv-font-weight-bold);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .accordion__heading::-webkit-details-marker {
+    display: none;
+  }
+
+  /* A plus that becomes a minus. */
+  .accordion__heading::before {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    background:
+      linear-gradient(currentColor, currentColor) center / 0.6rem 2px no-repeat,
+      linear-gradient(currentColor, currentColor) center / 2px 0.6rem no-repeat;
+    content: "";
+  }
+
+  .accordion__item[open] > .accordion__heading::before {
+    background: linear-gradient(currentColor, currentColor) center / 0.6rem 2px no-repeat;
+  }
+
+  .accordion__heading:hover {
+    color: var(--nv-link-hover);
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+  }
+
+  .accordion__heading:focus-visible {
+    outline: var(--nv-focus-width) solid transparent;
+    background: var(--nv-focus);
+    box-shadow: 0 -2px var(--nv-focus), 0 4px var(--nv-focus-text);
+    color: var(--nv-focus-text);
+  }
+
+  .accordion__body {
+    padding: 0 0 var(--nv-space-4) calc(1.25rem + var(--nv-space-3));
+  }
+
+  /* Contact panel: a grey box. */
+  .contact-panel {
+    padding: var(--nv-space-5);
+    border-block-start: var(--nv-border-width-thick) solid var(--nv-brand);
+    background: var(--nv-surface);
+  }
+
+  .contact-panel__heading {
+    margin-block: var(--nv-space-5) var(--nv-space-3);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  /* Labels above values: the panel is often a narrow column. */
+  .contact-panel .field {
+    display: block;
+    margin-block-end: var(--nv-space-3);
+  }
+
+  .contact-panel .field__label {
+    float: none;
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .contact-panel .field__label::after {
+    content: none;
+  }
+}

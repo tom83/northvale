@@ -1,0 +1,61 @@
+/**
+ * @file
+ * Link lists. Top tasks are a grid of bold links with a chevron, each with
+ * a line above, so they read as separate items.
+ */
+
+@layer components {
+  .link-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .link-list__item {
+    margin: 0;
+  }
+
+  .link-list--quick .link-list__item + .link-list__item {
+    margin-block-start: var(--nv-space-2);
+  }
+
+  .link-list--tasks {
+    display: grid;
+    gap: 0 var(--nv-gutter);
+  }
+
+  @media (min-width: 40em) {
+    .link-list--tasks {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64em) {
+    .link-list--tasks {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .link-list--tasks .link-list__item {
+    border-block-start: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .link-list--tasks .link-list__link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--nv-space-3);
+    padding-block: var(--nv-space-3);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .link-list--tasks .link-list__link::after {
+    flex: none;
+    width: 0.5em;
+    height: 0.5em;
+    border: solid currentColor;
+    border-width: 3px 3px 0 0;
+    content: "";
+    transform: rotate(45deg);
+  }
+}

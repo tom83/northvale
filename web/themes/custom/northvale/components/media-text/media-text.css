@@ -1,0 +1,30 @@
+/**
+ * @file
+ * Media and text side by side on wide screens.
+ */
+
+@layer components {
+  .media-text {
+    display: grid;
+    gap: var(--nv-space-5) var(--nv-gutter);
+  }
+
+  .media-text__media img {
+    width: 100%;
+  }
+
+  .media-text__heading {
+    margin-block-start: 0;
+  }
+
+  @media (min-width: 40em) {
+    .media-text {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+    }
+
+    .media-text--media-end .media-text__media {
+      order: 2;
+    }
+  }
+}

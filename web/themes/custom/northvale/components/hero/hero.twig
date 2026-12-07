@@ -1,0 +1,17 @@
+{% set heading_level = heading_level|default('h2') %}
+{% set media_output %}{% block media %}{{ media }}{% endblock %}{% endset %}
+{% set actions_output %}{% block actions %}{{ actions }}{% endblock %}{% endset %}
+<div class="hero{{ media_output|trim ? ' hero--with-media' }}">
+  <div class="hero__body">
+    <{{ heading_level }} class="hero__heading">{{ heading }}</{{ heading_level }}>
+    {% if text %}
+      <p class="hero__text">{{ text }}</p>
+    {% endif %}
+    {% if actions_output|trim %}
+      <div class="hero__actions">{{ actions_output }}</div>
+    {% endif %}
+  </div>
+  {% if media_output|trim %}
+    <div class="hero__media">{{ media_output }}</div>
+  {% endif %}
+</div>

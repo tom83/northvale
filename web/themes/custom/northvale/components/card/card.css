@@ -1,0 +1,73 @@
+/**
+ * @file
+ * Cards. On their own, or in a listing, they are rows divided by lines; in a
+ * card grid they are boxes, and the whole box is clickable.
+ */
+
+@layer components {
+  .card {
+    position: relative;
+    padding-block: var(--nv-space-4);
+    border-block-start: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .card__heading {
+    margin: 0 0 var(--nv-space-2);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  .card__link {
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .card__meta {
+    margin: 0 0 var(--nv-space-2);
+    color: var(--nv-text-secondary);
+    font-size: var(--nv-font-size-small);
+  }
+
+  .card__text {
+    margin: 0;
+  }
+
+  .card__media img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  /* In a grid: boxes. */
+  .card-grid .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    border-block-start: var(--nv-border-width-thick) solid var(--nv-brand);
+    background: var(--nv-surface);
+  }
+
+  .card-grid .card__body {
+    padding: var(--nv-space-4);
+  }
+
+  /* The heading link's click area covers the card. */
+  .card-grid .card__link::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+  }
+
+  .card-grid .card:hover {
+    background: var(--nv-button-secondary-hover);
+  }
+
+  .card-grid .card:has(.card__link:focus-visible) {
+    outline: var(--nv-focus-width) solid var(--nv-focus);
+    outline-offset: 0;
+  }
+
+  .card-grid .card__link:focus-visible {
+    box-shadow: 0 -2px var(--nv-focus), 0 4px var(--nv-focus-text);
+  }
+}

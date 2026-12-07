@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * A service page: what it is, who can use it, the steps, and a start button.
+ *
+ * Variables from NorthvaleHooks::preprocessNode():
+ * - start_link: The online service, as {title, url}.
+ */
+#}
+{% extends '@northvale/includes/content-page.html.twig' %}
+{% import '@northvale/includes/macros.html.twig' as page %}
+
+{% block main %}
+  {{ page.section(content.field_eligibility) }}
+  {{ page.section(content.field_steps) }}
+  {% if start_link %}
+    {{ include('northvale:button', {text: start_link.title, url: start_link.url, variant: 'start'}, with_context = false) }}
+  {% endif %}
+  {{ content.field_last_reviewed }}
+{% endblock %}
+
+{% block aside %}
+  {{ page.section(content.field_contact_location) }}
+  {{ page.section(content.field_related_services) }}
+  {{ page.section(content.field_service_category) }}
+{% endblock %}

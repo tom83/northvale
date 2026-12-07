@@ -1,0 +1,17 @@
+{#
+/**
+ * @file
+ * A card in a card grid: the northvale:card component.
+ *
+ * Variables from NorthvaleHooks::preprocessParagraph():
+ * - link: Where the card goes, as {title, url}.
+ * - heading_level: h3 under a card grid's heading, otherwise h2.
+ */
+#}
+{{ include('northvale:card', {
+  heading: paragraph.field_heading.value,
+  heading_level: heading_level,
+  url: link.url|default(''),
+  text: paragraph.field_text.value,
+  media: content.field_media,
+}, with_context = false) }}
