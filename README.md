@@ -66,6 +66,10 @@ The demo is fictional: no postcodes, phone numbers from Ofcom's drama range
 (01632 960xxx) and `.example` email addresses. Images are drawn by
 `scripts/demo/make-images.php`.
 
+Bin collections moved around Christmas 2026 are in the site's
+`council_bins.settings` config. Publishers change them each year at
+Configuration > Content authoring > Bin collections.
+
 ## Commands
 
 | Command | What it does |

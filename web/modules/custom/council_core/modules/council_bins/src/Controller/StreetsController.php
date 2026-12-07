@@ -53,6 +53,8 @@ final class StreetsController implements ContainerInjectionInterface {
         'firstMonth' => (int) $settings->get('garden_waste.first_month'),
         'lastMonth' => (int) $settings->get('garden_waste.last_month'),
       ],
+      // Usual date => moved date. An object, even when there are none.
+      'dateChanges' => (object) array_column($settings->get('date_changes') ?? [], 'moved_to', 'usual'),
       'streets' => $streets,
     ]);
     $response->addCacheableDependency(

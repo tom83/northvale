@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace Drupal\Tests\council_bins\Kernel;
 
 use Drupal\Core\Cache\CacheableResponseInterface;
+use Drupal\Core\Form\FormState;
 use Drupal\council_bins\Entity\BinStreet;
+use Drupal\council_bins\Form\BinSettingsForm;
 use Drupal\KernelTests\KernelTestBase;
 use Drupal\Tests\user\Traits\UserCreationTrait;
 use PHPUnit\Framework\Attributes\Group;
@@ -69,6 +71,7 @@ final class BinLookupTest extends KernelTestBase {
       'timezone' => 'Europe/London',
       'weekAStart' => '2026-01-05',
       'gardenWaste' => ['firstMonth' => 3, 'lastMonth' => 11],
+      'dateChanges' => [],
       'streets' => [
         ['name' => 'Church Lane', 'locality' => 'Fernbridge', 'day' => 4, 'week' => 'A'],
         ['name' => 'Church Lane', 'locality' => 'Northvale', 'day' => 2, 'week' => 'B'],
@@ -78,6 +81,66 @@ final class BinLookupTest extends KernelTestBase {
     // A new street shows up straight away.
     $this->assertInstanceOf(CacheableResponseInterface::class, $response);
     $this->assertContains('bin_street_list', $response->getCacheableMetadata()->getCacheTags());
+  }
+
+  /**
+   * Moved collections are an object of usual date => moved date.
+   */
+  public function testDateChangesJson(): void {
+    $request = Request::create('/bin-collection-day/streets.json');
+    $empty = $this->container->get('http_kernel')->handle($request)->getContent();
+    // An object, not a list, even when empty, so the JavaScript can look up
+    // dates in it.
+    $this->assertStringContainsString('"dateChanges":{}', (string) $empty);
+
+    $this->config('council_bins.settings')->set('date_changes', [
+      ['usual' => '2026-12-25', 'moved_to' => '2026-12-26'],
+      ['usual' => '2027-01-01', 'moved_to' => '2027-01-02'],
+    ])->save();
+    $response = $this->container->get('http_kernel')->handle(Request::create('/bin-collection-day/streets.json'));
+    $this->assertSame(
+      ['2026-12-25' => '2026-12-26', '2027-01-01' => '2027-01-02'],
+      json_decode((string) $response->getContent(), TRUE)['dateChanges'],
+    );
+  }
+
+  /**
+   * Staff can list moved collections, and mistakes are caught.
+   */
+  public function testSettingsForm(): void {
+    $errors = $this->submitSettings([
+      'date_changes' => "2027-01-01, 2027-01-02\r\n\r\n 2026-12-25,2026-12-26 \n",
+      'week_a_start' => '2026-01-12',
+      'first_month' => '4',
+      'last_month' => '10',
+    ]);
+    $this->assertSame([], $errors);
+    $config = $this->config('council_bins.settings');
+    // Sorted by date.
+    $this->assertSame([
+      ['usual' => '2026-12-25', 'moved_to' => '2026-12-26'],
+      ['usual' => '2027-01-01', 'moved_to' => '2027-01-02'],
+    ], $config->get('date_changes'));
+    $this->assertSame('2026-01-12', $config->get('week_a_start'));
+    $this->assertSame(['first_month' => 4, 'last_month' => 10], $config->get('garden_waste'));
+
+    $errors = $this->submitSettings([
+      'date_changes' => "2026-12-25 2026-12-26\n2026-02-30, 2026-03-01\n2026-12-28, 2026-12-28\n2027-01-01, 2027-01-02\n2027-01-01, 2027-01-04",
+      'week_a_start' => '2026-01-13',
+      'first_month' => '11',
+      'last_month' => '3',
+    ]);
+    $this->assertSame([
+      'date_changes' => '"2026-12-25 2026-12-26" should be two dates, such as 2026-12-25, 2026-12-26. '
+      . '"2026-02-30, 2026-03-01" should be two dates, such as 2026-12-25, 2026-12-26. '
+      . '"2026-12-28, 2026-12-28" moves a collection to the same day. '
+      . '2027-01-01 is moved more than once.',
+      'week_a_start' => 'The start of an "A" week must be a Monday.',
+      'first_month' => 'The garden waste season must start before it ends.',
+    ], $errors);
+    // Nothing was saved.
+    $stored = $this->container->get('config.storage')->read('council_bins.settings');
+    $this->assertSame('2026-01-12', $stored['week_a_start']);
   }
 
   /**
@@ -109,6 +172,21 @@ final class BinLookupTest extends KernelTestBase {
     // The form needs JavaScript, so it starts hidden.
     $this->assertMatchesRegularExpression('@<form [^>]*data-bin-lookup-form hidden>@', $html);
     $this->assertMatchesRegularExpression('@<label for="([^"]+)">Street name</label>.*<input [^>]*id="\1"@s', $html);
+  }
+
+  /**
+   * Submits the settings form.
+   *
+   * @param array<string, string> $values
+   *   The submitted values.
+   *
+   * @return array<string, string>
+   *   The errors, by element name.
+   */
+  private function submitSettings(array $values): array {
+    $form_state = (new FormState())->setValues($values);
+    $this->container->get('form_builder')->submitForm(BinSettingsForm::class, $form_state);
+    return array_map('strval', $form_state->getErrors());
   }
 
   /**

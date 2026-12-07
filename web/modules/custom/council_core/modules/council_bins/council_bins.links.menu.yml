@@ -1,0 +1,5 @@
+council_bins.settings:
+  title: 'Bin collections'
+  description: 'Move collections around bank holidays, and set the recycling weeks and garden waste season.'
+  route_name: council_bins.settings
+  parent: system.admin_config_content

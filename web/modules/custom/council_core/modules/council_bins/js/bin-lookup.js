@@ -47,6 +47,18 @@
   }
 
   /**
+   * Formats a Y-m-d date: "Tuesday 8 December".
+   */
+  function longDate(ymd) {
+    return new Date(`${ymd}T12:00:00Z`).toLocaleDateString('en-GB', {
+      weekday: 'long',
+      day: 'numeric',
+      month: 'long',
+      timeZone: 'UTC',
+    });
+  }
+
+  /**
    * Describes a collection date: "Today", "Tomorrow" or "Tuesday 8 December".
    */
   function dateLabel(collection) {
@@ -56,10 +68,7 @@
     if (collection.days === 1) {
       return Drupal.t('Tomorrow');
     }
-    return new Date(`${collection.date}T12:00:00Z`).toLocaleDateString(
-      'en-GB',
-      { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' },
-    );
+    return longDate(collection.date);
   }
 
   /**
@@ -82,6 +91,16 @@
         element('strong', dateLabel(collection)),
         `: ${collection.bins.map((bin) => BINS[bin]).join(', ')}`,
       );
+      if (collection.movedFrom) {
+        const moved = element(
+          'span',
+          Drupal.t('Changed: this is instead of @date.', {
+            '@date': longDate(collection.movedFrom),
+          }),
+        );
+        moved.className = 'bin-lookup__moved';
+        item.append(' ', moved);
+      }
       list.append(item);
     });
     results.replaceChildren(heading, day, list);

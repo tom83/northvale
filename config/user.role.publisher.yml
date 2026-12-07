@@ -24,6 +24,7 @@ dependencies:
   module:
     - content_moderation
     - contextual
+    - council_bins
     - editoria11y
     - filter
     - layout_builder
@@ -44,6 +45,7 @@ permissions:
   - 'access media overview'
   - 'access navigation'
   - 'access taxonomy overview'
+  - 'administer bin collection settings'
   - 'configure editable landing_page node layout overrides'
   - 'create and edit custom blocks'
   - 'create document media'

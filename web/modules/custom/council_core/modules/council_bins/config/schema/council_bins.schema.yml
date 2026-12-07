@@ -26,6 +26,25 @@ council_bins.settings:
             Range:
               min: 1
               max: 12
+    date_changes:
+      type: sequence
+      label: 'Moved collections, for example around bank holidays'
+      sequence:
+        type: mapping
+        label: 'Moved collection'
+        mapping:
+          usual:
+            type: string
+            label: 'Usual collection date (Y-m-d)'
+            constraints:
+              Regex:
+                pattern: '/^\d{4}-\d{2}-\d{2}$/'
+          moved_to:
+            type: string
+            label: 'Date the collection moves to (Y-m-d)'
+            constraints:
+              Regex:
+                pattern: '/^\d{4}-\d{2}-\d{2}$/'
 
 block.settings.council_bin_lookup:
   type: block_settings

@@ -131,3 +131,5 @@ config:
       grantPermissions:
         - 'configure editable landing_page node layout overrides'
         - 'create and edit custom blocks'
+        # Moving bin collections around bank holidays.
+        - 'administer bin collection settings'
