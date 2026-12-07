@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * A location in a contact panel: its name, under the panel's heading, then
+ * how to get in touch.
+ */
+#}
+<article{{ attributes.addClass('node', 'node--type-location', 'node--view-mode-contact') }}>
+  {{ title_prefix }}
+  <h3 class="contact-panel__heading"><a href="{{ url }}">{{ node.label }}</a></h3>
+  {{ title_suffix }}
+  {{ content }}
+</article>

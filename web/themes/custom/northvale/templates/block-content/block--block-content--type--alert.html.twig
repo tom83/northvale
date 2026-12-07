@@ -1,0 +1,20 @@
+{#
+/**
+ * @file
+ * Alert block: the northvale:notification component.
+ *
+ * The block's label, if shown, is the notification's heading.
+ */
+#}
+{% set block_content = content['#block_content'] %}
+{% set level = block_content.field_alert_level.value ?: 'info' %}
+<div{{ attributes.addClass('block', 'block--alert') }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+  {{ include('northvale:notification', {
+    level: level,
+    level_label: {info: 'Information'|t, warning: 'Warning'|t, urgent: 'Urgent'|t}[level],
+    heading: label|render|striptags|trim,
+    content: content.field_body,
+  }, with_context = false) }}
+</div>

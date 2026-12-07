@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * Hero block: the northvale:hero component.
+ *
+ * Variables from NorthvaleHooks::preprocessBlock():
+ * - heading_level: h1 on the home page, otherwise h2.
+ * - link: The optional action, as {title, url}.
+ */
+#}
+{% set block_content = content['#block_content'] %}
+<div{{ attributes.addClass('block', 'block--hero') }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+  {{ include('northvale:hero', {
+    heading: block_content.field_heading.value,
+    heading_level: heading_level,
+    text: block_content.field_text.value,
+    media: content.field_media,
+    actions: link ? include('northvale:button', {text: link.title, url: link.url}) : '',
+  }, with_context = false) }}
+</div>

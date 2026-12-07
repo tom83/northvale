@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies: {  }
+id: council
+label: 'Council (GOV.UK style)'
+date_format: 'l j F Y'
+time_format: 'g:ia'
+time_hour_format: ga
+allday_label: 'All day'
+separator: ' to '
+join: ', '
+ampm_reduce: '0'
+date_first: '1'
+site_time_toggle: '1'

@@ -1,0 +1,8 @@
+{% set variant = variant|default('quick') %}
+{% if items %}
+  <ul class="link-list link-list--{{ variant }}">
+    {% for item in items %}
+      <li class="link-list__item"><a href="{{ item.url }}" class="link-list__link">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+{% endif %}

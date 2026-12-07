@@ -10,10 +10,11 @@ modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
 > Status: Phase 5. The public theme, `northvale`, is in
-> `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns and plain
-> CSS. Phase 4 added demo content (`council_demo`), opening hours with an
-> "open now" status and a bin collection day lookup (`council_bins`), all
-> working on the static site. The site is three recipes: the content model
+> `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns, plain
+> CSS and single-directory components for the landing page blocks. Phase 4
+> added demo content (`council_demo`), opening hours with an "open now" status
+> and a bin collection day lookup (`council_bins`), all working on the static
+> site. The site is three recipes: the content model
 > (`recipes/council_content_model`), Layout Builder for landing pages
 > (`recipes/council_layout_builder`) and the theme (`recipes/council_theme`).
 

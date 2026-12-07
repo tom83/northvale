@@ -30,7 +30,7 @@ content:
     settings:
       timezone_override: ''
       format_type: medium
-      format: default
+      format: council
       force_chronological: false
       add_classes: false
       time_wrapper: true
@@ -55,6 +55,7 @@ content:
     region: content
 hidden:
   body: true
+  content_moderation_control: true
   field_audience: true
   field_booking_link: true
   field_cost: true

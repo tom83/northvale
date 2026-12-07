@@ -1,0 +1,24 @@
+{#
+/**
+ * @file
+ * A council building: whether it is open, how to get in touch and get
+ * there, and what is there.
+ */
+#}
+{% extends '@northvale/includes/content-page.html.twig' %}
+{% import '@northvale/includes/macros.html.twig' as page %}
+
+{% block main %}
+  {{ page.section(content.field_opening_hours) }}
+  <section class="content-section">
+    <h2 class="content-section__heading">{{ 'Contact and address'|t }}</h2>
+    {% include '@northvale/includes/summary-list.html.twig' with {rows: [
+      {key: 'Address'|t, value: content.field_address},
+      {key: 'Phone'|t, value: content.field_phone},
+      {key: 'Email'|t, value: content.field_email},
+    ]} only %}
+    {{ content.field_geolocation }}
+  </section>
+  {{ page.section(content.field_facilities) }}
+  {{ content.body }}
+{% endblock %}

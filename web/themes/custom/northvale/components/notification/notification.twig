@@ -1,0 +1,16 @@
+{#
+  A notification. The level is in words as well as colour. Urgent messages
+  are an alert, read out by screen readers as the page loads.
+#}
+{% set level = level|default('info') %}
+<div class="notification notification--{{ level }}"{{ level == 'urgent' ? ' role="alert"' }}>
+  {% if level_label %}
+    <p class="notification__level">{{ level_label }}</p>
+  {% endif %}
+  <div class="notification__body">
+    {% if heading %}
+      <h2 class="notification__heading">{{ heading }}</h2>
+    {% endif %}
+    {% block content %}{{ content }}{% endblock %}
+  </div>
+</div>

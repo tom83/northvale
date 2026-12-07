@@ -1,0 +1,21 @@
+{#
+/**
+ * @file
+ * Media and text block: the northvale:media-text component.
+ *
+ * Variables from NorthvaleHooks::preprocessBlock():
+ * - link: The optional link, as {title, url}.
+ */
+#}
+{% set block_content = content['#block_content'] %}
+<div{{ attributes.addClass('block', 'block--media-text') }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+  {{ include('northvale:media-text', {
+    media_position: block_content.field_media_position.value ?: 'start',
+    heading: label|render|striptags|trim,
+    media: content.field_media,
+    content: content.field_body,
+    actions: link ? include('northvale:button', {text: link.title, url: link.url, variant: 'secondary'}) : '',
+  }, with_context = false) }}
+</div>

@@ -1,0 +1,24 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Hero
+description: 'The top of a landing page: a heading, a sentence and a picture, with an optional action.'
+props:
+  type: object
+  required: [heading]
+  properties:
+    heading:
+      type: string
+      title: Heading
+    heading_level:
+      type: string
+      title: 'Heading level'
+      description: 'h1 on the home page, where the hero replaces the page title.'
+      enum: [h1, h2]
+      default: h2
+    text:
+      type: string
+      title: Text
+slots:
+  media:
+    title: Picture
+  actions:
+    title: Actions

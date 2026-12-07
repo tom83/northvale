@@ -1,0 +1,14 @@
+{% set media_position = media_position|default('start') %}
+{% set actions_output %}{% block actions %}{{ actions }}{% endblock %}{% endset %}
+<div class="media-text media-text--media-{{ media_position }}">
+  <div class="media-text__media">{% block media %}{{ media }}{% endblock %}</div>
+  <div class="media-text__body">
+    {% if heading %}
+      <h2 class="media-text__heading">{{ heading }}</h2>
+    {% endif %}
+    {% block content %}{{ content }}{% endblock %}
+    {% if actions_output|trim %}
+      <div class="media-text__actions">{{ actions_output }}</div>
+    {% endif %}
+  </div>
+</div>

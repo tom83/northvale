@@ -47,6 +47,8 @@
     --nv-error: #d4351c;
     --nv-success: #00703c;
     --nv-warning: #f47738;
+    /* Warning colour for text, borders and bars that must stand out. */
+    --nv-warning-strong: #b54300;
 
     /* Buttons. */
     --nv-button: var(--nv-brand);

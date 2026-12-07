@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * A summary list: key facts as a description list, such as an event's date,
+ * place and cost.
+ *
+ * Variables:
+ * - rows: A list of {key, value}, where value is a field's render array.
+ *   Its label is hidden, since the key replaces it. Empty fields are left
+ *   out.
+ */
+#}
+{% set output %}
+  {% for row in rows %}
+    {% set value = row.value is iterable ? row.value|merge({'#label_display': 'hidden'})|render : row.value %}
+    {% if value|striptags|trim %}
+      <div class="summary-list__row">
+        <dt class="summary-list__key">{{ row.key }}</dt>
+        <dd class="summary-list__value">{{ value }}</dd>
+      </div>
+    {% endif %}
+  {% endfor %}
+{% endset %}
+{% if output|trim %}
+  <dl class="summary-list">{{ output }}</dl>
+{% endif %}

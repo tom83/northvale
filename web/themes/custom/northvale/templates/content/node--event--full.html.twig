@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * An event: the key facts first, then how to book and the details.
+ *
+ * Variables from NorthvaleHooks::preprocessNode():
+ * - booking_link: Where to book, as {title, url}.
+ */
+#}
+{% extends '@northvale/includes/content-page.html.twig' %}
+{% import '@northvale/includes/macros.html.twig' as page %}
+
+{% block main %}
+  {% include '@northvale/includes/summary-list.html.twig' with {rows: [
+    {key: 'Date'|t, value: content.field_event_date},
+    {key: 'Venue'|t, value: content.field_venue},
+    {key: 'Cost'|t, value: content.field_cost},
+    {key: 'Who it is for'|t, value: content.field_audience},
+    {key: 'Event type'|t, value: content.field_event_type},
+  ]} only %}
+  {% if booking_link %}
+    {{ include('northvale:button', {text: booking_link.title, url: booking_link.url}, with_context = false) }}
+  {% endif %}
+  {{ content.body }}
+  {{ page.section(content.field_topics) }}
+{% endblock %}

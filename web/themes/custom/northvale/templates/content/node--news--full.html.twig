@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * A news story: its date, picture and text.
+ */
+#}
+{% extends '@northvale/includes/content-page.html.twig' %}
+{% import '@northvale/includes/macros.html.twig' as page %}
+
+{% block main %}
+  <p class="content-meta">{{ 'Published'|t }} {{ content.field_date|merge({'#label_display': 'hidden'})|render|striptags|trim }}</p>
+  {{ content.field_hero_media }}
+  {{ content.body }}
+  {{ page.section(content.field_topics) }}
+{% endblock %}

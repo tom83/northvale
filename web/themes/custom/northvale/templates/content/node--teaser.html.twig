@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * A teaser, in a listing or a card grid: the northvale:card component.
+ *
+ * Variables from NorthvaleHooks::preprocessNode():
+ * - heading_level: h3 in a listing block or under a card grid's heading,
+ *   otherwise h2.
+ * - meta: The news date or event date, as text.
+ */
+#}
+<article{{ attributes.addClass('node', 'node--type-' ~ node.bundle|clean_class, 'node--view-mode-teaser') }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+  {{ include('northvale:card', {
+    heading: node.label,
+    heading_level: heading_level,
+    url: url,
+    text: node.field_summary.value,
+    meta: meta,
+  }, with_context = false) }}
+</article>

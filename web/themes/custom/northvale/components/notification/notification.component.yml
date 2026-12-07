@@ -1,0 +1,21 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Notification
+description: 'An important message at the top of a page, such as a change to a service. Information, warning or urgent.'
+props:
+  type: object
+  properties:
+    level:
+      type: string
+      title: Level
+      enum: [info, warning, urgent]
+      default: info
+    level_label:
+      type: string
+      title: 'Level, as words'
+      description: 'Shown above the message, so the level does not depend on colour.'
+    heading:
+      type: string
+      title: Heading
+slots:
+  content:
+    title: Message

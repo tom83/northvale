@@ -1,0 +1,14 @@
+{#
+/**
+ * @file
+ * Card grid block: cards in a grid of up to three columns.
+ */
+#}
+<div{{ attributes.addClass('block', 'block--card-grid', 'card-grid') }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes.addClass('block__title') }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {{ content.field_cards }}
+</div>

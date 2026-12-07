@@ -1,0 +1,40 @@
+/**
+ * @file
+ * Opening hours: an "open now" line, then the week and any changes.
+ */
+
+@layer components {
+  .opening-hours__status {
+    display: flex;
+    align-items: center;
+    gap: var(--nv-space-2);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  /* A dot beside the words. The words say it; the dot only echoes them. */
+  .opening-hours__status::before {
+    flex: none;
+    width: 0.75em;
+    height: 0.75em;
+    border-radius: 50%;
+    background: var(--nv-text-secondary);
+    content: "";
+  }
+
+  .opening-hours__status--open::before {
+    background: var(--nv-success);
+  }
+
+  .opening-hours table {
+    max-width: 30rem;
+    margin-block-end: var(--nv-space-5);
+  }
+
+  .opening-hours th {
+    width: 55%;
+  }
+
+  .opening-hours__exceptions caption {
+    font-size: var(--nv-font-size-body);
+  }
+}

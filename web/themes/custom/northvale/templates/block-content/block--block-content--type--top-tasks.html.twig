@@ -1,0 +1,17 @@
+{#
+/**
+ * @file
+ * Top tasks block: the northvale:link-list component, as a grid.
+ *
+ * Variables from NorthvaleHooks::preprocessBlock():
+ * - links: The links, as {title, url}.
+ */
+#}
+<div{{ attributes.addClass('block', 'block--top-tasks') }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes.addClass('block__title') }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {{ include('northvale:link-list', {items: links, variant: 'tasks'}, with_context = false) }}
+</div>

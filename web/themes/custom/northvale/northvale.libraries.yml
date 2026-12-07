@@ -21,6 +21,10 @@ global:
       css/components/tabs.css: {}
       css/components/pager.css: {}
       css/components/dialog.css: {}
+      css/components/content.css: {}
+      css/components/blocks.css: {}
+      css/components/opening-hours.css: {}
+      css/components/bin-lookup.css: {}
   dependencies:
     - northvale/drupal
 

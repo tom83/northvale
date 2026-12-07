@@ -1,0 +1,42 @@
+/**
+ * @file
+ * Notifications: a coloured frame with the level as a title bar.
+ */
+
+@layer components {
+  .notification {
+    --nv-notification: var(--nv-link);
+    border: var(--nv-border-width-thick) solid var(--nv-notification);
+    background: var(--nv-notification);
+  }
+
+  .notification--warning {
+    --nv-notification: var(--nv-warning-strong);
+  }
+
+  .notification--urgent {
+    --nv-notification: var(--nv-error);
+  }
+
+  .notification__level {
+    margin: 0;
+    padding: var(--nv-space-1) var(--nv-space-3) var(--nv-space-2);
+    color: var(--nv-background);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .notification__body {
+    padding: var(--nv-space-4);
+    background: var(--nv-background);
+  }
+
+  .notification__heading {
+    margin: 0 0 var(--nv-space-2);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  .notification__body > :last-child,
+  .notification__body .field > :last-child {
+    margin-block-end: 0;
+  }
+}
