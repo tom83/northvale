@@ -10,6 +10,8 @@
  * - weekAStart: a Monday (Y-m-d) that starts an "A" week. Weeks alternate
  *   A, B, A, B from it, in both directions.
  * - gardenWaste: {firstMonth, lastMonth}, the garden waste season.
+ * - dateChanges: {usual: moved}, both Y-m-d. Collections due on the usual
+ *   date happen on the moved date instead, for example around bank holidays.
  * - streets: [{name, locality, day, week}], where day is 1 (Monday) to 5
  *   and week is the street's recycling week, "A" or "B".
  *
@@ -129,7 +131,8 @@
    * @param {object} street
    *   The street.
    * @param {object} data
-   *   The rest of streets.json: timezone, weekAStart, gardenWaste.
+   *   The rest of streets.json: timezone, weekAStart, gardenWaste and
+   *   dateChanges.
    * @param {Date} now
    *   The moment to start from. Today's collection counts, whatever the
    *   time: bins may still be out.
@@ -137,36 +140,48 @@
    *   How many collections.
    *
    * @return {Array<object>}
-   *   Collections: {date (Y-m-d), days (0 for today, 1 for tomorrow...),
-   *   weekday (0 is Sunday), bins}. Bins are some of "recycling",
-   *   "general", "garden" and "food", in that order.
+   *   Collections, soonest first: {date (Y-m-d), days (0 for today, 1 for
+   *   tomorrow...), weekday (0 is Sunday), bins, movedFrom}. Bins are some of
+   *   "recycling", "general", "garden" and "food", in that order. movedFrom is
+   *   the usual date (Y-m-d) of a moved collection, otherwise null.
    */
   function collections(street, data, now, count = 4) {
     const today = localDate(now, data.timezone);
+    const changes = data.dateChanges || {};
+    const ymd = (date) => date.toISOString().slice(0, 10);
     const result = [];
-    // Collection days are weekly, so this finds them within count weeks.
-    for (let days = 0; days < count * 7; days++) {
-      const date = new Date(today.getTime() + days * DAY);
-      if ((date.getUTCDay() || 7) === street.day) {
-        const recycling = weekOf(date, data.weekAStart) === street.week;
-        const month = date.getUTCMonth() + 1;
-        const garden =
-          recycling &&
-          month >= data.gardenWaste.firstMonth &&
-          month <= data.gardenWaste.lastMonth;
-        result.push({
-          date: date.toISOString().slice(0, 10),
-          days,
-          weekday: date.getUTCDay(),
-          bins: [
-            recycling ? 'recycling' : 'general',
-            ...(garden ? ['garden'] : []),
-            'food',
-          ],
-        });
+    // Collection days are weekly. Start two weeks back, for collections
+    // moved later, and go two weeks further, for any moved earlier.
+    for (let days = -14; days < (count + 2) * 7; days++) {
+      const usual = new Date(today.getTime() + days * DAY);
+      if ((usual.getUTCDay() || 7) === street.day) {
+        const moved = changes[ymd(usual)];
+        const date = moved ? new Date(`${moved}T00:00:00Z`) : usual;
+        if (date >= today) {
+          // A moved collection keeps the bins of its usual day.
+          const recycling = weekOf(usual, data.weekAStart) === street.week;
+          const month = usual.getUTCMonth() + 1;
+          const garden =
+            recycling &&
+            month >= data.gardenWaste.firstMonth &&
+            month <= data.gardenWaste.lastMonth;
+          result.push({
+            date: ymd(date),
+            days: Math.round((date - today) / DAY),
+            weekday: date.getUTCDay(),
+            bins: [
+              recycling ? 'recycling' : 'general',
+              ...(garden ? ['garden'] : []),
+              'food',
+            ],
+            movedFrom: moved ? ymd(usual) : null,
+          });
+        }
       }
     }
-    return result.slice(0, count);
+    return result
+      .sort((a, b) => a.date.localeCompare(b.date))
+      .slice(0, count);
   }
 
   return { search, collections, normalise, weekOf };

@@ -7,3 +7,11 @@ council_bins.streets:
   methods: [GET]
   requirements:
     _permission: 'access content'
+
+council_bins.settings:
+  path: '/admin/config/content/bin-collections'
+  defaults:
+    _form: '\Drupal\council_bins\Form\BinSettingsForm'
+    _title: 'Bin collections'
+  requirements:
+    _permission: 'administer bin collection settings'

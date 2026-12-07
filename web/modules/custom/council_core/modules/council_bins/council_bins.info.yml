@@ -1,6 +1,7 @@
 name: Council Bins
 type: module
 description: 'Bin collection day lookup: streets, collection rules and a lookup block that works on the static site.'
+configure: council_bins.settings
 package: Northvale
 core_version_requirement: ^11.1
 dependencies:

@@ -2,3 +2,6 @@ administer bin streets:
   title: 'Administer bin collection streets'
   description: 'Add, change and delete the streets used by the bin collection day lookup.'
   restrict access: true
+administer bin collection settings:
+  title: 'Change bin collection settings'
+  description: 'Move collections around bank holidays, and set the recycling weeks and garden waste season.'

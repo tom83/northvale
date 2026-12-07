@@ -4,3 +4,22 @@ week_a_start: '2026-01-05'
 garden_waste:
   first_month: 3
   last_month: 11
+date_changes:
+  -
+    usual: '2026-12-25'
+    moved_to: '2026-12-26'
+  -
+    usual: '2026-12-28'
+    moved_to: '2026-12-29'
+  -
+    usual: '2026-12-29'
+    moved_to: '2026-12-30'
+  -
+    usual: '2026-12-30'
+    moved_to: '2026-12-31'
+  -
+    usual: '2026-12-31'
+    moved_to: '2027-01-02'
+  -
+    usual: '2027-01-01'
+    moved_to: '2027-01-02'
