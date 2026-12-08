@@ -54,6 +54,8 @@ jobs:
     name: Build static site
     needs: quality
     runs-on: ubuntu-24.04
+    outputs:
+      ready: ${{ steps.export.outputs.ready }}
     steps:
       - uses: actions/checkout@v7
 
@@ -90,9 +92,57 @@ jobs:
         if: steps.export.outputs.ready == 'true'
         run: vendor/bin/drush tome:static -y --uri="${{ vars.SITE_URL || 'https://northvale.pages.dev' }}"
 
+      - name: Check the static export
+        if: steps.export.outputs.ready == 'true'
+        run: bash scripts/check-static.sh html
+
       - uses: actions/upload-artifact@v7
         if: steps.export.outputs.ready == 'true'
         with:
           name: static-site
           path: html
+          retention-days: 7
+
+  accessibility:
+    name: Accessibility (axe and Lighthouse)
+    needs: build
+    if: needs.build.outputs.ready == 'true'
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: tests/accessibility
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tests/accessibility/package-lock.json
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: static-site
+          path: html
+
+      - run: npm ci --no-fund --no-audit
+
+      # Lighthouse uses Playwright's Chromium too, so both check one browser.
+      - name: Install Chromium
+        run: |
+          npx playwright install --with-deps chromium
+          echo "CHROME_PATH=$(node -e "import('playwright').then((p) => console.log(p.chromium.executablePath()))")" >> "$GITHUB_ENV"
+
+      - name: axe (WCAG 2.2 AA) on every page
+        run: npm run axe
+
+      - name: Lighthouse CI
+        run: npm run lighthouse
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: lighthouse-reports
+          path: tests/accessibility/lighthouse-reports
+          if-no-files-found: ignore
           retention-days: 7

@@ -9,5 +9,9 @@ set -euo pipefail
 URI="${1:-${SITE_URL:-https://northvale.ddev.site}}"
 
 rm -rf html
+# Pages cached before a CSS or JavaScript change link to aggregates that no
+# longer exist: start from fresh caches.
+drush cr
 drush tome:static -y --uri="$URI"
+bash scripts/check-static.sh html
 echo "Static site written to ./html for $URI"
