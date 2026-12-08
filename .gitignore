@@ -41,7 +41,10 @@
 !/.sqlite/.gitkeep
 /.spike/
 /.phpunit.cache/
-/node_modules/
+node_modules/
+/tests/accessibility/.browsers/
+/tests/accessibility/.lighthouseci/
+/tests/accessibility/lighthouse-reports/
 
 # Tome static output (built in CI, never committed)
 /html/

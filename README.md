@@ -11,10 +11,11 @@ build, without using any client's code or content.
 
 > Status: Phase 5. The public theme, `northvale`, is in
 > `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns, plain
-> CSS and single-directory components for the landing page blocks. Phase 4
-> added demo content (`council_demo`), opening hours with an "open now" status
-> and a bin collection day lookup (`council_bins`), all working on the static
-> site. The site is three recipes: the content model
+> CSS and single-directory components for the landing page blocks. CI checks
+> every page of the static site with axe and samples it with Lighthouse. Phase
+> 4 added demo content (`council_demo`), opening hours with an "open now"
+> status and a bin collection day lookup (`council_bins`), all working on the
+> static site. The site is three recipes: the content model
 > (`recipes/council_content_model`), Layout Builder for landing pages
 > (`recipes/council_layout_builder`) and the theme (`recipes/council_theme`).
 
@@ -81,7 +82,9 @@ Configuration > Content authoring > Bin collections.
 | `ddev rebuild` | Rebuild the database from the Tome export (**wipes the local DB**) |
 | `ddev qa` | PHPCS (Drupal standards) + PHPStan (level 6) + PHPUnit + JavaScript tests (`node --test`) |
 | `ddev qa lint` / `analyse` / `test` / `test:js` | Run just one of those |
-| `ddev build-static [uri]` | Export the site to `./html` |
+| `ddev build-static [uri]` | Export the site to `./html`, and check every stylesheet and script in it is real |
+| `ddev a11y` | Accessibility checks on `./html`: axe (WCAG 2.2 AA) on every page and in use, then Lighthouse CI on one page of each kind |
+| `ddev a11y axe` / `lighthouse` | Run just one of those |
 | `ddev drush council:refresh-demo-dates` | Move demo events that have ended forward, keeping their weekday and time |
 | `ddev spike` | Phase 0 Tome checks in `./.spike` (**wipes the local DB**) |
 
@@ -94,8 +97,9 @@ files/                      Uploaded files (Tome Sync)
 web/modules/custom/         Custom modules (council_core, ...)
 web/themes/custom/northvale The public theme
 recipes/                    The content model, Layout Builder and theme recipes
+tests/accessibility/        axe and Lighthouse CI checks of the static site
 web/sites/default/settings.php
 scripts/spike/              Phase 0 risk checks
 docs/adr/                   Architecture decision records
-.github/workflows/          CI, static build, spike
+.github/workflows/          CI, static build, accessibility, spike
 ```

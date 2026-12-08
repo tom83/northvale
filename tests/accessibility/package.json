@@ -1,0 +1,15 @@
+{
+  "name": "northvale-accessibility",
+  "private": true,
+  "type": "module",
+  "description": "Accessibility checks for the static site in html/: axe-core in Playwright, and Lighthouse CI.",
+  "scripts": {
+    "axe": "node --test --test-reporter=spec axe.test.mjs",
+    "lighthouse": "lhci autorun"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "0.16.1",
+    "playwright": "1.64.1"
+  }
+}

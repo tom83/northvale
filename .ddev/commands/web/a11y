@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+
+## Description: Run the accessibility checks (axe and Lighthouse CI) on the static site in html/. Build it first with "ddev build-static".
+## Usage: a11y [axe|lighthouse]
+## Example: "ddev a11y" or "ddev a11y axe"
+
+set -euo pipefail
+cd /var/www/html/tests/accessibility
+
+# Kept in the project mount, so they survive "ddev restart".
+export PLAYWRIGHT_BROWSERS_PATH="$PWD/.browsers"
+
+if [ ! -f ../../html/index.html ]; then
+  echo "No static site in html/. Run: ddev build-static"
+  exit 1
+fi
+
+[ -d node_modules/playwright ] || npm ci --no-fund --no-audit
+ls .browsers 2>/dev/null | grep -q '^chromium-' || npx playwright install chromium
+# Chromium's system libraries are wiped by "ddev restart".
+if ! ldconfig -p | grep -q libnspr4.so; then
+  echo "Installing Chromium system libraries..."
+  sudo env PATH="$PATH" npx playwright install-deps chromium >/tmp/pw-deps.log 2>&1 \
+    || { tail -20 /tmp/pw-deps.log; exit 1; }
+fi
+# Lighthouse uses Playwright's Chromium, so both checks use one browser.
+CHROME_PATH="$(node -e "import('playwright').then((p) => console.log(p.chromium.executablePath()))")"
+export CHROME_PATH
+
+case "${1:-all}" in
+  axe) npm run --silent axe ;;
+  lighthouse) npm run --silent lighthouse ;;
+  all) npm run --silent axe && npm run --silent lighthouse ;;
+  *) echo "Unknown check: $1 (use axe or lighthouse)"; exit 1 ;;
+esac
