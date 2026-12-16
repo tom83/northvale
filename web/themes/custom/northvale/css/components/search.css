@@ -1,0 +1,84 @@
+/**
+ * @file
+ * Search: the box in the site header, and the search page with its results.
+ */
+
+@layer components {
+  /* The header search box: a white field and a light button on one line. */
+  .search-box {
+    display: flex;
+    width: min(100%, 22rem);
+  }
+
+  .search-box__input {
+    flex: 1;
+    min-width: 0;
+    border-color: var(--nv-background);
+    border-radius: var(--nv-radius) 0 0 var(--nv-radius);
+  }
+
+  /* As specific as the button styles in button.css, which this overrides. */
+  .search-box button.search-box__button {
+    flex: none;
+    margin: 0;
+    border-radius: 0 var(--nv-radius) var(--nv-radius) 0;
+    background: var(--nv-brand-light);
+    box-shadow: none;
+    color: var(--nv-brand-dark);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .search-box button.search-box__button:hover {
+    background: var(--nv-background);
+    color: var(--nv-brand-dark);
+  }
+
+  /* The search page. */
+  .site-search__form {
+    margin-block-end: var(--nv-space-6);
+  }
+
+  .site-search__input {
+    width: min(100%, 30rem);
+    margin: 0 var(--nv-space-3) var(--nv-space-3) 0;
+    vertical-align: top;
+  }
+
+  .site-search__status-heading {
+    margin-block: 0 var(--nv-space-4);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  .search-results {
+    margin: 0 0 var(--nv-space-6);
+    padding: 0;
+    list-style: none;
+  }
+
+  .search-result {
+    padding-block: var(--nv-space-4);
+    border-block-start: var(--nv-border-width) solid var(--nv-border);
+  }
+
+  .search-result__title {
+    margin-block: 0 var(--nv-space-1);
+    font-size: var(--nv-font-size-h4);
+  }
+
+  .search-result__type {
+    margin-block: 0 var(--nv-space-1);
+    color: var(--nv-text-secondary);
+    font-size: var(--nv-font-size-small);
+  }
+
+  .search-result__excerpt {
+    max-width: var(--nv-measure);
+    margin: 0;
+  }
+
+  .search-result__excerpt mark {
+    background: none;
+    color: inherit;
+    font-weight: var(--nv-font-weight-bold);
+  }
+}

@@ -17,6 +17,7 @@ const TYPES = {
   '.ico': 'image/x-icon',
   '.xml': 'application/xml',
   '.txt': 'text/plain',
+  '.wasm': 'application/wasm',
 };
 
 /**

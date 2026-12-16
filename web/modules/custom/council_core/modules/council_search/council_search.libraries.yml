@@ -1,0 +1,6 @@
+search:
+  js:
+    js/search.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

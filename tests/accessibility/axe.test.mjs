@@ -105,6 +105,31 @@ describe('pages in use', () => {
     },
   }));
 
+  test('search from the header, with results', () => check('/news/', {
+    before: async (page) => {
+      await page.getByRole('search').getByLabel('Search this site').fill('recycling');
+      await page.getByRole('button', { name: 'Search', exact: true }).click();
+      await page.locator('.search-result').first().waitFor();
+      assert.match(page.url(), /\/search\/?\?q=recycling$/);
+    },
+  }));
+
+  test('search with more results shown', () => check('/search/?q=council', {
+    before: async (page) => {
+      const results = page.locator('.search-result');
+      await results.first().waitFor();
+      await page.getByRole('button', { name: 'Show more results' }).click();
+      await results.nth(10).waitFor();
+      await assert.doesNotReject(page.locator('.search-result:nth-child(11) a:focus').waitFor());
+    },
+  }));
+
+  test('search with no results', () => check('/search/?q=zzqxv', {
+    before: async (page) => {
+      await page.locator('[data-search-status]').getByText('No results').waitFor();
+    },
+  }));
+
   for (const path of ['/', '/events/family-fun-swim/', '/locations/northvale-central-library/']) {
     test(`phone width: ${path}`, () => check(path, { context: { viewport: { width: 375, height: 800 } } }));
   }

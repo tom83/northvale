@@ -19,6 +19,16 @@
     padding-block: var(--nv-space-3);
   }
 
+  /* The blocks in the header, such as the name and search, share a line. */
+  .region-header {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--nv-space-3) var(--nv-space-6);
+  }
+
   .site-branding__link {
     display: inline-flex;
     align-items: center;

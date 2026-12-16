@@ -5,6 +5,8 @@ type: 'Site'
 # The theme brings its own block placements (config/optional), so the
 # default theme's blocks, such as admin menus, are not copied into it.
 install:
+  # The search box the theme places in its header.
+  - council_search
   - northvale
 
 config:

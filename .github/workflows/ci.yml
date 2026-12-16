@@ -96,6 +96,11 @@ jobs:
         if: steps.export.outputs.ready == 'true'
         run: bash scripts/check-static.sh html
 
+      # Node comes with GitHub's Ubuntu runners.
+      - name: Build the search index (Pagefind)
+        if: steps.export.outputs.ready == 'true'
+        run: bash scripts/index-search.sh html
+
       - uses: actions/upload-artifact@v7
         if: steps.export.outputs.ready == 'true'
         with:

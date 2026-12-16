@@ -63,8 +63,12 @@
   </div>
 {% endif %}
 
-{# The skip link in html.html.twig points here. #}
-<main id="main-content" class="width-container site-main">
+{#
+  The skip link in html.html.twig points here. Council Search sets
+  search_index on content pages: Pagefind indexes only the parts of the site
+  marked data-pagefind-body.
+#}
+<main id="main-content" class="width-container site-main"{{ search_index ? ' data-pagefind-body' }}>
   {{ page.highlighted }}
   {{ page.help }}
   {{ page.content }}

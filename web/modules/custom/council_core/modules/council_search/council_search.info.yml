@@ -1,0 +1,7 @@
+name: Council Search
+type: module
+description: 'Site search for the static site: a search page and header form that query a Pagefind index built after the export.'
+package: Northvale
+core_version_requirement: ^11.1
+dependencies:
+  - drupal:node
