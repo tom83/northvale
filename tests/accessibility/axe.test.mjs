@@ -134,3 +134,22 @@ describe('pages in use', () => {
     test(`phone width: ${path}`, () => check(path, { context: { viewport: { width: 375, height: 800 } } }));
   }
 });
+
+// axe runs in the page, so it can't check a page without JavaScript. This
+// checks the way round search that such a page offers; axe checks the A to Z
+// page itself with the rest.
+describe('without JavaScript', () => {
+  test('the search page links to the A to Z', async () => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    try {
+      const page = await context.newPage();
+      await page.goto(`${server.url}/search/?q=recycling`);
+      await page.locator('[data-search-no-js]').getByRole('link', { name: 'A to Z' }).click();
+      await page.waitForURL(/\/a-to-z\/?$/);
+      assert.ok(await page.getByRole('link', { name: 'Visit a recycling centre' }).isVisible());
+    }
+    finally {
+      await context.close();
+    }
+  });
+});

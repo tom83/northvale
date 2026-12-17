@@ -12,6 +12,7 @@ build, without using any client's code or content.
 > Status: Phase 6, static workarounds. Search runs in the browser: Pagefind
 > indexes the exported HTML, and `council_search` provides the search page
 > and the header search box (see [ADR 0004](docs/adr/0004-search-with-pagefind.md)).
+> Without JavaScript, search points to the A to Z (`/a-to-z`).
 > Phase 5 built the public theme, `northvale`, in
 > `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns, plain
 > CSS and single-directory components for the landing page blocks. CI checks

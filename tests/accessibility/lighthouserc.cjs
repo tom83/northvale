@@ -17,6 +17,7 @@ const pages = [
   '/guides/guide-recycling-home/',
   '/locations/northvale-central-library/',
   '/search/',
+  '/a-to-z/',
 ];
 
 module.exports = {
