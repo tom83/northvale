@@ -13,5 +13,6 @@ rm -rf html
 # longer exist: start from fresh caches.
 drush cr
 drush tome:static -y --uri="$URI"
+bash scripts/index-search.sh html
 bash scripts/check-static.sh html
 echo "Static site written to ./html for $URI"

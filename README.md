@@ -9,7 +9,10 @@ Northvale is a fictional council. This project shows the architecture, content
 modelling, editor experience and custom PHP you'd expect in a real council
 build, without using any client's code or content.
 
-> Status: Phase 5. The public theme, `northvale`, is in
+> Status: Phase 6, static workarounds. Search runs in the browser: Pagefind
+> indexes the exported HTML, and `council_search` provides the search page
+> and the header search box (see [ADR 0004](docs/adr/0004-search-with-pagefind.md)).
+> Phase 5 built the public theme, `northvale`, in
 > `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns, plain
 > CSS and single-directory components for the landing page blocks. CI checks
 > every page of the static site with axe and samples it with Lighthouse. Phase
@@ -82,7 +85,7 @@ Configuration > Content authoring > Bin collections.
 | `ddev rebuild` | Rebuild the database from the Tome export (**wipes the local DB**) |
 | `ddev qa` | PHPCS (Drupal standards) + PHPStan (level 6) + PHPUnit + JavaScript tests (`node --test`) |
 | `ddev qa lint` / `analyse` / `test` / `test:js` | Run just one of those |
-| `ddev build-static [uri]` | Export the site to `./html`, and check every stylesheet and script in it is real |
+| `ddev build-static [uri]` | Export the site to `./html`, build its search index (Pagefind), and check every stylesheet and script in it is real |
 | `ddev a11y` | Accessibility checks on `./html`: axe (WCAG 2.2 AA) on every page and in use, then Lighthouse CI on one page of each kind |
 | `ddev a11y axe` / `lighthouse` | Run just one of those |
 | `ddev drush council:refresh-demo-dates` | Move demo events that have ended forward, keeping their weekday and time |

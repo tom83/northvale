@@ -1,0 +1,27 @@
+uuid: 68d779fa-4b04-4dfe-8c4c-f13f946093a1
+langcode: en
+status: true
+dependencies:
+  module:
+    - council_search
+    - system
+  theme:
+    - northvale
+_core:
+  default_config_hash: ulhlFdYHdJPqmUBzxQW3T3dKclu6pOP_FoRhq9-lv84
+id: northvale_search
+theme: northvale
+region: header
+weight: 10
+provider: null
+plugin: council_search_form
+settings:
+  id: council_search_form
+  label: Search
+  label_display: '0'
+  provider: council_search
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /search

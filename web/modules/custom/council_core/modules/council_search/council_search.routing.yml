@@ -1,0 +1,10 @@
+# The search page. It has no parameters and anonymous users can see it, so
+# Tome's static export includes it. The query (?q=) is read in the browser.
+council_search.page:
+  path: '/search'
+  defaults:
+    _controller: '\Drupal\council_search\Controller\SearchController'
+    _title: 'Search'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'

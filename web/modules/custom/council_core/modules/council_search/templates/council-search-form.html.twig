@@ -1,0 +1,16 @@
+{#
+/**
+ * @file
+ * The search box, for the site header.
+ *
+ * Available variables:
+ * - action: The search page's URL.
+ * - attributes: HTML attributes for the form.
+ */
+#}
+{% set input_id = 'site-search-box'|clean_unique_id %}
+<form{{ attributes.addClass('search-box') }} action="{{ action }}" method="get" role="search">
+  <label class="visually-hidden" for="{{ input_id }}">{{ 'Search this site'|t }}</label>
+  <input type="search" id="{{ input_id }}" name="q" class="search-box__input">
+  <button type="submit" class="search-box__button">{{ 'Search'|t }}</button>
+</form>

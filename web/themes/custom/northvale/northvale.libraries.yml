@@ -25,6 +25,7 @@ global:
       css/components/blocks.css: {}
       css/components/opening-hours.css: {}
       css/components/bin-lookup.css: {}
+      css/components/search.css: {}
   dependencies:
     - northvale/drupal
 

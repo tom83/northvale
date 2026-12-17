@@ -1,0 +1,29 @@
+{#
+/**
+ * @file
+ * The search page: the search form, then the results.
+ *
+ * Available variables:
+ * - action: The search page's URL, for the form.
+ * - pagefind_url: The Pagefind script that searches the index.
+ * - attributes: HTML attributes for the wrapper.
+ *
+ * js/search.js runs the search and fills in the status and results. The
+ * status is a live region, so screen readers announce the number of
+ * results while focus stays in the search box.
+ */
+#}
+{% set input_id = 'site-search-query'|clean_unique_id %}
+<div{{ attributes.addClass('site-search') }} data-council-search data-pagefind-url="{{ pagefind_url }}">
+  <form class="site-search__form" action="{{ action }}" method="get" role="search" data-search-form>
+    <label for="{{ input_id }}">{{ 'Search this site'|t }}</label>
+    <input type="search" id="{{ input_id }}" name="q" class="site-search__input">
+    <button type="submit">{{ 'Search'|t }}</button>
+  </form>
+  <p class="site-search__no-js" data-search-no-js>
+    {{ 'Search needs JavaScript. You can also use the menu to find what you need.'|t }}
+  </p>
+  <div class="site-search__status" data-search-status aria-live="polite"></div>
+  <ol class="search-results" data-search-results></ol>
+  <button type="button" class="button--secondary site-search__more" data-search-more hidden>{{ 'Show more results'|t }}</button>
+</div>

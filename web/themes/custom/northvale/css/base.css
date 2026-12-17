@@ -10,6 +10,11 @@
     box-sizing: border-box;
   }
 
+  /* Styles that set display, such as buttons', must not show hidden elements. */
+  [hidden] {
+    display: none !important;
+  }
+
   html {
     background: var(--nv-background);
     color: var(--nv-text);

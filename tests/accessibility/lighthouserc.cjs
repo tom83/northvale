@@ -16,6 +16,7 @@ const pages = [
   '/news/2026/food-waste-collections-start-across-northvale/',
   '/guides/guide-recycling-home/',
   '/locations/northvale-central-library/',
+  '/search/',
 ];
 
 module.exports = {
