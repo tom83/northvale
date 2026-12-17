@@ -1,0 +1,7 @@
+webform.settings.third_party.council_forms:
+  type: mapping
+  label: 'Council Forms settings'
+  mapping:
+    static:
+      type: boolean
+      label: 'Publish on the static site'

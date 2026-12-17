@@ -53,3 +53,5 @@ node_modules/
 # ...except the .htaccess Drupal writes into every files directory.
 /files/**/.htaccess
 /.editorconfig
+# wrangler pages dev: local state
+/.wrangler/

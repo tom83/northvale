@@ -80,7 +80,7 @@
         "lint": "phpcs",
         "analyse": "phpstan analyse --no-progress --memory-limit=1G",
         "test": "phpunit",
-        "test:js": "node --test 'web/modules/custom/**/tests/js/*.test.js'",
+        "test:js": "node --test 'web/modules/custom/**/tests/js/*.test.js' 'edge/*.test.mjs'",
         "qa": ["@lint", "@analyse", "@test", "@test:js"]
     }
 }

@@ -1,0 +1,7 @@
+name: Council Forms
+type: module
+description: 'Webforms on the static site: they post to the site''s form endpoint (functions/api/forms), which checks the answers against a field list that this module publishes.'
+package: Northvale
+core_version_requirement: ^11.1
+dependencies:
+  - webform:webform

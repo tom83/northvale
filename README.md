@@ -13,6 +13,10 @@ build, without using any client's code or content.
 > indexes the exported HTML, and `council_search` provides the search page
 > and the header search box (see [ADR 0004](docs/adr/0004-search-with-pagefind.md)).
 > Without JavaScript, search points to the A to Z (`/a-to-z`).
+> Forms built in Webform post to a Cloudflare Pages Function
+> (`functions/api/forms`) that checks the answers and keeps nothing (see
+> [ADR 0005](docs/adr/0005-forms-on-the-static-site.md)): Report a pothole is
+> the first.
 > Phase 5 built the public theme, `northvale`, in
 > `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns, plain
 > CSS and single-directory components for the landing page blocks. CI checks
@@ -100,10 +104,12 @@ content/                    Content as JSON (Tome Sync)
 files/                      Uploaded files (Tome Sync)
 web/modules/custom/         Custom modules (council_core, ...)
 web/themes/custom/northvale The public theme
-recipes/                    The content model, Layout Builder and theme recipes
+recipes/                    The content model, Layout Builder, forms and theme recipes
 tests/accessibility/        axe and Lighthouse CI checks of the static site
 web/sites/default/settings.php
 scripts/spike/              Phase 0 risk checks
+functions/                  Cloudflare Pages Functions: the form endpoint
+edge/                       The form endpoint's checks, with their tests
 docs/adr/                   Architecture decision records
 .github/workflows/          CI, static build, accessibility, spike
 ```

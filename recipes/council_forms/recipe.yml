@@ -1,0 +1,20 @@
+name: 'Council forms'
+description: 'Webforms on the static site: Webform, the support for the site''s form endpoint, and a Report a pothole form.'
+type: 'Site'
+
+# Sibling recipe: the Report a pothole service links to the form.
+recipes:
+  - council_content_model
+
+install:
+  - webform
+  - webform_ui
+  # Site code: publishes webforms on the static site, posting to the form
+  # endpoint in functions/api/forms.
+  - council_forms
+
+# The form itself is in config/ and is imported with the recipe. Webform also
+# installs its sample Contact form, which isn't published on the static site
+# (only forms with "Publish on the static site" are).
+config:
+  strict: false

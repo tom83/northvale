@@ -1,0 +1,13 @@
+# The fields of a form on the static site, as JSON: what the form endpoint
+# checks the answers against. Tome exports it next to the form's page.
+council_forms.fields:
+  path: '/forms/{webform}/fields.json'
+  defaults:
+    _controller: '\Drupal\council_forms\Controller\FieldsController'
+  methods: [GET]
+  options:
+    parameters:
+      webform:
+        type: 'entity:webform'
+  requirements:
+    _permission: 'access content'
