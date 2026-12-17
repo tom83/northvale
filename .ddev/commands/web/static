@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+
+## Description: Serve the static site in html/ with its form endpoint (wrangler pages dev), as Cloudflare Pages will. Build it first with "ddev build-static".
+## Usage: static
+## Example: "ddev static", then open https://northvale.ddev.site:8788
+
+set -euo pipefail
+cd /var/www/html
+
+if [ ! -f html/index.html ]; then
+  echo "No static site in html/. Run: ddev build-static"
+  exit 1
+fi
+[ -x tests/accessibility/node_modules/.bin/wrangler ] \
+  || (cd tests/accessibility && npm ci --no-fund --no-audit)
+
+# Stopping "ddev static" from the host can leave wrangler's workerd running in
+# the container, holding the port: stop it first.
+if fuser -s 8788/tcp 2>/dev/null; then
+  echo "Stopping an earlier \"ddev static\" that is still running..."
+  fuser -k -TERM 8788/tcp >/dev/null 2>&1 || true
+  sleep 1
+fi
+
+echo "Static site with forms: https://northvale.ddev.site:8788 (Ctrl+C to stop)"
+WRANGLER_SEND_METRICS=false exec tests/accessibility/node_modules/.bin/wrangler \
+  pages dev --ip 0.0.0.0 --port 8788 --show-interactive-dev-session=false

@@ -14,3 +14,11 @@ nodejs_version: "22"
 web_environment:
   - SIMPLETEST_BASE_URL=http://web
   - SITE_URL=https://northvale.ddev.site
+
+# "ddev static": the static site in html/ with its form endpoint, run by
+# wrangler pages dev in the web container.
+web_extra_exposed_ports:
+  - name: static
+    container_port: 8788
+    http_port: 8787
+    https_port: 8788

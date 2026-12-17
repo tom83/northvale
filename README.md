@@ -91,6 +91,7 @@ Configuration > Content authoring > Bin collections.
 | `ddev qa` | PHPCS (Drupal standards) + PHPStan (level 6) + PHPUnit + JavaScript tests (`node --test`) |
 | `ddev qa lint` / `analyse` / `test` / `test:js` | Run just one of those |
 | `ddev build-static [uri]` | Export the site to `./html`, build its search index (Pagefind), and check every stylesheet and script in it is real |
+| `ddev static` | Serve `./html` with its form endpoint, as Cloudflare Pages will, at https://northvale.ddev.site:8788 |
 | `ddev a11y` | Accessibility checks on `./html`: axe (WCAG 2.2 AA) on every page and in use, then Lighthouse CI on one page of each kind |
 | `ddev a11y axe` / `lighthouse` | Run just one of those |
 | `ddev drush council:refresh-demo-dates` | Move demo events that have ended forward, keeping their weekday and time |
