@@ -1,0 +1,27 @@
+{
+    "uuid": [
+        {
+            "value": "c2ee80c9-73b5-41ec-b1e2-befa0b010fa9"
+        }
+    ],
+    "langcode": [
+        {
+            "value": "und"
+        }
+    ],
+    "path": [
+        {
+            "value": "\/webform\/report_a_pothole\/submissions"
+        }
+    ],
+    "alias": [
+        {
+            "value": "\/form\/report-a-pothole\/submissions"
+        }
+    ],
+    "status": [
+        {
+            "value": true
+        }
+    ]
+}

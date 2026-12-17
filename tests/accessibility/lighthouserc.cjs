@@ -18,6 +18,7 @@ const pages = [
   '/locations/northvale-central-library/',
   '/search/',
   '/a-to-z/',
+  '/form/report-a-pothole/',
 ];
 
 module.exports = {

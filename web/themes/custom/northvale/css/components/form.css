@@ -90,6 +90,38 @@
     font-weight: var(--nv-font-weight-bold);
   }
 
+  /*
+   * The error summary, above a form whose answers were wrong: a box with a
+   * red border listing each error, linked to its field.
+   */
+  .error-summary {
+    max-width: var(--nv-measure);
+    margin-block-end: var(--nv-space-6);
+    padding: var(--nv-space-4);
+    border: var(--nv-border-width-thick) solid var(--nv-error);
+  }
+
+  .error-summary:focus {
+    outline: var(--nv-focus-width) solid var(--nv-focus);
+    outline-offset: 0;
+  }
+
+  .error-summary__title {
+    margin-block: 0 var(--nv-space-3);
+    font-size: var(--nv-font-size-h3);
+  }
+
+  .error-summary__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .error-summary__list a:is(:link, :visited) {
+    color: var(--nv-error);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
   .form-required::after {
     content: "";
   }

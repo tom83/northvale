@@ -33,6 +33,13 @@ services:
     tags:
       - { name: event_subscriber }
 
+  # Council Forms is optional: without it, this adds nothing.
+  council_tome.static_form_paths_subscriber:
+    class: Drupal\council_tome\EventSubscriber\StaticFormPathsSubscriber
+    arguments: ['@entity_type.manager', '@?Drupal\council_forms\StaticForms']
+    tags:
+      - { name: event_subscriber }
+
   Drupal\council_tome\EntityPaths:
     arguments: ['@entity_type.manager', '@entity.repository']
 

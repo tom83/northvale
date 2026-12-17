@@ -13,6 +13,7 @@ module:
   council_bins: 0
   council_core: 0
   council_demo: 0
+  council_forms: 0
   council_layout: 0
   council_search: 0
   council_tome: 0
@@ -70,6 +71,8 @@ module:
   update: 0
   user: 0
   views_ui: 0
+  webform: 0
+  webform_ui: 0
   workflows: 0
   pathauto: 1
   views: 10
