@@ -4,12 +4,14 @@ declare(strict_types=1);
 
 namespace Drupal\Tests\council_search\Kernel;
 
+use Drupal\Component\Serialization\Yaml;
 use Drupal\Core\Routing\RouteMatch;
 use Drupal\council_search\Controller\SearchController;
 use Drupal\council_search\Hook\CouncilSearchHooks;
 use Drupal\KernelTests\KernelTestBase;
 use Drupal\node\Entity\Node;
 use Drupal\node\Entity\NodeType;
+use Drupal\views\Entity\View;
 use Drupal\Tests\user\Traits\UserCreationTrait;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
@@ -36,6 +38,7 @@ final class SearchTest extends KernelTestBase {
     'text',
     'filter',
     'block',
+    'views',
     'council_search',
   ];
 
@@ -63,6 +66,26 @@ final class SearchTest extends KernelTestBase {
     $this->assertStringContainsString('name="q"', $html);
     // JavaScript is aggregated, so check the library on the page's build.
     $this->assertSame(['council_search/search'], (new SearchController())()['#attached']['library']);
+  }
+
+  /**
+   * Without JavaScript, the search page points to the A to Z, if there is one.
+   */
+  public function testNoScriptMessage(): void {
+    $html = (string) $this->container->get('http_kernel')->handle(Request::create('/search'))->getContent();
+    $this->assertStringContainsString('You can use the menu to find what you need.', $html);
+    $this->assertStringNotContainsString('data-a-to-z-url', $html);
+
+    foreach (['service', 'guide', 'location'] as $type) {
+      NodeType::create(['type' => $type, 'name' => ucfirst($type)])->save();
+    }
+    $file = $this->root . '/../recipes/council_content_model/config/views.view.a_to_z.yml';
+    View::create(Yaml::decode((string) file_get_contents($file)))->save();
+    $this->container->get('router.builder')->rebuild();
+
+    $html = (string) $this->container->get('http_kernel')->handle(Request::create('/search'))->getContent();
+    $this->assertStringContainsString('in the <a href="/a-to-z">A to Z</a>.', $html);
+    $this->assertStringContainsString('data-a-to-z-url="/a-to-z"', $html);
   }
 
   /**

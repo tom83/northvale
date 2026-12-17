@@ -38,8 +38,11 @@ library with the whole index in one file (Lunr, MiniSearch), or Pagefind.
 
 ## Consequences
 
-- Search needs JavaScript. Without it, the search page says so and points
-  to the menu.
+- Search needs JavaScript. Without it, or when the index won't load, the
+  search page says so and links to the A to Z (`/a-to-z`): a View of
+  services, guides and places by first letter, which works without
+  JavaScript. It is also in the footer of every page, and gives WCAG 2.4.5
+  (Multiple Ways) a way to find pages that doesn't depend on JavaScript.
 - Search works only on the static site. On the Drupal site (DDEV) the page
   loads but says search is not working, because there is no index there.
 - The index is rebuilt with every export, so it is only as fresh as the last

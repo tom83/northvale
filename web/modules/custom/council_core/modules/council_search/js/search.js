@@ -162,6 +162,13 @@
                   'Sorry, search is not working at the moment. Please try again later.',
                 ),
               );
+              if (wrapper.dataset.aToZUrl) {
+                const link = element('a', Drupal.t('A to Z'));
+                link.href = wrapper.dataset.aToZUrl;
+                const help = element('p', Drupal.t('You can also find services, guides and places in the '));
+                help.append(link, '.');
+                status.append(help);
+              }
             }
           };
 

@@ -1,0 +1,48 @@
+/**
+ * @file
+ * The A to Z: a row of letter links, then a list of pages under each letter.
+ */
+
+@layer components {
+  .a-to-z__letters ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nv-space-2);
+    margin: 0 0 var(--nv-space-6);
+    padding: 0;
+    list-style: none;
+  }
+
+  /* No list indents or gaps between items: the flex gap spaces them. */
+  .a-to-z__letters li,
+  .a-to-z__letters li + li {
+    margin: 0;
+  }
+
+  /* Big enough to tap: at least 44 by 44 pixels. */
+  .a-to-z__letters a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    border: var(--nv-border-width) solid var(--nv-border);
+    font-weight: var(--nv-font-weight-bold);
+  }
+
+  .view-a-to-z h2 {
+    margin-block: var(--nv-space-6) var(--nv-space-2);
+    padding-block-start: var(--nv-space-2);
+    border-block-start: var(--nv-border-width-thick) solid var(--nv-brand);
+  }
+
+  .a-to-z__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .a-to-z__list > li {
+    margin-block-end: var(--nv-space-2);
+  }
+}

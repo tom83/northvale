@@ -20,7 +20,9 @@
   <div{{ attributes }}>
 {% endif %}
   {% if title %}
-    <h3>{{ title }}</h3>
+    {# A module can set heading_level and heading_id, as the A to Z does. #}
+    {% set heading = heading_level|default('h3') %}
+    <{{ heading }}{% if heading_id %} id="{{ heading_id }}"{% endif %}>{{ title }}</{{ heading }}>
   {% endif %}
 
   <{{ list.type }}{{ list.attributes }}>

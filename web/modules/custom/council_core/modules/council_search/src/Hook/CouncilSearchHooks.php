@@ -32,7 +32,7 @@ final class CouncilSearchHooks {
   public function theme(): array {
     return [
       'council_search_page' => [
-        'variables' => ['action' => '', 'pagefind_url' => ''],
+        'variables' => ['action' => '', 'pagefind_url' => '', 'a_to_z_url' => NULL],
       ],
       'council_search_form' => [
         'variables' => ['action' => ''],
