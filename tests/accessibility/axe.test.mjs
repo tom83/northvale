@@ -46,7 +46,8 @@ async function check(path, options = {}) {
   page.on('pageerror', (error) => errors.push(String(error)));
   try {
     const response = await page.goto(server.url + path);
-    assert.equal(response.status(), 200, `${path} returned ${response.status()}`);
+    const status = options.status ?? 200;
+    assert.equal(response.status(), status, `${path} returned ${response.status()}`);
     await options.before?.(page);
     const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
     assert.deepEqual(errors, [], `JavaScript errors on ${path}`);
@@ -127,6 +128,16 @@ describe('pages in use', () => {
   test('search with no results', () => check('/search/?q=zzqxv', {
     before: async (page) => {
       await page.locator('[data-search-status]').getByText('No results').waitFor();
+    },
+  }));
+
+  // The host serves 404.html for any missing page, at any depth.
+  test('a missing page', () => check('/services/no-such-service/', {
+    status: 404,
+    before: async (page) => {
+      assert.equal(await page.getByRole('heading', { level: 1 }).textContent(), 'Page not found');
+      // Its styles load from this depth too.
+      assert.notEqual(await page.locator('.site-header__brand').evaluate((el) => getComputedStyle(el).backgroundColor), 'rgba(0, 0, 0, 0)');
     },
   }));
 

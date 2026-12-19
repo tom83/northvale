@@ -17,6 +17,8 @@ build, without using any client's code or content.
 > (`functions/api/forms`) that checks the answers and keeps nothing (see
 > [ADR 0005](docs/adr/0005-forms-on-the-static-site.md)): Report a pothole is
 > the first.
+> A missing page shows "Page not found", which the export also saves as
+> `404.html` for the static host to serve.
 > Phase 5 built the public theme, `northvale`, in
 > `web/themes/custom/northvale`: design tokens, GOV.UK-style patterns, plain
 > CSS and single-directory components for the landing page blocks. CI checks

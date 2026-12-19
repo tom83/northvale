@@ -1,6 +1,6 @@
 name: Council Tome
 type: module
-description: 'Tome integration: exports Layout Builder overrides and their inline blocks so they survive a rebuild, and adds term-filtered listing pages and static-site webforms to the static export.'
+description: 'Tome integration: exports Layout Builder overrides and their inline blocks so they survive a rebuild, and adds term-filtered listing pages and static-site webforms to the static export, with the "Page not found" page as 404.html.'
 package: Northvale
 core_version_requirement: ^11.1
 dependencies:

@@ -19,3 +19,7 @@ config:
     system.theme:
       simpleConfigUpdate:
         default: northvale
+    # Council Core's "Page not found" page, also exported as 404.html.
+    system.site:
+      simpleConfigUpdate:
+        page.404: /page-not-found

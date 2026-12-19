@@ -1,0 +1,12 @@
+# The "Page not found" page. Drupal shows it for any missing page
+# (system.site page.404), and the static export saves it as 404.html, which
+# the static host serves for missing pages.
+council_core.not_found:
+  path: '/page-not-found'
+  defaults:
+    _controller: '\Drupal\council_core\Controller\NotFoundController'
+    _title: 'Page not found'
+  methods: [GET]
+  requirements:
+    # Anyone who reaches a missing page sees it, whatever their permissions.
+    _access: 'TRUE'
