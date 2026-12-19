@@ -40,6 +40,12 @@ services:
     tags:
       - { name: event_subscriber }
 
+  council_tome.not_found_page_subscriber:
+    class: Drupal\council_tome\EventSubscriber\NotFoundPageSubscriber
+    arguments: ['@config.factory', '@path_alias.manager']
+    tags:
+      - { name: event_subscriber }
+
   Drupal\council_tome\EntityPaths:
     arguments: ['@entity_type.manager', '@entity.repository']
 

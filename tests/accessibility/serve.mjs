@@ -1,5 +1,6 @@
-// Serves the static site in html/ the way a static host does: a directory
-// gives its index.html, anything else missing is a 404.
+// Serves the static site in html/ the way a static host such as Cloudflare
+// Pages does: a directory gives its index.html, and anything else missing
+// gives 404.html with status 404.
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
@@ -38,8 +39,9 @@ export async function serve(root) {
       response.end(body);
     }
     catch {
-      response.writeHead(404, { 'Content-Type': 'text/plain' });
-      response.end('Not found');
+      const page = await readFile(join(root, '404.html')).catch(() => null);
+      response.writeHead(404, { 'Content-Type': page ? TYPES['.html'] : 'text/plain' });
+      response.end(page ?? 'Not found');
     }
   });
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
